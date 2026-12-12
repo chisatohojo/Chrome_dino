@@ -1,5 +1,23 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 1 のベースライン評価
+
+評価は `ChromiumDino-v0` を使い、Chrome 158.0.8127.108 とリビジョン `5ff9b21a37fbc784561076fb23670ae4694bb605` を起動時に照合します。他ビルドを試す場合は、新しい出力先と `--allow-unvalidated` を指定します。Chrome の通常プロファイルと更新設定には触れません。実験用の独立した公式配布版を使用する場合は `CHROME_DINO_BINARY` で指定し、同じ製品版・リビジョンが得られることを確認してください。 [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/)
+
+```powershell
+.venv/Scripts/python.exe -m pip install -e ".[chromium,render,dev,analysis]"
+$vault = Join-Path $env:LOCALAPPDATA 'ChromeDinoResearch/phase1-v1-final.json'
+.venv/Scripts/python.exe scripts/run_phase1.py --root outputs/phase1-eval prepare --vault $vault
+.venv/Scripts/python.exe scripts/run_phase1.py --root outputs/phase1-eval run development --workers 4
+.venv/Scripts/python.exe scripts/run_phase1.py --root outputs/phase1-eval freeze
+.venv/Scripts/python.exe scripts/run_phase1.py --root outputs/phase1-eval run validation --workers 4
+.venv/Scripts/python.exe scripts/run_phase1.py --root outputs/phase1-eval capture
+.venv/Scripts/python.exe scripts/parallel_phase1.py --output outputs/phase1-eval/parallel.json
+.venv/Scripts/python.exe scripts/plot_phase1.py outputs/phase1-eval outputs/phase1-eval/figures
+```
+
+完了したエピソードは1件ずつ保存します。中断したときは同じ出力先・設定で該当の実行コマンドを再度使えます。メモリに合わせて `--workers` を下げ、並列ベンチマークは評価処理が終了してから実行してください。 [評価プロトコル](docs/EVALUATION_PROTOCOL.md) · [エージェント](docs/BASELINE_AGENTS.md) · [実測結果](docs/PHASE_1_REPORT.md)
+
 独自環境の Mesa Runner と、インストール済み Chrome の内蔵ゲームを操作する `ChromiumDino-v0` を収録しています。Mesa Runner はブラウザなしで動きます。新環境は隔離したヘッドレス Chrome の `chrome://dino/` に固定60 Hzの入力を渡す Gymnasium アダプタです。
 
 ## Chrome Dino を Gymnasium から動かす

@@ -1,0 +1,165 @@
+{
+  "agents": {
+    "noop": {
+      "action_ratios": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "collisions": {
+        "cactusLarge": 3,
+        "cactusSmall": 5,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 0,
+      "episode_seconds_sum": 2.324297800048953,
+      "episodes": 8,
+      "iqr": 0.0,
+      "jumps": 0,
+      "limit_rate": 0,
+      "max": 41,
+      "maximum_speed_rate": 0,
+      "mean": 41,
+      "mean_reward": 2.0398968750000104,
+      "mean_steps": 270.375,
+      "mean_survival_s": 4.50625,
+      "median": 41.0,
+      "min": 41,
+      "q1": 41.0,
+      "q3": 41.0,
+      "std": 0.0,
+      "steps_per_episode_second": 930.6036429387165
+    },
+    "random": {
+      "action_ratios": [
+        0.3558000917010546,
+        0.3351673544245759,
+        0.30903255387436956
+      ],
+      "collisions": {
+        "cactusLarge": 3,
+        "cactusSmall": 5,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 148,
+      "episode_seconds_sum": 2.494916599971475,
+      "episodes": 8,
+      "iqr": 0.25,
+      "jumps": 132,
+      "limit_rate": 0,
+      "max": 42,
+      "maximum_speed_rate": 0,
+      "mean": 41.75,
+      "mean_reward": 2.0990050000000107,
+      "mean_steps": 272.625,
+      "mean_survival_s": 4.54375,
+      "median": 42.0,
+      "min": 41,
+      "q1": 41.75,
+      "q3": 42.0,
+      "std": 0.4629100498862757,
+      "steps_per_episode_second": 874.177517607176
+    },
+    "random_hold": {
+      "action_ratios": [
+        0.32959101844426625,
+        0.3652766639935846,
+        0.30513231756214915
+      ],
+      "collisions": {
+        "cactusLarge": 4,
+        "cactusSmall": 4,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 66,
+      "episode_seconds_sum": 2.5378502999956254,
+      "episodes": 8,
+      "iqr": 10.25,
+      "jumps": 61,
+      "limit_rate": 0,
+      "max": 57,
+      "maximum_speed_rate": 0,
+      "mean": 47.625,
+      "mean_reward": 3.1282522500000143,
+      "mean_steps": 311.75,
+      "mean_survival_s": 5.195833333333334,
+      "median": 49.0,
+      "min": 41,
+      "q1": 41.0,
+      "q3": 51.25,
+      "std": 6.045954964153424,
+      "steps_per_episode_second": 982.7214788848258
+    },
+    "rule_v1": {
+      "action_ratios": [
+        0.49493991144845034,
+        0.48857355003712566,
+        0.016486538514424002
+      ],
+      "collisions": {
+        "cactusLarge": 6,
+        "cactusSmall": 2,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 91,
+      "episode_seconds_sum": 52.045728600031,
+      "episodes": 8,
+      "iqr": 1914.5,
+      "jumps": 1046,
+      "limit_rate": 0,
+      "max": 3614,
+      "maximum_speed_rate": 0.625,
+      "mean": 2346.375,
+      "mean_reward": 270.6492487500184,
+      "mean_steps": 9090.75,
+      "mean_survival_s": 151.5125,
+      "median": 2109.5,
+      "min": 1230,
+      "q1": 1442.75,
+      "q3": 3357.25,
+      "std": 998.3107070732752,
+      "steps_per_episode_second": 1397.348100530899
+    },
+    "rule_v2": {
+      "action_ratios": [
+        0.47630821580194305,
+        0.5007393744732951,
+        0.02295240972476189
+      ],
+      "collisions": {
+        "cactusLarge": 5,
+        "cactusSmall": 3,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 224,
+      "episode_seconds_sum": 86.72846589994151,
+      "episodes": 8,
+      "iqr": 2552.5,
+      "jumps": 1857,
+      "limit_rate": 0,
+      "max": 6635,
+      "maximum_speed_rate": 1,
+      "mean": 4497.25,
+      "mean_reward": 489.3229707500847,
+      "mean_steps": 15722.75,
+      "mean_survival_s": 262.04583333333335,
+      "median": 4715.0,
+      "min": 2215,
+      "q1": 3147.75,
+      "q3": 5700.25,
+      "std": 1655.574889361914,
+      "steps_per_episode_second": 1450.2966090177877
+    }
+  },
+  "course_audit": {
+    "groups_with_prefix_difference": 0,
+    "seed_groups": 8,
+    "shared_depth_total": 15
+  },
+  "current_invocation_seconds": null
+}

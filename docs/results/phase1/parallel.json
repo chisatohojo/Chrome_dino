@@ -1,0 +1,334 @@
+{
+  "1": {
+    "error_rate": 0.0,
+    "minimum_available_mib": 6291.9609375,
+    "peak_tree_rss_mib": 712.86328125,
+    "reset_s_median": 0.02433890000975225,
+    "speedup": 1.0,
+    "startup_s": 0.592663800023729,
+    "steps_per_s": 2291.2,
+    "system_cpu_percent_median": 16.049999999999997,
+    "tree_cpu_percent_machine": 7.34375,
+    "trials": [
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 6020.83203125,
+        "peak_tree_rss_mib": 712.86328125,
+        "per_env_steps_per_s": [
+          2203.0
+        ],
+        "per_worker_reset_initial_s": [
+          0.0826087000023108
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 40,
+        "reset_s_median": 0.024627649996546097,
+        "startup_s": 0.6233545999857597,
+        "steps": [
+          11015
+        ],
+        "steps_per_s": 2203.0,
+        "system_cpu_percent_median": 17.55,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 7.34375,
+        "workers": 1
+      },
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 6291.9609375,
+        "peak_tree_rss_mib": 718.19140625,
+        "per_env_steps_per_s": [
+          2291.2
+        ],
+        "per_worker_reset_initial_s": [
+          0.06498809999902733
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 42,
+        "reset_s_median": 0.02433890000975225,
+        "startup_s": 0.5835053999908268,
+        "steps": [
+          11456
+        ],
+        "steps_per_s": 2291.2,
+        "system_cpu_percent_median": 16.049999999999997,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 7.34375,
+        "workers": 1
+      },
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 6307.90625,
+        "peak_tree_rss_mib": 711.6640625,
+        "per_env_steps_per_s": [
+          2311.0
+        ],
+        "per_worker_reset_initial_s": [
+          0.0609519999998156
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 42,
+        "reset_s_median": 0.023916499994811602,
+        "startup_s": 0.592663800023729,
+        "steps": [
+          11555
+        ],
+        "steps_per_s": 2311.0,
+        "system_cpu_percent_median": 15.0,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 6.9140625,
+        "workers": 1
+      }
+    ]
+  },
+  "2": {
+    "error_rate": 0.0,
+    "minimum_available_mib": 5944.40625,
+    "peak_tree_rss_mib": 1413.89453125,
+    "reset_s_median": 0.04230664999340661,
+    "speedup": 1.3688896648044695,
+    "startup_s": 0.7630846000101883,
+    "steps_per_s": 3136.4,
+    "system_cpu_percent_median": 27.15,
+    "tree_cpu_percent_machine": 14.609375,
+    "trials": [
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 5995.22265625,
+        "peak_tree_rss_mib": 1400.83203125,
+        "per_env_steps_per_s": [
+          1568.2,
+          1568.2
+        ],
+        "per_worker_reset_initial_s": [
+          0.07535039997310378,
+          0.09569759998703375
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 58,
+        "reset_s_median": 0.042978600002243184,
+        "startup_s": 0.7630846000101883,
+        "steps": [
+          7841,
+          7841
+        ],
+        "steps_per_s": 3136.4,
+        "system_cpu_percent_median": 27.15,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 14.622395833333334,
+        "workers": 2
+      },
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 5944.40625,
+        "peak_tree_rss_mib": 1423.3203125,
+        "per_env_steps_per_s": [
+          1568.2,
+          1568.2
+        ],
+        "per_worker_reset_initial_s": [
+          0.0839241000066977,
+          0.08398729999316856
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 58,
+        "reset_s_median": 0.04230664999340661,
+        "startup_s": 0.7572778000030667,
+        "steps": [
+          7841,
+          7841
+        ],
+        "steps_per_s": 3136.4,
+        "system_cpu_percent_median": 26.299999999999997,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 14.609375,
+        "workers": 2
+      },
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 5941.1796875,
+        "peak_tree_rss_mib": 1413.89453125,
+        "per_env_steps_per_s": [
+          1508.0,
+          1514.2
+        ],
+        "per_worker_reset_initial_s": [
+          0.096715799998492,
+          0.0879471999942325
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 55,
+        "reset_s_median": 0.03149120000307448,
+        "startup_s": 0.7713705000060145,
+        "steps": [
+          7540,
+          7571
+        ],
+        "steps_per_s": 3022.2,
+        "system_cpu_percent_median": 27.15,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 14.388020833333334,
+        "workers": 2
+      }
+    ]
+  },
+  "4": {
+    "error_rate": 0.0,
+    "minimum_available_mib": 5391.7265625,
+    "peak_tree_rss_mib": 2784.33984375,
+    "reset_s_median": 0.06375190001563169,
+    "speedup": 1.604574022346369,
+    "startup_s": 1.2931236999866087,
+    "steps_per_s": 3676.4,
+    "system_cpu_percent_median": 50.599999999999994,
+    "tree_cpu_percent_machine": 28.606770833333332,
+    "trials": [
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 5391.7265625,
+        "peak_tree_rss_mib": 2808.75,
+        "per_env_steps_per_s": [
+          977.0,
+          948.2,
+          906.0,
+          973.8
+        ],
+        "per_worker_reset_initial_s": [
+          0.20627629998489283,
+          0.21320950001245365,
+          0.2376798999903258,
+          0.22915040000225417
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 69,
+        "reset_s_median": 0.05838610001956113,
+        "startup_s": 1.2931236999866087,
+        "steps": [
+          4885,
+          4741,
+          4530,
+          4869
+        ],
+        "steps_per_s": 3805.0,
+        "system_cpu_percent_median": 50.3,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 28.606770833333332,
+        "workers": 4
+      },
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 5397.56640625,
+        "peak_tree_rss_mib": 2784.33984375,
+        "per_env_steps_per_s": [
+          865.2,
+          896.6,
+          877.8,
+          870.2
+        ],
+        "per_worker_reset_initial_s": [
+          0.1666024000151083,
+          0.22946840000804514,
+          0.23258480001823045,
+          0.21680570000899024
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 64,
+        "reset_s_median": 0.06622530000458937,
+        "startup_s": 1.2664149999909569,
+        "steps": [
+          4326,
+          4483,
+          4389,
+          4351
+        ],
+        "steps_per_s": 3509.8,
+        "system_cpu_percent_median": 55.45,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 28.606770833333332,
+        "workers": 4
+      },
+      {
+        "browser": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "errors": [],
+        "minimum_available_mib": 5283.26171875,
+        "peak_tree_rss_mib": 2783.84765625,
+        "per_env_steps_per_s": [
+          935.6,
+          919.8,
+          901.4,
+          919.6
+        ],
+        "per_worker_reset_initial_s": [
+          0.2166508999944199,
+          0.28197260000160895,
+          0.2833102000004146,
+          0.2518363999843132
+        ],
+        "remaining_pids": [],
+        "remaining_profiles": 0,
+        "reset_count": 67,
+        "reset_s_median": 0.06375190001563169,
+        "startup_s": 1.4544957999896724,
+        "steps": [
+          4678,
+          4599,
+          4507,
+          4598
+        ],
+        "steps_per_s": 3676.4,
+        "system_cpu_percent_median": 50.599999999999994,
+        "target_seconds": 5,
+        "tree_cpu_percent_machine": 28.9453125,
+        "workers": 4
+      }
+    ]
+  },
+  "8": {
+    "available_mib": 6371.3671875,
+    "required_mib": 7968.0,
+    "skipped": "memory budget"
+  }
+}

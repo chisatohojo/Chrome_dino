@@ -19,6 +19,10 @@ from .simulation import Keys
 WIDTH, HEIGHT, FPS = 600, 150, 60
 
 
+def chrome_seed(seed: int) -> int:
+    return int.from_bytes(hashlib.sha256(str(seed).encode()).digest()[:4], "little")
+
+
 def find_chrome(executable: str | Path | None = None) -> str:
     if requested := executable or os.environ.get("CHROME_DINO_BINARY"):
         if binary := shutil.which(str(requested)):
@@ -138,7 +142,7 @@ class ChromeDinoBrowser:
         return reply["result"].get("value")
 
     def reset(self, seed: int) -> dict:
-        seed32 = int.from_bytes(hashlib.sha256(str(seed).encode()).digest()[:4], "little")
+        seed32 = chrome_seed(seed)
         navigation = self._cdp("Page.navigate", {"url": "chrome://dino/"})
         if navigation.get("errorText") not in (None, "net::ERR_INTERNET_DISCONNECTED"):
             raise RuntimeError(f"Chrome Dino navigation failed: {navigation['errorText']}")

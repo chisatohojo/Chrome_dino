@@ -1,0 +1,206 @@
+{
+  "development": [
+    {
+      "agents": [
+        "noop",
+        "random"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 63,
+      "longest_shared_depth": 2,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "noop",
+        "random_hold"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 63,
+      "longest_shared_depth": 2,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "noop",
+        "rule_v1"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 63,
+      "longest_shared_depth": 2,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "noop",
+        "rule_v2"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 63,
+      "longest_shared_depth": 2,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random",
+        "random_hold"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 64,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random",
+        "rule_v1"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 65,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random",
+        "rule_v2"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 65,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random_hold",
+        "rule_v1"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 74,
+      "longest_shared_depth": 4,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random_hold",
+        "rule_v2"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 74,
+      "longest_shared_depth": 4,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "rule_v1",
+        "rule_v2"
+      ],
+      "seed_pairs": 32,
+      "entries_compared": 4505,
+      "longest_shared_depth": 260,
+      "seed_pairs_with_difference": 0
+    }
+  ],
+  "validation": [
+    {
+      "agents": [
+        "noop",
+        "random"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 122,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "noop",
+        "random_hold"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 122,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "noop",
+        "rule_v1"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 122,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "noop",
+        "rule_v2"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 122,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random",
+        "random_hold"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 123,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random",
+        "rule_v1"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 129,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random",
+        "rule_v2"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 129,
+      "longest_shared_depth": 3,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random_hold",
+        "rule_v1"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 148,
+      "longest_shared_depth": 6,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "random_hold",
+        "rule_v2"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 148,
+      "longest_shared_depth": 6,
+      "seed_pairs_with_difference": 0
+    },
+    {
+      "agents": [
+        "rule_v1",
+        "rule_v2"
+      ],
+      "seed_pairs": 64,
+      "entries_compared": 9256,
+      "longest_shared_depth": 312,
+      "seed_pairs_with_difference": 0
+    }
+  ]
+}

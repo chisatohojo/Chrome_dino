@@ -1,0 +1,19 @@
+[agents.noop]
+
+[agents.random]
+
+[agents.random_hold]
+min_ticks = 1
+max_ticks = 12
+
+[agents.rule_v1]
+jump_distance = 92.0
+duck_distance = 55.0
+
+[agents.rule_v2]
+jump_ticks = 9.5
+tall_ticks = 11.0
+wide_extra_ticks = 1.2
+duck_ticks = 6.0
+dive_ticks = 10.0
+short_height = 32.0

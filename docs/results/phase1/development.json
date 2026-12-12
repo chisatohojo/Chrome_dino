@@ -1,0 +1,165 @@
+{
+  "agents": {
+    "noop": {
+      "action_ratios": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "collisions": {
+        "cactusLarge": 24,
+        "cactusSmall": 8,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 0,
+      "episode_seconds_sum": 7.755601300043054,
+      "episodes": 32,
+      "iqr": 0.0,
+      "jumps": 0,
+      "limit_rate": 0,
+      "max": 41,
+      "maximum_speed_rate": 0,
+      "mean": 41,
+      "mean_reward": 2.0497477500000105,
+      "mean_steps": 270.75,
+      "mean_survival_s": 4.5125,
+      "median": 41.0,
+      "min": 41,
+      "q1": 41.0,
+      "q3": 41.0,
+      "std": 0.0,
+      "steps_per_episode_second": 1117.1280813457886
+    },
+    "random": {
+      "action_ratios": [
+        0.33439201451905626,
+        0.33325771324863884,
+        0.3323502722323049
+      ],
+      "collisions": {
+        "cactusLarge": 23,
+        "cactusSmall": 9,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 676,
+      "episode_seconds_sum": 8.124639899993781,
+      "episodes": 32,
+      "iqr": 1.0,
+      "jumps": 585,
+      "limit_rate": 0,
+      "max": 51,
+      "maximum_speed_rate": 0,
+      "mean": 42.1875,
+      "mean_reward": 2.174645156250011,
+      "mean_steps": 275.5,
+      "mean_survival_s": 4.591666666666667,
+      "median": 42.0,
+      "min": 41,
+      "q1": 41.0,
+      "q3": 42.0,
+      "std": 2.3614853171734533,
+      "steps_per_episode_second": 1085.0942452239328
+    },
+    "random_hold": {
+      "action_ratios": [
+        0.31506262712771654,
+        0.34546622417300077,
+        0.33947114869928274
+      ],
+      "collisions": {
+        "cactusLarge": 23,
+        "cactusSmall": 9,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 258,
+      "episode_seconds_sum": 7.853053499973612,
+      "episodes": 32,
+      "iqr": 6.75,
+      "jumps": 216,
+      "limit_rate": 0,
+      "max": 60,
+      "maximum_speed_rate": 0,
+      "mean": 44.65625,
+      "mean_reward": 2.6063714062500125,
+      "mean_steps": 291.90625,
+      "mean_survival_s": 4.865104166666667,
+      "median": 42.0,
+      "min": 41,
+      "q1": 41.0,
+      "q3": 47.75,
+      "std": 5.739559244626772,
+      "steps_per_episode_second": 1189.473623225843
+    },
+    "rule_v1": {
+      "action_ratios": [
+        0.5239560311524892,
+        0.45839963007329354,
+        0.017644338774217273
+      ],
+      "collisions": {
+        "cactusLarge": 23,
+        "cactusSmall": 9,
+        "pterodactyl": 0,
+        "unknown": 0
+      },
+      "ducks": 363,
+      "episode_seconds_sum": 170.62582389995805,
+      "episodes": 32,
+      "iqr": 750.25,
+      "jumps": 3704,
+      "limit_rate": 0,
+      "max": 4156,
+      "maximum_speed_rate": 0.8125,
+      "mean": 2178.90625,
+      "mean_reward": 253.79286959375983,
+      "mean_steps": 8582.78125,
+      "mean_survival_s": 143.04635416666667,
+      "median": 1963.5,
+      "min": 1182,
+      "q1": 1734.5,
+      "q3": 2484.75,
+      "std": 744.1636292217268,
+      "steps_per_episode_second": 1609.6566962866839
+    },
+    "rule_v2": {
+      "action_ratios": [
+        0.5040685435050557,
+        0.4754005824670862,
+        0.02053087402785807
+      ],
+      "collisions": {
+        "cactusLarge": 21,
+        "cactusSmall": 4,
+        "pterodactyl": 1,
+        "unknown": 0
+      },
+      "ducks": 569,
+      "episode_seconds_sum": 220.42272109998157,
+      "episodes": 32,
+      "iqr": 1531.0,
+      "jumps": 5140,
+      "limit_rate": 0.1875,
+      "max": 5238,
+      "maximum_speed_rate": 0.9375,
+      "mean": 3112.46875,
+      "mean_reward": 349.6152857500384,
+      "mean_steps": 11459.875,
+      "mean_survival_s": 190.99791666666667,
+      "median": 2938.5,
+      "min": 1358,
+      "q1": 2051.75,
+      "q3": 3582.75,
+      "std": 1277.7476651382028,
+      "steps_per_episode_second": 1663.694188012774
+    }
+  },
+  "course_audit": {
+    "groups_with_prefix_difference": 0,
+    "seed_groups": 32,
+    "shared_depth_total": 63
+  },
+  "current_invocation_seconds": 113.35783240001183
+}
