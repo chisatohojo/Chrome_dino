@@ -1,0 +1,11 @@
+{
+  "max_weight_delta": 0.3676944375038147,
+  "verified_replay": {
+    "reason": "collision",
+    "record": "end",
+    "reward": 2.213950000000011,
+    "score": 42,
+    "tick": 277,
+    "trajectory_sha256": "9f0c09e5d87a6d9d3ae3b91d6bf73563c5d56b506ee6d4571651c69eb737ca1f"
+  }
+}

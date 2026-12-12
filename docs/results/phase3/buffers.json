@@ -1,0 +1,6494 @@
+{
+  "DDQN-A": {
+    "100000": {
+      "replay": {
+        "actions": [
+          32970,
+          33169,
+          33861
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            0
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00359,
+        "distance_visible": {
+          "counts": [
+            1180,
+            1955,
+            1955,
+            3910,
+            8556,
+            15816
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 15439,
+          "cactusSmall": 17933,
+          "none": 66628,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            359,
+            0,
+            0,
+            99641,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 100000,
+        "speed": {
+          "counts": [
+            100000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.6279296875,
+        "bellman_target_gap_mean": 0.007476809844374656,
+        "bootstrap_gap_mean": 0.007552333176136017,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.025559954345226288,
+          0.5162999629974365
+        ],
+        "double_gather_mean": 0.1616845428943634,
+        "next_states": 4096,
+        "target_max_mean": 0.1692368984222412
+      }
+    },
+    "1000000": {
+      "replay": {
+        "actions": [
+          70311,
+          69155,
+          60534
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.00022,
+        "collision_fraction": 0.001255,
+        "distance_visible": {
+          "counts": [
+            25021,
+            11090,
+            11108,
+            22506,
+            45769,
+            36231
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.86999,
+        "kind": {
+          "cactusLarge": 76302,
+          "cactusSmall": 75423,
+          "none": 48275,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            251,
+            0,
+            0,
+            199749,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            173998,
+            25958,
+            44,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.488037109375,
+        "bellman_target_gap_mean": 0.008896315153688193,
+        "bootstrap_gap_mean": 0.008986176922917366,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0005753040313720703,
+          0.028730273246765137,
+          0.5551307201385498
+        ],
+        "double_gather_mean": 2.9081833362579346,
+        "next_states": 4096,
+        "target_max_mean": 2.9171693325042725
+      }
+    },
+    "200000": {
+      "replay": {
+        "actions": [
+          65023,
+          66356,
+          68621
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003545,
+        "distance_visible": {
+          "counts": [
+            2983,
+            4110,
+            4110,
+            8220,
+            17807,
+            31364
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 32133,
+          "cactusSmall": 36461,
+          "none": 131406,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            709,
+            0,
+            0,
+            199291,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.738037109375,
+        "bellman_target_gap_mean": 0.0030626963102258742,
+        "bootstrap_gap_mean": 0.003093632636591792,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.023982197046279907,
+          0.2502169609069824
+        ],
+        "double_gather_mean": 0.4896397590637207,
+        "next_states": 4096,
+        "target_max_mean": 0.4927333891391754
+      }
+    },
+    "300000": {
+      "replay": {
+        "actions": [
+          63863,
+          66919,
+          69218
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00339,
+        "distance_visible": {
+          "counts": [
+            4770,
+            4650,
+            4650,
+            9300,
+            19836,
+            31300
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 35259,
+          "cactusSmall": 39247,
+          "none": 125494,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            678,
+            0,
+            0,
+            199322,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.796630859375,
+        "bellman_target_gap_mean": 0.005951219061389565,
+        "bootstrap_gap_mean": 0.006011332385241985,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.023595064878463745,
+          0.37514257431030273
+        ],
+        "double_gather_mean": 1.211381196975708,
+        "next_states": 4096,
+        "target_max_mean": 1.2173925638198853
+      }
+    },
+    "400000": {
+      "replay": {
+        "actions": [
+          64344,
+          66911,
+          68745
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003115,
+        "distance_visible": {
+          "counts": [
+            7520,
+            5555,
+            5555,
+            11110,
+            23394,
+            31486
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 39609,
+          "cactusSmall": 45011,
+          "none": 115380,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            623,
+            0,
+            0,
+            199377,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.47314453125,
+        "bellman_target_gap_mean": 0.010391536792740226,
+        "bootstrap_gap_mean": 0.010496501810848713,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0014444589614868164,
+          0.044410526752471924,
+          0.26310038566589355
+        ],
+        "double_gather_mean": 1.837612271308899,
+        "next_states": 4096,
+        "target_max_mean": 1.8481087684631348
+      }
+    },
+    "500000": {
+      "replay": {
+        "actions": [
+          65132,
+          65023,
+          69845
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00262,
+        "distance_visible": {
+          "counts": [
+            12326,
+            7228,
+            7225,
+            14469,
+            30055,
+            31499
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.994525,
+        "kind": {
+          "cactusLarge": 50680,
+          "cactusSmall": 52122,
+          "none": 97198,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            524,
+            0,
+            0,
+            199476,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            198905,
+            1095,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.5029296875,
+        "bellman_target_gap_mean": 0.020522462110966443,
+        "bootstrap_gap_mean": 0.020729759708046913,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.08648592233657837,
+          0.6987180709838867
+        ],
+        "double_gather_mean": 2.217052936553955,
+        "next_states": 4096,
+        "target_max_mean": 2.2377827167510986
+      }
+    },
+    "600000": {
+      "replay": {
+        "actions": [
+          65414,
+          60788,
+          73798
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00235,
+        "distance_visible": {
+          "counts": [
+            14863,
+            8010,
+            8009,
+            16043,
+            33159,
+            32393
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.99137,
+        "kind": {
+          "cactusLarge": 59149,
+          "cactusSmall": 53328,
+          "none": 87523,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            470,
+            0,
+            0,
+            199530,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            198274,
+            1726,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.546875,
+        "bellman_target_gap_mean": 0.008319248864427208,
+        "bootstrap_gap_mean": 0.008403281681239605,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.02744215726852417,
+          0.7697519063949585
+        ],
+        "double_gather_mean": 2.436300277709961,
+        "next_states": 4096,
+        "target_max_mean": 2.4447035789489746
+      }
+    },
+    "700000": {
+      "replay": {
+        "actions": [
+          61456,
+          64984,
+          73560
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.004395,
+        "collision_fraction": 0.001815,
+        "distance_visible": {
+          "counts": [
+            19738,
+            9234,
+            9248,
+            18682,
+            38470,
+            35961
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.89871,
+        "kind": {
+          "cactusLarge": 67268,
+          "cactusSmall": 63958,
+          "none": 68667,
+          "pterodactyl": 107
+        },
+        "reward": {
+          "counts": [
+            363,
+            0,
+            0,
+            199637,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            179742,
+            19379,
+            879,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.680419921875,
+        "bellman_target_gap_mean": 0.012241757847368718,
+        "bootstrap_gap_mean": 0.012365411967039108,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.06750178337097168,
+          0.43505263328552246
+        ],
+        "double_gather_mean": 2.5876593589782715,
+        "next_states": 4096,
+        "target_max_mean": 2.600024461746216
+      }
+    },
+    "800000": {
+      "replay": {
+        "actions": [
+          62591,
+          65115,
+          72294
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.007215,
+        "collision_fraction": 0.001125,
+        "distance_visible": {
+          "counts": [
+            26148,
+            11077,
+            11088,
+            22576,
+            46070,
+            38977
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.773555,
+        "kind": {
+          "cactusLarge": 79355,
+          "cactusSmall": 76382,
+          "none": 44064,
+          "pterodactyl": 199
+        },
+        "reward": {
+          "counts": [
+            225,
+            0,
+            0,
+            199775,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            154711,
+            43846,
+            1443,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.731689453125,
+        "bellman_target_gap_mean": 0.004465048788115382,
+        "bootstrap_gap_mean": 0.004510150291025639,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.02889770269393921,
+          0.5672125816345215
+        ],
+        "double_gather_mean": 2.745577096939087,
+        "next_states": 4096,
+        "target_max_mean": 2.750087261199951
+      }
+    },
+    "900000": {
+      "replay": {
+        "actions": [
+          69045,
+          61282,
+          69673
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.00304,
+        "collision_fraction": 0.001135,
+        "distance_visible": {
+          "counts": [
+            26038,
+            11230,
+            11239,
+            22828,
+            46368,
+            37964
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.806625,
+        "kind": {
+          "cactusLarge": 78971,
+          "cactusSmall": 76604,
+          "none": 44333,
+          "pterodactyl": 92
+        },
+        "reward": {
+          "counts": [
+            227,
+            0,
+            0,
+            199773,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            161325,
+            38067,
+            608,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.545654296875,
+        "bellman_target_gap_mean": 0.009156014760956168,
+        "bootstrap_gap_mean": 0.009248499758541584,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.03425288200378418,
+          0.47900867462158203
+        ],
+        "double_gather_mean": 2.857518434524536,
+        "next_states": 4096,
+        "target_max_mean": 2.866766929626465
+      }
+    }
+  },
+  "DDQN-B": {
+    "100000": {
+      "replay": {
+        "actions": [
+          32946,
+          33642,
+          33412
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            0
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00362,
+        "distance_visible": {
+          "counts": [
+            1066,
+            1920,
+            1920,
+            3840,
+            8368,
+            15611
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 15758,
+          "cactusSmall": 16967,
+          "none": 67275,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            362,
+            0,
+            0,
+            99638,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 100000,
+        "speed": {
+          "counts": [
+            100000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.710205078125,
+        "bellman_target_gap_mean": 0.002185987124685198,
+        "bootstrap_gap_mean": 0.0022080678027123213,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.011124011129140854,
+          0.18469858169555664
+        ],
+        "double_gather_mean": 0.07655146718025208,
+        "next_states": 4096,
+        "target_max_mean": 0.07875953614711761
+      }
+    },
+    "1000000": {
+      "replay": {
+        "actions": [
+          58549,
+          68653,
+          72798
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001265,
+        "distance_visible": {
+          "counts": [
+            25066,
+            11032,
+            11041,
+            22411,
+            45725,
+            36317
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.858375,
+        "kind": {
+          "cactusLarge": 75028,
+          "cactusSmall": 76564,
+          "none": 48408,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            253,
+            0,
+            0,
+            199747,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            171675,
+            28325,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.498046875,
+        "bellman_target_gap_mean": 0.00975816615857184,
+        "bootstrap_gap_mean": 0.009856733493506908,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0001825094223022461,
+          0.030531466007232666,
+          0.8951022624969482
+        ],
+        "double_gather_mean": 2.18477201461792,
+        "next_states": 4096,
+        "target_max_mean": 2.194628953933716
+      }
+    },
+    "200000": {
+      "replay": {
+        "actions": [
+          65160,
+          67005,
+          67835
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00355,
+        "distance_visible": {
+          "counts": [
+            3014,
+            4075,
+            4075,
+            8150,
+            17684,
+            31411
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 32626,
+          "cactusSmall": 35783,
+          "none": 131591,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            710,
+            0,
+            0,
+            199290,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.8212890625,
+        "bellman_target_gap_mean": 0.0021003721025772393,
+        "bootstrap_gap_mean": 0.002121587982401252,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.010528802871704102,
+          0.8985698819160461
+        ],
+        "double_gather_mean": 0.18332539498806,
+        "next_states": 4096,
+        "target_max_mean": 0.18544699251651764
+      }
+    },
+    "300000": {
+      "replay": {
+        "actions": [
+          64490,
+          69011,
+          66499
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00337,
+        "distance_visible": {
+          "counts": [
+            4950,
+            4665,
+            4665,
+            9330,
+            20002,
+            31761
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 35017,
+          "cactusSmall": 40356,
+          "none": 124627,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            674,
+            0,
+            0,
+            199326,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.468994140625,
+        "bellman_target_gap_mean": 0.008313241973519325,
+        "bootstrap_gap_mean": 0.008397214114665985,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0014461427927017212,
+          0.03257334232330322,
+          0.2912248969078064
+        ],
+        "double_gather_mean": 0.5807842016220093,
+        "next_states": 4096,
+        "target_max_mean": 0.5891813635826111
+      }
+    },
+    "400000": {
+      "replay": {
+        "actions": [
+          66027,
+          70764,
+          63209
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003145,
+        "distance_visible": {
+          "counts": [
+            7217,
+            5462,
+            5465,
+            10930,
+            23076,
+            31329
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 42254,
+          "cactusSmall": 41225,
+          "none": 116521,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            629,
+            0,
+            0,
+            199371,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.60546875,
+        "bellman_target_gap_mean": 0.007351449765264988,
+        "bootstrap_gap_mean": 0.007425706833600998,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.03584754467010498,
+          0.44759511947631836
+        ],
+        "double_gather_mean": 1.0136655569076538,
+        "next_states": 4096,
+        "target_max_mean": 1.0210912227630615
+      }
+    },
+    "500000": {
+      "replay": {
+        "actions": [
+          68388,
+          68288,
+          63324
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00275,
+        "distance_visible": {
+          "counts": [
+            11157,
+            6873,
+            6875,
+            13759,
+            28627,
+            30571
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.99847,
+        "kind": {
+          "cactusLarge": 52647,
+          "cactusSmall": 45215,
+          "none": 102138,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            550,
+            0,
+            0,
+            199450,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            199694,
+            306,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.42724609375,
+        "bellman_target_gap_mean": 0.010277564451098443,
+        "bootstrap_gap_mean": 0.01038137823343277,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0013233721256256104,
+          0.03967142105102539,
+          1.118011713027954
+        ],
+        "double_gather_mean": 1.323386788368225,
+        "next_states": 4096,
+        "target_max_mean": 1.3337680101394653
+      }
+    },
+    "600000": {
+      "replay": {
+        "actions": [
+          60323,
+          62640,
+          77037
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001915,
+        "distance_visible": {
+          "counts": [
+            19057,
+            9369,
+            9372,
+            18862,
+            38633,
+            32851
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.94542,
+        "kind": {
+          "cactusLarge": 65826,
+          "cactusSmall": 62318,
+          "none": 71856,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            383,
+            0,
+            0,
+            199617,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            189084,
+            10916,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.613037109375,
+        "bellman_target_gap_mean": 0.005633122147992253,
+        "bootstrap_gap_mean": 0.005690022371709347,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.019324660301208496,
+          1.473330020904541
+        ],
+        "double_gather_mean": 1.6048839092254639,
+        "next_states": 4096,
+        "target_max_mean": 1.6105737686157227
+      }
+    },
+    "700000": {
+      "replay": {
+        "actions": [
+          53588,
+          67944,
+          78468
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00135,
+        "distance_visible": {
+          "counts": [
+            24271,
+            10879,
+            10882,
+            22044,
+            44924,
+            35570
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.888795,
+        "kind": {
+          "cactusLarge": 75993,
+          "cactusSmall": 72577,
+          "none": 51430,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            270,
+            0,
+            0,
+            199730,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            177759,
+            22241,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.65234375,
+        "bellman_target_gap_mean": 0.015759203229099513,
+        "bootstrap_gap_mean": 0.015918387100100517,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.07649257779121399,
+          5.739440441131592
+        ],
+        "double_gather_mean": 1.820129156112671,
+        "next_states": 4096,
+        "target_max_mean": 1.8360477685928345
+      }
+    },
+    "800000": {
+      "replay": {
+        "actions": [
+          60675,
+          77029,
+          62296
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001245,
+        "distance_visible": {
+          "counts": [
+            25239,
+            11138,
+            11135,
+            22632,
+            45992,
+            36122
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.85741,
+        "kind": {
+          "cactusLarge": 78487,
+          "cactusSmall": 73771,
+          "none": 47742,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            249,
+            0,
+            0,
+            199751,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            171482,
+            28518,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.67529296875,
+        "bellman_target_gap_mean": 0.0065940771717578174,
+        "bootstrap_gap_mean": 0.006660684011876583,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.02141132950782776,
+          1.6825103759765625
+        ],
+        "double_gather_mean": 1.9625563621520996,
+        "next_states": 4096,
+        "target_max_mean": 1.9692171812057495
+      }
+    },
+    "900000": {
+      "replay": {
+        "actions": [
+          66278,
+          76400,
+          57322
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001155,
+        "distance_visible": {
+          "counts": [
+            26167,
+            11426,
+            11427,
+            23241,
+            47120,
+            36165
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.835525,
+        "kind": {
+          "cactusLarge": 78621,
+          "cactusSmall": 76925,
+          "none": 44454,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            231,
+            0,
+            0,
+            199769,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            167105,
+            32895,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.711669921875,
+        "bellman_target_gap_mean": 0.006645635012537241,
+        "bootstrap_gap_mean": 0.006712762638926506,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.04335784912109375,
+          0.8978772163391113
+        ],
+        "double_gather_mean": 2.1035823822021484,
+        "next_states": 4096,
+        "target_max_mean": 2.110295295715332
+      }
+    }
+  },
+  "DDQN-C": {
+    "100000": {
+      "replay": {
+        "actions": [
+          32859,
+          33780,
+          33361
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            0
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00362,
+        "distance_visible": {
+          "counts": [
+            1098,
+            1915,
+            1915,
+            3830,
+            8386,
+            15583
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 16094,
+          "cactusSmall": 16633,
+          "none": 67273,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            362,
+            0,
+            0,
+            99638,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 100000,
+        "speed": {
+          "counts": [
+            100000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.421142578125,
+        "bellman_target_gap_mean": 0.008690389897674322,
+        "bootstrap_gap_mean": 0.008778171613812447,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.003429204225540161,
+          0.03272072970867157,
+          0.3038334846496582
+        ],
+        "double_gather_mean": 0.1388816237449646,
+        "next_states": 4096,
+        "target_max_mean": 0.1476598083972931
+      }
+    },
+    "1000000": {
+      "replay": {
+        "actions": [
+          60826,
+          72594,
+          66580
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001185,
+        "distance_visible": {
+          "counts": [
+            25663,
+            11106,
+            11114,
+            22672,
+            45997,
+            37546
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.815105,
+        "kind": {
+          "cactusLarge": 77727,
+          "cactusSmall": 76371,
+          "none": 45902,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            237,
+            0,
+            0,
+            199763,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            163021,
+            36979,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.592529296875,
+        "bellman_target_gap_mean": 0.007064530136995017,
+        "bootstrap_gap_mean": 0.0071358890272676945,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.026299476623535156,
+          1.1106491088867188
+        ],
+        "double_gather_mean": 2.043351411819458,
+        "next_states": 4096,
+        "target_max_mean": 2.0504872798919678
+      }
+    },
+    "200000": {
+      "replay": {
+        "actions": [
+          66524,
+          66420,
+          67056
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003585,
+        "distance_visible": {
+          "counts": [
+            2637,
+            3985,
+            3985,
+            7970,
+            17327,
+            31152
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 34445,
+          "cactusSmall": 32611,
+          "none": 132944,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            717,
+            0,
+            0,
+            199283,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.711181640625,
+        "bellman_target_gap_mean": 0.0037234409409575165,
+        "bootstrap_gap_mean": 0.003761051455512643,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.013255074620246887,
+          0.3097130060195923
+        ],
+        "double_gather_mean": 0.11693970859050751,
+        "next_states": 4096,
+        "target_max_mean": 0.12070076912641525
+      }
+    },
+    "300000": {
+      "replay": {
+        "actions": [
+          68608,
+          65368,
+          66024
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003455,
+        "distance_visible": {
+          "counts": [
+            4179,
+            4450,
+            4450,
+            8900,
+            19109,
+            31251
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 36360,
+          "cactusSmall": 35979,
+          "none": 127661,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            691,
+            0,
+            0,
+            199309,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.51416015625,
+        "bellman_target_gap_mean": 0.006670670793391764,
+        "bootstrap_gap_mean": 0.0067380513064563274,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.029017746448516846,
+          0.1330549716949463
+        ],
+        "double_gather_mean": 0.2693041265010834,
+        "next_states": 4096,
+        "target_max_mean": 0.2760421633720398
+      }
+    },
+    "400000": {
+      "replay": {
+        "actions": [
+          72437,
+          65658,
+          61905
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00314,
+        "distance_visible": {
+          "counts": [
+            7366,
+            5435,
+            5435,
+            10870,
+            23049,
+            31482
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 40205,
+          "cactusSmall": 43432,
+          "none": 116363,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            628,
+            0,
+            0,
+            199372,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.69775390625,
+        "bellman_target_gap_mean": 0.003976887250319123,
+        "bootstrap_gap_mean": 0.004017057828605175,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.015035867691040039,
+          0.3560619354248047
+        ],
+        "double_gather_mean": 0.5782995223999023,
+        "next_states": 4096,
+        "target_max_mean": 0.5823166370391846
+      }
+    },
+    "500000": {
+      "replay": {
+        "actions": [
+          73550,
+          66280,
+          60170
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00252,
+        "distance_visible": {
+          "counts": [
+            13319,
+            7417,
+            7414,
+            14850,
+            30831,
+            32335
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.991975,
+        "kind": {
+          "cactusLarge": 52296,
+          "cactusSmall": 53870,
+          "none": 93834,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            504,
+            0,
+            0,
+            199496,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            198395,
+            1605,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.449462890625,
+        "bellman_target_gap_mean": 0.01019564484246075,
+        "bootstrap_gap_mean": 0.010298631154000759,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.004773378372192383,
+          0.034952253103256226,
+          0.36668968200683594
+        ],
+        "double_gather_mean": 0.9809800982475281,
+        "next_states": 4096,
+        "target_max_mean": 0.9912786483764648
+      }
+    },
+    "600000": {
+      "replay": {
+        "actions": [
+          73024,
+          63191,
+          63785
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.002045,
+        "distance_visible": {
+          "counts": [
+            17786,
+            8837,
+            8835,
+            17749,
+            36360,
+            34100
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.963225,
+        "kind": {
+          "cactusLarge": 61568,
+          "cactusSmall": 62099,
+          "none": 76333,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            409,
+            0,
+            0,
+            199591,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            192645,
+            7355,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.645263671875,
+        "bellman_target_gap_mean": 0.006562773110345006,
+        "bootstrap_gap_mean": 0.006629063747823238,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.032663971185684204,
+          0.46523523330688477
+        ],
+        "double_gather_mean": 1.267798900604248,
+        "next_states": 4096,
+        "target_max_mean": 1.274428129196167
+      }
+    },
+    "700000": {
+      "replay": {
+        "actions": [
+          73609,
+          64168,
+          62223
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001905,
+        "distance_visible": {
+          "counts": [
+            18986,
+            9206,
+            9207,
+            18538,
+            37811,
+            34786
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.94463,
+        "kind": {
+          "cactusLarge": 64675,
+          "cactusSmall": 63859,
+          "none": 71466,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            381,
+            0,
+            0,
+            199619,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            188926,
+            11074,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.466552734375,
+        "bellman_target_gap_mean": 0.007792172078043222,
+        "bootstrap_gap_mean": 0.007870880886912346,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0024842023849487305,
+          0.031361524015665054,
+          0.18328475952148438
+        ],
+        "double_gather_mean": 1.5271265506744385,
+        "next_states": 4096,
+        "target_max_mean": 1.5349974632263184
+      }
+    },
+    "800000": {
+      "replay": {
+        "actions": [
+          69456,
+          73894,
+          56650
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.004925,
+        "collision_fraction": 0.00141,
+        "distance_visible": {
+          "counts": [
+            23352,
+            10405,
+            10414,
+            21129,
+            42753,
+            37510
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.829235,
+        "kind": {
+          "cactusLarge": 72430,
+          "cactusSmall": 72946,
+          "none": 54437,
+          "pterodactyl": 187
+        },
+        "reward": {
+          "counts": [
+            282,
+            0,
+            0,
+            199718,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            165847,
+            33168,
+            985,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.574951171875,
+        "bellman_target_gap_mean": 0.00809393928386271,
+        "bootstrap_gap_mean": 0.00817569624632597,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.03344951570034027,
+          1.053564190864563
+        ],
+        "double_gather_mean": 1.736630916595459,
+        "next_states": 4096,
+        "target_max_mean": 1.7448065280914307
+      }
+    },
+    "900000": {
+      "replay": {
+        "actions": [
+          63449,
+          78747,
+          57804
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.004925,
+        "collision_fraction": 0.001055,
+        "distance_visible": {
+          "counts": [
+            26594,
+            11223,
+            11237,
+            22953,
+            46496,
+            39722
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.74932,
+        "kind": {
+          "cactusLarge": 79079,
+          "cactusSmall": 78959,
+          "none": 41775,
+          "pterodactyl": 187
+        },
+        "reward": {
+          "counts": [
+            211,
+            0,
+            0,
+            199789,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            149864,
+            49151,
+            985,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.68603515625,
+        "bellman_target_gap_mean": 0.010573792224749922,
+        "bootstrap_gap_mean": 0.010680598206818104,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.042899876832962036,
+          1.2674813270568848
+        ],
+        "double_gather_mean": 1.8611787557601929,
+        "next_states": 4096,
+        "target_max_mean": 1.8718593120574951
+      }
+    }
+  },
+  "DQN-A": {
+    "100000": {
+      "replay": {
+        "actions": [
+          33119,
+          33811,
+          33070
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            0
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00361,
+        "distance_visible": {
+          "counts": [
+            1163,
+            1945,
+            1945,
+            3890,
+            8452,
+            15651
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 15081,
+          "cactusSmall": 17965,
+          "none": 66954,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            361,
+            0,
+            0,
+            99639,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 100000,
+        "speed": {
+          "counts": [
+            100000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.570556640625,
+        "bellman_target_gap_mean": 0.01495908536016941,
+        "bootstrap_gap_mean": 0.015110187232494354,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.05956660583615303,
+          0.5517096519470215
+        ],
+        "double_gather_mean": 0.2500179708003998,
+        "next_states": 4096,
+        "target_max_mean": 0.26512813568115234
+      }
+    },
+    "1000000": {
+      "replay": {
+        "actions": [
+          62197,
+          63562,
+          74241
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.000575,
+        "collision_fraction": 0.00155,
+        "distance_visible": {
+          "counts": [
+            22746,
+            10355,
+            10362,
+            20916,
+            42678,
+            34486
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.915465,
+        "kind": {
+          "cactusLarge": 72739,
+          "cactusSmall": 68747,
+          "none": 58457,
+          "pterodactyl": 57
+        },
+        "reward": {
+          "counts": [
+            310,
+            0,
+            0,
+            199690,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            183093,
+            16792,
+            115,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.5244140625,
+        "bellman_target_gap_mean": 0.006634527565911412,
+        "bootstrap_gap_mean": 0.006701542995870113,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.029137253761291504,
+          0.15517568588256836
+        ],
+        "double_gather_mean": 2.553253412246704,
+        "next_states": 4096,
+        "target_max_mean": 2.559954881668091
+      }
+    },
+    "200000": {
+      "replay": {
+        "actions": [
+          66243,
+          67048,
+          66709
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00358,
+        "distance_visible": {
+          "counts": [
+            2738,
+            4000,
+            4000,
+            8000,
+            17346,
+            31396
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 31497,
+          "cactusSmall": 35983,
+          "none": 132520,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            716,
+            0,
+            0,
+            199284,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.51953125,
+        "bellman_target_gap_mean": 0.009049893328920007,
+        "bootstrap_gap_mean": 0.009141306392848492,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.04347524046897888,
+          0.33989429473876953
+        ],
+        "double_gather_mean": 0.4255119860172272,
+        "next_states": 4096,
+        "target_max_mean": 0.4346533417701721
+      }
+    },
+    "300000": {
+      "replay": {
+        "actions": [
+          65931,
+          67506,
+          66563
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003445,
+        "distance_visible": {
+          "counts": [
+            4241,
+            4485,
+            4485,
+            8970,
+            19166,
+            31183
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 34662,
+          "cactusSmall": 37868,
+          "none": 127470,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            689,
+            0,
+            0,
+            199311,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.3759765625,
+        "bellman_target_gap_mean": 0.008265959490090609,
+        "bootstrap_gap_mean": 0.008349454030394554,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.004625082015991211,
+          0.027441740036010742,
+          0.21862578392028809
+        ],
+        "double_gather_mean": 0.7320723533630371,
+        "next_states": 4096,
+        "target_max_mean": 0.7404217720031738
+      }
+    },
+    "400000": {
+      "replay": {
+        "actions": [
+          65577,
+          68010,
+          66413
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003145,
+        "distance_visible": {
+          "counts": [
+            7358,
+            5520,
+            5520,
+            11040,
+            23084,
+            30956
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 39295,
+          "cactusSmall": 44183,
+          "none": 116522,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            629,
+            0,
+            0,
+            199371,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.552978515625,
+        "bellman_target_gap_mean": 0.007860450558364391,
+        "bootstrap_gap_mean": 0.00793984904885292,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.03686271607875824,
+          0.22380638122558594
+        ],
+        "double_gather_mean": 1.1931638717651367,
+        "next_states": 4096,
+        "target_max_mean": 1.201103687286377
+      }
+    },
+    "500000": {
+      "replay": {
+        "actions": [
+          63775,
+          71321,
+          64904
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00262,
+        "distance_visible": {
+          "counts": [
+            12436,
+            7178,
+            7181,
+            14391,
+            29702,
+            31729
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.98978,
+        "kind": {
+          "cactusLarge": 51344,
+          "cactusSmall": 51273,
+          "none": 97383,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            524,
+            0,
+            0,
+            199476,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            197956,
+            2044,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.440673828125,
+        "bellman_target_gap_mean": 0.01199981982819736,
+        "bootstrap_gap_mean": 0.012121030129492283,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.003269016742706299,
+          0.04450571537017822,
+          0.48461151123046875
+        ],
+        "double_gather_mean": 1.5641438961029053,
+        "next_states": 4096,
+        "target_max_mean": 1.5762649774551392
+      }
+    },
+    "600000": {
+      "replay": {
+        "actions": [
+          62055,
+          66777,
+          71168
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00191,
+        "distance_visible": {
+          "counts": [
+            19130,
+            9327,
+            9329,
+            18791,
+            38496,
+            33363
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.95327,
+        "kind": {
+          "cactusLarge": 65683,
+          "cactusSmall": 62753,
+          "none": 71564,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            382,
+            0,
+            0,
+            199618,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            190654,
+            9346,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.56640625,
+        "bellman_target_gap_mean": 0.0059089947212487455,
+        "bootstrap_gap_mean": 0.005968681536614895,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.025771737098693848,
+          0.29936420917510986
+        ],
+        "double_gather_mean": 1.8538012504577637,
+        "next_states": 4096,
+        "target_max_mean": 1.8597699403762817
+      }
+    },
+    "700000": {
+      "replay": {
+        "actions": [
+          63007,
+          61547,
+          75446
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.000345,
+        "collision_fraction": 0.00153,
+        "distance_visible": {
+          "counts": [
+            22670,
+            10385,
+            10384,
+            20964,
+            42846,
+            34791
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.91869,
+        "kind": {
+          "cactusLarge": 71994,
+          "cactusSmall": 69987,
+          "none": 57960,
+          "pterodactyl": 59
+        },
+        "reward": {
+          "counts": [
+            306,
+            0,
+            0,
+            199694,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            183738,
+            16193,
+            69,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.560791015625,
+        "bellman_target_gap_mean": 0.005647143605165184,
+        "bootstrap_gap_mean": 0.005704185459762812,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.018479764461517334,
+          0.49813365936279297
+        ],
+        "double_gather_mean": 2.0985710620880127,
+        "next_states": 4096,
+        "target_max_mean": 2.1042752265930176
+      }
+    },
+    "800000": {
+      "replay": {
+        "actions": [
+          63978,
+          64883,
+          71139
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.000345,
+        "collision_fraction": 0.00146,
+        "distance_visible": {
+          "counts": [
+            23347,
+            10562,
+            10567,
+            21331,
+            43698,
+            35004
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.91197,
+        "kind": {
+          "cactusLarge": 75105,
+          "cactusSmall": 69345,
+          "none": 55491,
+          "pterodactyl": 59
+        },
+        "reward": {
+          "counts": [
+            292,
+            0,
+            0,
+            199708,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            182394,
+            17537,
+            69,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.65283203125,
+        "bellman_target_gap_mean": 0.004148736884817481,
+        "bootstrap_gap_mean": 0.004190643317997456,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.019335389137268066,
+          0.5558912754058838
+        ],
+        "double_gather_mean": 2.253002166748047,
+        "next_states": 4096,
+        "target_max_mean": 2.257192850112915
+      }
+    },
+    "900000": {
+      "replay": {
+        "actions": [
+          64074,
+          64562,
+          71364
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.000575,
+        "collision_fraction": 0.001495,
+        "distance_visible": {
+          "counts": [
+            23205,
+            10433,
+            10444,
+            21073,
+            43234,
+            35127
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.91303,
+        "kind": {
+          "cactusLarge": 73712,
+          "cactusSmall": 69747,
+          "none": 56484,
+          "pterodactyl": 57
+        },
+        "reward": {
+          "counts": [
+            299,
+            0,
+            0,
+            199701,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            182606,
+            17279,
+            115,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.317138671875,
+        "bellman_target_gap_mean": 0.016504140682518483,
+        "bootstrap_gap_mean": 0.016670849174261093,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.014608263969421387,
+          0.042172133922576904,
+          1.4393047094345093
+        ],
+        "double_gather_mean": 2.395636796951294,
+        "next_states": 4096,
+        "target_max_mean": 2.4123077392578125
+      }
+    }
+  },
+  "DQN-B": {
+    "100000": {
+      "replay": {
+        "actions": [
+          33069,
+          33614,
+          33317
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            0
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00362,
+        "distance_visible": {
+          "counts": [
+            1078,
+            1940,
+            1940,
+            3880,
+            8410,
+            15496
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 15826,
+          "cactusSmall": 16918,
+          "none": 67256,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            362,
+            0,
+            0,
+            99638,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 100000,
+        "speed": {
+          "counts": [
+            100000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.46728515625,
+        "bellman_target_gap_mean": 0.004884639107622206,
+        "bootstrap_gap_mean": 0.004933978896588087,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0010740458965301514,
+          0.016113854944705963,
+          0.06911778450012207
+        ],
+        "double_gather_mean": 0.3141365051269531,
+        "next_states": 4096,
+        "target_max_mean": 0.3190705180168152
+      }
+    },
+    "1000000": {
+      "replay": {
+        "actions": [
+          61951,
+          69481,
+          68568
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 5e-05,
+        "collision_fraction": 0.00141,
+        "distance_visible": {
+          "counts": [
+            23850,
+            10643,
+            10650,
+            21597,
+            44028,
+            35392
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.86971,
+        "kind": {
+          "cactusLarge": 72175,
+          "cactusSmall": 73985,
+          "none": 53840,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            282,
+            0,
+            0,
+            199718,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            173942,
+            26048,
+            10,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.64501953125,
+        "bellman_target_gap_mean": 0.006107085663825273,
+        "bootstrap_gap_mean": 0.006168773397803307,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.016091108322143555,
+          2.4195873737335205
+        ],
+        "double_gather_mean": 2.5698161125183105,
+        "next_states": 4096,
+        "target_max_mean": 2.5759849548339844
+      }
+    },
+    "200000": {
+      "replay": {
+        "actions": [
+          66766,
+          66131,
+          67103
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003565,
+        "distance_visible": {
+          "counts": [
+            2806,
+            4035,
+            4035,
+            8073,
+            17547,
+            31282
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 32047,
+          "cactusSmall": 35731,
+          "none": 132222,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            713,
+            0,
+            0,
+            199287,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.529541015625,
+        "bellman_target_gap_mean": 0.006991637921892106,
+        "bootstrap_gap_mean": 0.007062260527163744,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.028291016817092896,
+          0.21583852171897888
+        ],
+        "double_gather_mean": 0.5412075519561768,
+        "next_states": 4096,
+        "target_max_mean": 0.5482698678970337
+      }
+    },
+    "300000": {
+      "replay": {
+        "actions": [
+          65207,
+          65468,
+          69325
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003395,
+        "distance_visible": {
+          "counts": [
+            4710,
+            4620,
+            4620,
+            9240,
+            19762,
+            31440
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 34656,
+          "cactusSmall": 39736,
+          "none": 125608,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            679,
+            0,
+            0,
+            199321,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.67431640625,
+        "bellman_target_gap_mean": 0.004074354702606797,
+        "bootstrap_gap_mean": 0.0041155098006129265,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.018007010221481323,
+          0.3022805452346802
+        ],
+        "double_gather_mean": 1.0503530502319336,
+        "next_states": 4096,
+        "target_max_mean": 1.0544686317443848
+      }
+    },
+    "400000": {
+      "replay": {
+        "actions": [
+          65369,
+          64741,
+          69890
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003165,
+        "distance_visible": {
+          "counts": [
+            7026,
+            5425,
+            5425,
+            10847,
+            22849,
+            31115
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 41964,
+          "cactusSmall": 40723,
+          "none": 117313,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            633,
+            0,
+            0,
+            199367,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.603759765625,
+        "bellman_target_gap_mean": 0.004882847182452679,
+        "bootstrap_gap_mean": 0.004932168871164322,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.02087271213531494,
+          0.42101430892944336
+        ],
+        "double_gather_mean": 1.394278883934021,
+        "next_states": 4096,
+        "target_max_mean": 1.3992109298706055
+      }
+    },
+    "500000": {
+      "replay": {
+        "actions": [
+          66003,
+          59052,
+          74945
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00269,
+        "distance_visible": {
+          "counts": [
+            11752,
+            7043,
+            7043,
+            14103,
+            29265,
+            30990
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.993215,
+        "kind": {
+          "cactusLarge": 53335,
+          "cactusSmall": 46861,
+          "none": 99804,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            538,
+            0,
+            0,
+            199462,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            198643,
+            1357,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.643310546875,
+        "bellman_target_gap_mean": 0.006268802876584232,
+        "bootstrap_gap_mean": 0.00633212411776185,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.026167064905166626,
+          0.4783751964569092
+        ],
+        "double_gather_mean": 1.7180410623550415,
+        "next_states": 4096,
+        "target_max_mean": 1.7243733406066895
+      }
+    },
+    "600000": {
+      "replay": {
+        "actions": [
+          64420,
+          60487,
+          75093
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00194,
+        "distance_visible": {
+          "counts": [
+            18839,
+            9250,
+            9250,
+            18624,
+            38034,
+            33248
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.951475,
+        "kind": {
+          "cactusLarge": 64298,
+          "cactusSmall": 62947,
+          "none": 72755,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            388,
+            0,
+            0,
+            199612,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            190295,
+            9705,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.63037109375,
+        "bellman_target_gap_mean": 0.003141737636178732,
+        "bootstrap_gap_mean": 0.003173472359776497,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.013564705848693848,
+          0.5092229843139648
+        ],
+        "double_gather_mean": 1.9631527662277222,
+        "next_states": 4096,
+        "target_max_mean": 1.9663262367248535
+      }
+    },
+    "700000": {
+      "replay": {
+        "actions": [
+          60296,
+          71052,
+          68652
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.00135,
+        "collision_fraction": 0.001355,
+        "distance_visible": {
+          "counts": [
+            24117,
+            10686,
+            10677,
+            21680,
+            44080,
+            36554
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.856745,
+        "kind": {
+          "cactusLarge": 74439,
+          "cactusSmall": 73212,
+          "none": 52206,
+          "pterodactyl": 143
+        },
+        "reward": {
+          "counts": [
+            271,
+            0,
+            0,
+            199729,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            171349,
+            28381,
+            270,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.66162109375,
+        "bellman_target_gap_mean": 0.005694635384716093,
+        "bootstrap_gap_mean": 0.00575215695425868,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.023511826992034912,
+          0.5886187553405762
+        ],
+        "double_gather_mean": 2.174931764602661,
+        "next_states": 4096,
+        "target_max_mean": 2.1806840896606445
+      }
+    },
+    "800000": {
+      "replay": {
+        "actions": [
+          57495,
+          72024,
+          70481
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.00135,
+        "collision_fraction": 0.00125,
+        "distance_visible": {
+          "counts": [
+            25268,
+            11217,
+            11214,
+            22755,
+            46216,
+            35511
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.855075,
+        "kind": {
+          "cactusLarge": 78511,
+          "cactusSmall": 73527,
+          "none": 47819,
+          "pterodactyl": 143
+        },
+        "reward": {
+          "counts": [
+            250,
+            0,
+            0,
+            199750,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            171015,
+            28715,
+            270,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.3251953125,
+        "bellman_target_gap_mean": 0.008624116787686945,
+        "bootstrap_gap_mean": 0.00871122907847166,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.004802584648132324,
+          0.02744048833847046,
+          1.8876662254333496
+        ],
+        "double_gather_mean": 2.3281521797180176,
+        "next_states": 4096,
+        "target_max_mean": 2.3368635177612305
+      }
+    },
+    "900000": {
+      "replay": {
+        "actions": [
+          59353,
+          71470,
+          69177
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001485,
+        "distance_visible": {
+          "counts": [
+            23329,
+            10779,
+            10789,
+            21772,
+            44297,
+            33094
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.9182,
+        "kind": {
+          "cactusLarge": 73541,
+          "cactusSmall": 70519,
+          "none": 55940,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            297,
+            0,
+            0,
+            199703,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            183640,
+            16360,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.42041015625,
+        "bellman_target_gap_mean": 0.0074475180683657525,
+        "bootstrap_gap_mean": 0.00752274552360177,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.003975629806518555,
+          0.023813486099243164,
+          0.5774741172790527
+        ],
+        "double_gather_mean": 2.4510223865509033,
+        "next_states": 4096,
+        "target_max_mean": 2.458545207977295
+      }
+    }
+  },
+  "DQN-C": {
+    "100000": {
+      "replay": {
+        "actions": [
+          32710,
+          34337,
+          32953
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            0
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00359,
+        "distance_visible": {
+          "counts": [
+            1187,
+            1950,
+            1950,
+            3900,
+            8531,
+            15698
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 16404,
+          "cactusSmall": 16812,
+          "none": 66784,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            359,
+            0,
+            0,
+            99641,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 100000,
+        "speed": {
+          "counts": [
+            100000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.67822265625,
+        "bellman_target_gap_mean": 0.0030862110061571,
+        "bootstrap_gap_mean": 0.0031173848547041416,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.016940809786319733,
+          0.12466263771057129
+        ],
+        "double_gather_mean": 0.3282078802585602,
+        "next_states": 4096,
+        "target_max_mean": 0.3313252925872803
+      }
+    },
+    "1000000": {
+      "replay": {
+        "actions": [
+          70370,
+          65890,
+          63740
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.002095,
+        "collision_fraction": 0.001295,
+        "distance_visible": {
+          "counts": [
+            24675,
+            10999,
+            11001,
+            22294,
+            45366,
+            36285
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.866925,
+        "kind": {
+          "cactusLarge": 74846,
+          "cactusSmall": 75717,
+          "none": 49380,
+          "pterodactyl": 57
+        },
+        "reward": {
+          "counts": [
+            259,
+            0,
+            0,
+            199741,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            173385,
+            26196,
+            419,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.466552734375,
+        "bellman_target_gap_mean": 0.010303956046700478,
+        "bootstrap_gap_mean": 0.010408036410808563,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0034346580505371094,
+          0.039212167263031006,
+          0.4918527603149414
+        ],
+        "double_gather_mean": 2.5704104900360107,
+        "next_states": 4096,
+        "target_max_mean": 2.5808184146881104
+      }
+    },
+    "200000": {
+      "replay": {
+        "actions": [
+          65398,
+          69167,
+          65435
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00355,
+        "distance_visible": {
+          "counts": [
+            2955,
+            4070,
+            4070,
+            8140,
+            17727,
+            31319
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 35275,
+          "cactusSmall": 33006,
+          "none": 131719,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            710,
+            0,
+            0,
+            199290,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.75390625,
+        "bellman_target_gap_mean": 0.0023787004477344455,
+        "bootstrap_gap_mean": 0.002402727724984288,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.011311352252960205,
+          0.2596275806427002
+        ],
+        "double_gather_mean": 0.4966159462928772,
+        "next_states": 4096,
+        "target_max_mean": 0.49901866912841797
+      }
+    },
+    "300000": {
+      "replay": {
+        "actions": [
+          67553,
+          66602,
+          65845
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00341,
+        "distance_visible": {
+          "counts": [
+            4667,
+            4600,
+            4600,
+            9200,
+            19760,
+            31224
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 36804,
+          "cactusSmall": 37247,
+          "none": 125949,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            682,
+            0,
+            0,
+            199318,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.671875,
+        "bellman_target_gap_mean": 0.008174563469365239,
+        "bootstrap_gap_mean": 0.008257134817540646,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.027856051921844482,
+          0.5046180486679077
+        ],
+        "double_gather_mean": 1.00504469871521,
+        "next_states": 4096,
+        "target_max_mean": 1.0133018493652344
+      }
+    },
+    "400000": {
+      "replay": {
+        "actions": [
+          70586,
+          63667,
+          65747
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.003155,
+        "distance_visible": {
+          "counts": [
+            7172,
+            5417,
+            5420,
+            10840,
+            22866,
+            31432
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 1.0,
+        "kind": {
+          "cactusLarge": 40409,
+          "cactusSmall": 42738,
+          "none": 116853,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            631,
+            0,
+            0,
+            199369,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            200000,
+            0,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.385986328125,
+        "bellman_target_gap_mean": 0.009597655395045876,
+        "bootstrap_gap_mean": 0.009694601409137249,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.007601320743560791,
+          0.0280626118183136,
+          0.43071484565734863
+        ],
+        "double_gather_mean": 1.3799384832382202,
+        "next_states": 4096,
+        "target_max_mean": 1.3896329402923584
+      }
+    },
+    "500000": {
+      "replay": {
+        "actions": [
+          71865,
+          59218,
+          68917
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.00272,
+        "distance_visible": {
+          "counts": [
+            11353,
+            6875,
+            6873,
+            13753,
+            28426,
+            31690
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.99861,
+        "kind": {
+          "cactusLarge": 49720,
+          "cactusSmall": 49250,
+          "none": 101030,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            544,
+            0,
+            0,
+            199456,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            199722,
+            278,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.42138671875,
+        "bellman_target_gap_mean": 0.012270692344754934,
+        "bootstrap_gap_mean": 0.012394638732075691,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.006323456764221191,
+          0.04667001962661743,
+          0.36743927001953125
+        ],
+        "double_gather_mean": 1.709254503250122,
+        "next_states": 4096,
+        "target_max_mean": 1.721649169921875
+      }
+    },
+    "600000": {
+      "replay": {
+        "actions": [
+          73012,
+          61354,
+          65634
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001955,
+        "distance_visible": {
+          "counts": [
+            18537,
+            9162,
+            9157,
+            18408,
+            37780,
+            33839
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.96002,
+        "kind": {
+          "cactusLarge": 63668,
+          "cactusSmall": 63215,
+          "none": 73117,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            391,
+            0,
+            0,
+            199609,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            192004,
+            7996,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.402587890625,
+        "bellman_target_gap_mean": 0.01124901931732893,
+        "bootstrap_gap_mean": 0.011362645775079727,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.005099833011627197,
+          0.03889727592468262,
+          0.7273203134536743
+        ],
+        "double_gather_mean": 1.9595016241073608,
+        "next_states": 4096,
+        "target_max_mean": 1.9708644151687622
+      }
+    },
+    "700000": {
+      "replay": {
+        "actions": [
+          71265,
+          59660,
+          69075
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.0,
+        "collision_fraction": 0.001515,
+        "distance_visible": {
+          "counts": [
+            22776,
+            10411,
+            10410,
+            21021,
+            42958,
+            35192
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.91954,
+        "kind": {
+          "cactusLarge": 72772,
+          "cactusSmall": 69996,
+          "none": 57232,
+          "pterodactyl": 0
+        },
+        "reward": {
+          "counts": [
+            303,
+            0,
+            0,
+            199697,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            183908,
+            16092,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.698486328125,
+        "bellman_target_gap_mean": 0.0031494583119638262,
+        "bootstrap_gap_mean": 0.0031812710221856833,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.015546172857284546,
+          0.43981194496154785
+        ],
+        "double_gather_mean": 2.145850896835327,
+        "next_states": 4096,
+        "target_max_mean": 2.1490321159362793
+      }
+    },
+    "800000": {
+      "replay": {
+        "actions": [
+          68096,
+          60345,
+          71559
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.00191,
+        "collision_fraction": 0.001365,
+        "distance_visible": {
+          "counts": [
+            24323,
+            10815,
+            10813,
+            21922,
+            44359,
+            35611
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.87092,
+        "kind": {
+          "cactusLarge": 75753,
+          "cactusSmall": 71883,
+          "none": 52157,
+          "pterodactyl": 207
+        },
+        "reward": {
+          "counts": [
+            273,
+            0,
+            0,
+            199727,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            174184,
+            25434,
+            382,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.5712890625,
+        "bellman_target_gap_mean": 0.006558071784675121,
+        "bootstrap_gap_mean": 0.006624314934015274,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0,
+          0.02710038423538208,
+          0.5448806285858154
+        ],
+        "double_gather_mean": 2.303759813308716,
+        "next_states": 4096,
+        "target_max_mean": 2.3103840351104736
+      }
+    },
+    "900000": {
+      "replay": {
+        "actions": [
+          68920,
+          68702,
+          62378
+        ],
+        "age_transitions": {
+          "counts": [
+            1000,
+            9000,
+            40000,
+            50000,
+            100000
+          ],
+          "edges": [
+            0,
+            1000,
+            10000,
+            50000,
+            100000,
+            200000
+          ]
+        },
+        "bird_speed_fraction": 0.004005,
+        "collision_fraction": 0.001145,
+        "distance_visible": {
+          "counts": [
+            26137,
+            11344,
+            11342,
+            23055,
+            46621,
+            37164
+          ],
+          "edges": [
+            -600,
+            0,
+            30,
+            60,
+            120,
+            250,
+            600
+          ]
+        },
+        "initial_speed_fraction": 0.81965,
+        "kind": {
+          "cactusLarge": 77845,
+          "cactusSmall": 77554,
+          "none": 44337,
+          "pterodactyl": 264
+        },
+        "reward": {
+          "counts": [
+            229,
+            0,
+            0,
+            199771,
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            -6,
+            -1,
+            0,
+            0.02,
+            0.03,
+            0.035,
+            0.05,
+            1
+          ]
+        },
+        "size": 200000,
+        "speed": {
+          "counts": [
+            163930,
+            35269,
+            801,
+            0,
+            0
+          ],
+          "edges": [
+            0,
+            7,
+            8.5,
+            10,
+            13,
+            15
+          ]
+        },
+        "truncated_fraction": 0.0
+      },
+      "shared_next_states": {
+        "argmax_agreement": 0.473876953125,
+        "bellman_target_gap_mean": 0.00615354479290545,
+        "bootstrap_gap_mean": 0.006215701811015606,
+        "bootstrap_gap_quantiles": [
+          0.0,
+          0.0009177923202514648,
+          0.02520287036895752,
+          0.2970149517059326
+        ],
+        "double_gather_mean": 2.46565842628479,
+        "next_states": 4096,
+        "target_max_mean": 2.471874237060547
+      }
+    }
+  }
+}

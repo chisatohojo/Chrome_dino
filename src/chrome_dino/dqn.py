@@ -1,4 +1,4 @@
-"""The online and target networks and uniform replay for Phase 2 vanilla DQN."""
+"""Online and target networks with uniform replay for DQN and Double DQN."""
 
 import tomllib
 from dataclasses import dataclass
@@ -12,6 +12,7 @@ from torch.nn import functional as F
 
 INPUTS = 27
 ACTIONS = 3
+ALGORITHMS = ("dqn", "double_dqn")
 
 
 @dataclass(frozen=True)
@@ -29,8 +30,11 @@ class DQNConfig:
     epsilon_decay: int = 500_000
     environments: int = 2
     inference_sync_updates: int = 1
+    algorithm: str = "dqn"
 
     def __post_init__(self):
+        if self.algorithm not in ALGORITHMS:
+            raise ValueError(f"unknown DQN algorithm: {self.algorithm!r}")
         integers = (
             self.capacity,
             self.batch,
@@ -161,6 +165,13 @@ def dqn_target(target: nn.Module, batch: Batch, gamma: float):
     return batch.rewards + gamma * future * (~batch.terminated)
 
 
+@torch.no_grad()
+def double_dqn_target(online: nn.Module, target: nn.Module, batch: Batch, gamma: float):
+    actions = online(batch.next_obs).argmax(dim=1, keepdim=True)
+    future = target(batch.next_obs).gather(1, actions).squeeze(1)
+    return batch.rewards + gamma * future * (~batch.terminated)
+
+
 class DQN:
     def __init__(self, config: DQNConfig, initialization: int, device="cpu"):
         self.config = config
@@ -186,7 +197,10 @@ class DQN:
             self.actor.load_state_dict(self.online.state_dict())
 
     def update(self, batch: Batch, measure=False):
-        expected = dqn_target(self.target, batch, self.config.gamma)
+        if self.config.algorithm == "double_dqn":
+            expected = double_dqn_target(self.online, self.target, batch, self.config.gamma)
+        else:
+            expected = dqn_target(self.target, batch, self.config.gamma)
         logits = self.online(batch.obs)
         q = logits.gather(1, batch.actions[:, None]).squeeze(1)
         loss = F.smooth_l1_loss(q, expected)

@@ -1,0 +1,15 @@
+[dqn]
+algorithm = "double_dqn"
+learning_rate = 0.0003
+gamma = 0.99
+capacity = 200000
+warmup = 10000
+batch = 64
+update_every = 4
+target_every = 2000
+clip_norm = 10.0
+epsilon_initial = 1.0
+epsilon_final = 0.05
+epsilon_decay = 500000
+environments = 2
+inference_sync_updates = 1

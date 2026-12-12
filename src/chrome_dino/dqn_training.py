@@ -30,6 +30,12 @@ def digest_state(state) -> str:
     return hashlib.sha256(json.dumps(state, sort_keys=True, allow_nan=False).encode()).hexdigest()
 
 
+def normalized_manifest(manifest):
+    if "dqn" not in manifest:
+        return manifest
+    return {**manifest, "dqn": {"algorithm": "dqn", **manifest["dqn"]}}
+
+
 def save_immutable(path: Path, data) -> Path:
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists():
@@ -172,7 +178,7 @@ def train(
     metadata = path / "manifest.json"
     if metadata.exists():
         recorded = json.loads(metadata.read_text(encoding="utf-8"))
-        if recorded != manifest or resume is None:
+        if normalized_manifest(recorded) != manifest or resume is None:
             raise ValueError("use the same configuration and an explicit resume checkpoint")
     else:
         if resume is not None:
@@ -187,7 +193,7 @@ def train(
     steps = next_seed = 0
     total_wall = 0.0
     if state is not None:
-        if state["manifest"] != manifest or state["step"] >= budget:
+        if normalized_manifest(state["manifest"]) != manifest or state["step"] >= budget:
             raise ValueError("checkpoint manifest differs or target is already reached")
         if seeds[: state["next_seed"]] != state["reserved_seeds"]:
             raise ValueError("checkpoint seed reservations differ")

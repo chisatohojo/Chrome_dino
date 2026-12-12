@@ -1,0 +1,20 @@
+{
+  "DDQN-A": {
+    "allocation_sha256": "0bb78353e547e4ed691885158c2fe7b81432b31fb56bbaf8864bb42e30b40356",
+    "initial_tensor_sha256": "30065ef9defd7d544f1d4bd21e549dcdc490a821fd0d1eb3d49b93fe7b3486bd",
+    "paired_to": "DQN-A",
+    "warmup_tensor_sha256": "30065ef9defd7d544f1d4bd21e549dcdc490a821fd0d1eb3d49b93fe7b3486bd"
+  },
+  "DDQN-B": {
+    "allocation_sha256": "f34c73960fa5531c2d2a19ac2d27ebefe18aee1322c5d437ce9b09732a4f42c0",
+    "initial_tensor_sha256": "f401bd8eafca628b5037aa5f6b7062f6f16f9dc7d6592092688f87704c49fa72",
+    "paired_to": "DQN-B",
+    "warmup_tensor_sha256": "f401bd8eafca628b5037aa5f6b7062f6f16f9dc7d6592092688f87704c49fa72"
+  },
+  "DDQN-C": {
+    "allocation_sha256": "d9473b77fbb39dea58ef07680c8acd46ba62abf5faace3c62a7da631fc7eeb78",
+    "initial_tensor_sha256": "1460e4080b163e3684806c305391835afe340aab2bed60527ee73cf756838be4",
+    "paired_to": "DQN-C",
+    "warmup_tensor_sha256": "1460e4080b163e3684806c305391835afe340aab2bed60527ee73cf756838be4"
+  }
+}

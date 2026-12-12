@@ -13,8 +13,8 @@ from . import CHROMIUM_ENV_VERSION
 from .chromium_observation import OBSERVATION_VERSION
 from .chromium_replay import record_episode, verify_replay
 from .controls import ACTION_KEYS
-from .dqn import QNetwork
-from .dqn_training import ChromeBatch, Episode, digest_file, write_event
+from .dqn import ALGORITHMS, QNetwork
+from .dqn_training import ChromeBatch, Episode, digest_file, normalized_manifest, write_event
 from .evaluation import EXPECTED_BUILD, aggregate, locked_env, save_json
 from .evaluation_seeds import phase1_seeds
 
@@ -25,7 +25,9 @@ VIDEO_INDEX = 0
 
 def load_weights(path: Path):
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
-    manifest = checkpoint["manifest"]
+    manifest = checkpoint["manifest"] = normalized_manifest(checkpoint["manifest"])
+    if manifest.get("dqn", {}).get("algorithm", "dqn") not in ALGORITHMS:
+        raise ValueError("unrecognized checkpoint algorithm")
     if (manifest["browser"], manifest["environment_version"], manifest["observation"]) != (
         EXPECTED_BUILD,
         CHROMIUM_ENV_VERSION,

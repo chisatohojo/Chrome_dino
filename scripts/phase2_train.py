@@ -199,7 +199,7 @@ def main():
     import torch
 
     from chrome_dino.dqn import DQNConfig
-    from chrome_dino.dqn_training import digest_state, train
+    from chrome_dino.dqn_training import digest_state, normalized_manifest, train
 
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
@@ -210,7 +210,9 @@ def main():
     else:
         completed = args.root / args.experiment / f"complete-{args.transitions:07d}.json"
         if completed.is_file() and args.resume is None:
-            saved = json.loads(completed.with_name("manifest.json").read_text())
+            saved = normalized_manifest(
+                json.loads(completed.with_name("manifest.json").read_text())
+            )
             if (saved["dqn"], saved["device"], saved["seeds_sha256"]) != (
                 asdict(config),
                 args.device,

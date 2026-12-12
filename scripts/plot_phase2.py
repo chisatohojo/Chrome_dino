@@ -230,9 +230,9 @@ def _summaries(rows):
     ]
 
 
-def exploration_diagnostics(root):
+def exploration_diagnostics(root, names=MAIN):
     output = {}
-    for run in MAIN:
+    for run in names:
         rows = [row for row in events(root / run) if row["kind"] == "episode"]
         output[run] = {}
         for tag, bucket in [

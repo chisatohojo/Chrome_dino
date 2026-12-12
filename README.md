@@ -1,5 +1,24 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 3 の Double DQN
+
+通常DQNとDouble DQNを `[dqn].algorithm` で切り替えます。Phase 3はCPU 2環境で、Phase 2のA/B/Cと同じ初期重み・学習乱数から独立に収集を開始します。比較用の `outputs/phase2/` を読み取り専用で参照し、新しい成果物は `outputs/phase3/` に保存します。
+
+```powershell
+$vault = Join-Path $env:LOCALAPPDATA 'ChromeDinoResearch/phase1-v1-final.json'
+.venv/Scripts/python.exe scripts/phase3_train.py prepare --vault $vault
+.venv/Scripts/python.exe scripts/phase3_train.py smoke
+foreach ($run in 'DDQN-A','DDQN-B','DDQN-C') {
+  .venv/Scripts/python.exe scripts/phase3_train.py train $run
+  if ($LASTEXITCODE -ne 0) { throw "Training failed for $run" }
+}
+.venv/Scripts/python.exe scripts/phase3_train.py benchmark
+.venv/Scripts/python.exe scripts/phase3_eval.py
+.venv/Scripts/python.exe scripts/plot_phase3.py
+```
+
+中断した系統は同じ保存先と設定で `train DDQN-A --resume outputs/phase3/DDQN-A/full/0100000.pt` のように直近の完全版から再開します。 `prepare` は評価シード保管担当が実行します。 [Double DQN仕様](docs/DDQN_ARCHITECTURE.md) · [Phase 3実測報告](docs/PHASE_3_REPORT.md)
+
 ## Phase 2 の DQN
 
 Python 3.12 の実験環境で PyTorch を導入します。検証済みの組み合わせは PyTorch 2.8.0+cu128 と Chrome 158.0.8127.108（固定リビジョン）です。モデル推論・学習を CPU で行う場合も同じ構成を使用できます。 [PyTorch の配布元](https://pytorch.org/get-started/previous-versions/)
