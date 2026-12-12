@@ -1,0 +1,8 @@
+# One step represents 1/60 second of simulated time.
+[episode]
+max_steps = 18000
+
+[reward]
+survival = 0.02
+distance_per_pixel = 0.001
+collision = -5.0
