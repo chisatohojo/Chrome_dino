@@ -26,7 +26,9 @@ Phase 0 は各機能の規模が小さいため、`src/chrome_dino/` のモジ�
 
 `scripts/probe_chromium.mjs` が SHA を固定した公式 TypeScript を `outputs/` に取得し、Node.js でメソッドを個別に呼び出します。描画・音声・時刻の依存はテスト用の窓口に置き換え、キーボードイベントを使う試験では上流のキーハンドラを呼びます。障害物の試験には JavaScript 側の消費順に有限の乱数列を渡し、過不足を検出します。Chromium と Mesa Runner のゲーム用乱数は独立しています。
 
-`--traces` の JSON は上流 SHA、形式 `chromium-method-measurements-v1`、フレームレートを持ちます。`scripts/compare_jump_trajectories.py` が出自を確認して Mesa Runner の軌跡と対応させます。Gymnasium とリプレイは Mesa Runner の経路を使い、比較 JSON はリプレイのヘッダー検証で拒否されます。
+`--traces` の JSON は上流 SHA、形式 `chromium-method-measurements-v1`、フレームレートを持ちます。`scripts/compare_jump_trajectories.py` が出自を確認して Mesa Runner の軌跡と対応させます。比較 JSON はリプレイのヘッダー検証で拒否されます。
+
+`ChromiumDino-v0` は `chromium_browser.py` で起動した専用 Chrome のキャンバスを使います。`chromium_bridge.js` はネイティブ更新の時計とイベントを制御し、`chromium_env.py` が Gymnasium に変換します。Chromium 用のリプレイは別ヘッダーとブラウザ識別子を要求します。 [Chromium 環境仕様](CHROMIUM_ENVIRONMENT.md)
 
 ## リプレイ v1
 

@@ -1,5 +1,7 @@
 # ゲーム仕様
 
+Phase 0.2 の `ChromiumDino-v0` はインストール済み Chrome の内蔵ゲームを実行するアダプタです。初期化、固定刻み、乱数、観測、再生条件と Phase 0.1 との照合は [Chromium 環境仕様](CHROMIUM_ENVIRONMENT.md) と [実行結果](PHASE_0_2_REPORT.md) を参照してください。
+
 Phase 0.1 では固定 60 Hz での上流メソッド計測を増やしました。観測と操作の実証例は [行動・観測スキーマ](OBSERVATION_SCHEMA.md)、実測値と一致度は [Chromium 比較](CHROMIUM_COMPARISON.md) に記録しています。
 
 ## Chromium の参照条件

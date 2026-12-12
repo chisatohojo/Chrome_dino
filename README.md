@@ -1,6 +1,32 @@
 # Chrome_dino · Mesa Runner
 
-独自の物理・障害物配置・描画を持つ Mesa Runner と、Chromium の通常デスクトップ版の比較検証を収録しています。Mesa Runner はブラウザなしで動く学習環境です。Chromium は固定 SHA の公式メソッドを検証用に実行し、公式ゲームを操作する場合は Chrome の `chrome://dino/` を使用します。
+独自環境の Mesa Runner と、インストール済み Chrome の内蔵ゲームを操作する `ChromiumDino-v0` を収録しています。Mesa Runner はブラウザなしで動きます。新環境は隔離したヘッドレス Chrome の `chrome://dino/` に固定60 Hzの入力を渡す Gymnasium アダプタです。
+
+## Chrome Dino を Gymnasium から動かす
+
+Windows で Google Chrome をインストールし、下のセットアップで作成した Python 3.12 環境に追加依存を導入します。標準場所に Chrome がない場合は `CHROME_DINO_BINARY` に実行ファイルを指定できます。検証対象は Chrome 158.0.8127.108 です。
+
+~~~powershell
+.venv/Scripts/python.exe -m pip install -e ".[chromium,render,dev]"
+.venv/Scripts/chromium-dino.exe play --seed 7 --record outputs/keyboard.jsonl --snapshots
+.venv/Scripts/chromium-dino.exe replay outputs/keyboard.jsonl --frames outputs/keyboard-frames
+~~~
+
+手動プレイは Enter で開始・再試行、Space または ↑ でジャンプ、↓ でしゃがみ・急降下、F1 でデバッグ切替、F12 で撮影、Esc で終了します。
+
+~~~python
+import gymnasium as gym
+
+from chrome_dino import register_env
+from chrome_dino.controls import Action
+
+register_env()
+with gym.make("ChromiumDino-v0") as env:
+    observation, info = env.reset(seed=7)
+    observation, reward, terminated, truncated, info = env.step(Action.JUMP)
+~~~
+
+アダプタは1ステップずつ進み、`Discrete(3)` と `float32[27]` を使用します。`render_mode="rgb_array"` の `render()` で公式キャンバスをPNG経由のRGB配列に変換します。18,000ステップ上限や報酬は `config=ExperimentConfig.from_toml(...)` で変更できます。観測・リプレイの互換条件は仕様書を参照してください。 [Chromium 環境仕様](docs/CHROMIUM_ENVIRONMENT.md)
 
 ## Windows でセットアップ
 
@@ -69,13 +95,14 @@ $env:CHROMIUM_REFERENCE_DIR = 'outputs/chromium-reference'
 .venv/Scripts/python.exe -m pytest -q
 ```
 
-現行の Gymnasium ID は `MesaRunner-v0` です。Chromium のメソッド検証を Mesa Runner と同じエピソードとして扱わないよう、計測ファイルは参照 SHA を識別子に使います。
+Chromium のメソッド計測ファイルは参照 SHA を、新環境のリプレイはブラウザビルドと環境版を識別子に使います。新環境を含む統合テストでは、上記の参照ファイルを取得したうえで `$env:CHROME_DINO_TEST = '1'` を設定し、pytest を実行します。
 
 - [開発ロードマップ](docs/ROADMAP.md)
 - [ゲーム・観測仕様と Chromium 比較](docs/GAME_SPEC.md)
 - [構成とリプレイ形式](docs/ARCHITECTURE.md)
 - [Phase 0 検証・性能報告](docs/PHASE_0_REPORT.md)
 - [Phase 0.1 検証結果](docs/PHASE_0_1_REPORT.md)
+- [Phase 0.2 実行結果](docs/PHASE_0_2_REPORT.md)
 - [Chromium 項目別比較](docs/CHROMIUM_COMPARISON.md)
 - [行動・観測スキーマと監査](docs/OBSERVATION_SCHEMA.md)
 - [Phase 1 評価プロトコル案](docs/EVALUATION_PROTOCOL.md)

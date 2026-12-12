@@ -92,11 +92,80 @@ def measure(mode: str, episodes: int, directory: Path) -> dict:
             env.close()
 
 
+def measure_chromium(mode: str, episodes: int, directory: Path) -> dict:
+    from chrome_dino.chromium_browser import ChromeDinoBrowser
+    from chrome_dino.chromium_env import ChromiumEnv
+    from chrome_dino.chromium_replay import record_episode
+
+    rng = random.Random(2026)
+    steps = 0
+    config = ExperimentConfig()
+    engine = (
+        ChromeDinoBrowser()
+        if mode == "core"
+        else ChromiumEnv(config, "rgb_array" if mode == "rgb_array" else None)
+    )
+    with engine:
+        engine.reset(seed=0)
+        if mode == "rgb_array":
+            engine.render()
+        root = psutil.Process()
+
+        def memory():
+            rss = 0
+            for process in [root, *root.children(recursive=True)]:
+                try:
+                    rss += process.memory_info().rss
+                except (psutil.NoSuchProcess, psutil.AccessDenied):
+                    continue
+            return rss
+
+        rss = memory()
+        start = time.perf_counter()
+        for episode in range(episodes):
+            engine.reset(seed=rng.getrandbits(63))
+            recording = (
+                record_episode(
+                    directory / f"{episode}.jsonl", engine, snapshots=mode == "snapshots"
+                )
+                if mode in ("actions", "snapshots")
+                else nullcontext()
+            )
+            with recording as record:
+                ended = False
+                while not ended:
+                    roll = rng.randrange(24)
+                    action = Action.JUMP if roll == 0 else Action.DUCK if roll == 1 else Action.NOOP
+                    keys = ACTION_KEYS[action]
+                    if mode == "core":
+                        state = engine.step(keys)
+                        ended = state["crashed"] or state["tick"] >= config.episode.max_steps
+                    else:
+                        step = record if record is not None else engine.step_keys
+                        _, _, terminated, truncated, _ = step(keys)
+                        ended = terminated or truncated
+                        if mode == "rgb_array":
+                            engine.render()
+                    steps += 1
+                    if steps % 256 == 0:
+                        rss = max(rss, memory())
+        wall = time.perf_counter() - start
+        return {
+            "steps": steps,
+            "episodes": episodes,
+            "seconds": wall,
+            "steps_per_s": steps / wall,
+            "episodes_per_s": episodes / wall,
+            "max_sampled_tree_rss_mib": max(rss, memory()) / (1024 * 1024),
+        }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--episodes", type=int, default=160)
     parser.add_argument("--repeat", type=int, default=3)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--engine", choices=("mesa", "chromium"), default="mesa")
     parser.add_argument(
         "--mode", choices=MODES, action="append", help="measure selected conditions"
     )
@@ -105,15 +174,25 @@ def main() -> None:
     if min(args.episodes, args.repeat) <= 0:
         parser.error("episode and repeat counts must be positive")
     if args.worker:
-        with tempfile.TemporaryDirectory(prefix="mesa-benchmark-") as root:
-            print(json.dumps(measure(args.worker, args.episodes, Path(root))))
+        worker = measure if args.engine == "mesa" else measure_chromium
+        with tempfile.TemporaryDirectory(prefix="dino-benchmark-") as root:
+            print(json.dumps(worker(args.worker, args.episodes, Path(root))))
         return
     results = {}
     for mode in dict.fromkeys(args.mode or MODES):
         runs = []
         for _ in range(args.repeat):
             raw = subprocess.check_output(
-                [sys.executable, __file__, "--worker", mode, "--episodes", str(args.episodes)],
+                [
+                    sys.executable,
+                    __file__,
+                    "--worker",
+                    mode,
+                    "--episodes",
+                    str(args.episodes),
+                    "--engine",
+                    args.engine,
+                ],
                 env=os.environ | {"PYGAME_HIDE_SUPPORT_PROMPT": "1"},
                 text=True,
             )
@@ -130,6 +209,7 @@ def main() -> None:
     report = json.dumps(
         {
             "python": sys.version.split()[0],
+            "engine": args.engine,
             "logical_cpus": psutil.cpu_count(),
             "packages": {
                 name: version(name) for name in ("gymnasium", "numpy", "pygame", "psutil")
