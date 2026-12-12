@@ -1,6 +1,6 @@
 # Chrome_dino · Mesa Runner
 
-ブラウザを起動せずに走る、探索・強化学習向けの恐竜ランナーです。Chromium の通常デスクトップ版を仕様調査の参照にし、実験には独自の物理・障害物配置・描画を持つ Mesa Runner を使います。Phase 0 はゲーム環境、操作確認、計測、リプレイ基盤までを扱います。
+独自の物理・障害物配置・描画を持つ Mesa Runner と、Chromium の通常デスクトップ版の比較検証を収録しています。Mesa Runner はブラウザなしで動く学習環境です。Chromium は固定 SHA の公式メソッドを検証用に実行し、公式ゲームを操作する場合は Chrome の `chrome://dino/` を使用します。
 
 ## Windows でセットアップ
 
@@ -53,9 +53,29 @@ with gym.make(ENV_ID, config=config) as env:
 node scripts/probe_chromium.mjs outputs/chromium-reference --fetch
 ```
 
-`--frames` はフレーム 0 から 1 ステップにつき 1 枚の PNG を出力します。動画制作 Phase では 60 fps の画像列として扱えます。`--snapshots` を外すと入力列・集計・検証用ハッシュを保存します。学習ループからは `ReplayWriter` に記録したいエピソードだけを渡せます。Chromium 比較には Node.js 24 を使います。
+`--frames` はフレーム 0 から 1 ステップにつき 1 枚の PNG を出力します。動画制作 Phase では 60 fps の画像列として扱えます。`--snapshots` を外すと入力列・集計・検証用ハッシュを保存します。学習ループからは `ReplayWriter` に記録したいエピソードだけを渡せます。
+
+## Chromium の固定 60 Hz 比較
+
+Node.js 24 で公式メソッドを実行し、ジャンプ・走行・障害物・衝突・スコア・昼夜の計測値を出力します。グラフ生成には `analysis` 追加依存を使います。
+
+```powershell
+.venv/Scripts/python.exe -m pip install -e ".[render,dev,analysis]"
+New-Item -ItemType Directory -Force outputs | Out-Null
+node scripts/probe_chromium.mjs outputs/chromium-reference --fetch --traces |
+    Set-Content -Encoding UTF8 outputs/chromium-traces.json
+.venv/Scripts/python.exe scripts/compare_jump_trajectories.py outputs/chromium-traces.json outputs/jump-trajectories.png
+$env:CHROMIUM_REFERENCE_DIR = 'outputs/chromium-reference'
+.venv/Scripts/python.exe -m pytest -q
+```
+
+現行の Gymnasium ID は `MesaRunner-v0` です。Chromium のメソッド検証を Mesa Runner と同じエピソードとして扱わないよう、計測ファイルは参照 SHA を識別子に使います。
 
 - [開発ロードマップ](docs/ROADMAP.md)
 - [ゲーム・観測仕様と Chromium 比較](docs/GAME_SPEC.md)
 - [構成とリプレイ形式](docs/ARCHITECTURE.md)
 - [Phase 0 検証・性能報告](docs/PHASE_0_REPORT.md)
+- [Phase 0.1 検証結果](docs/PHASE_0_1_REPORT.md)
+- [Chromium 項目別比較](docs/CHROMIUM_COMPARISON.md)
+- [行動・観測スキーマと監査](docs/OBSERVATION_SCHEMA.md)
+- [Phase 1 評価プロトコル案](docs/EVALUATION_PROTOCOL.md)

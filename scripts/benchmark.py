@@ -97,6 +97,9 @@ def main() -> None:
     parser.add_argument("--episodes", type=int, default=160)
     parser.add_argument("--repeat", type=int, default=3)
     parser.add_argument("--output", type=Path)
+    parser.add_argument(
+        "--mode", choices=MODES, action="append", help="measure selected conditions"
+    )
     parser.add_argument("--worker", choices=MODES, help=argparse.SUPPRESS)
     args = parser.parse_args()
     if min(args.episodes, args.repeat) <= 0:
@@ -106,7 +109,7 @@ def main() -> None:
             print(json.dumps(measure(args.worker, args.episodes, Path(root))))
         return
     results = {}
-    for mode in MODES:
+    for mode in dict.fromkeys(args.mode or MODES):
         runs = []
         for _ in range(args.repeat):
             raw = subprocess.check_output(

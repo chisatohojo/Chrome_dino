@@ -22,9 +22,15 @@ flowchart LR
 
 Phase 0 は各機能の規模が小さいため、`src/chrome_dino/` のモジュール単位で責務を分けました。`configs/` は実験設定、`scripts/` は計測と参照検証、`tests/` は自動テスト、`docs/` は仕様と検証結果を扱います。
 
+## Chromium の参照計測
+
+`scripts/probe_chromium.mjs` が SHA を固定した公式 TypeScript を `outputs/` に取得し、Node.js でメソッドを個別に呼び出します。描画・音声・時刻の依存はテスト用の窓口に置き換え、キーボードイベントを使う試験では上流のキーハンドラを呼びます。障害物の試験には JavaScript 側の消費順に有限の乱数列を渡し、過不足を検出します。Chromium と Mesa Runner のゲーム用乱数は独立しています。
+
+`--traces` の JSON は上流 SHA、形式 `chromium-method-measurements-v1`、フレームレートを持ちます。`scripts/compare_jump_trajectories.py` が出自を確認して Mesa Runner の軌跡と対応させます。Gymnasium とリプレイは Mesa Runner の経路を使い、比較 JSON はリプレイのヘッダー検証で拒否されます。
+
 ## リプレイ v1
 
-UTF-8 JSON Lines で、1ファイルが1エピソードです。ヘッダーには `schema`、`schema_version`、`environment`、実験ID、60 fps、シード、実際に使用した設定、入力モード、スナップショット有無、開始時のハイスコアを格納します。初期状態はヘッダーから復元します。
+UTF-8 JSON Lines で、1ファイルが1エピソードです。ヘッダーには `schema`、`schema_version`、`environment`、実験ID、60 fps、シード、実際に使用した設定、入力モード、スナップショット有無、開始時のハイスコアを格納します。v1 の `environment="mesa-runner-1"` は Gymnasium の `MesaRunner-v0` に対応します。初期状態はヘッダーから復元します。
 
 | レコード | 内容 |
 | --- | --- |

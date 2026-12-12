@@ -1,5 +1,7 @@
 # ゲーム仕様
 
+Phase 0.1 では固定 60 Hz での上流メソッド計測を増やしました。観測と操作の実証例は [行動・観測スキーマ](OBSERVATION_SCHEMA.md)、実測値と一致度は [Chromium 比較](CHROMIUM_COMPARISON.md) に記録しています。
+
 ## Chromium の参照条件
 
 Chromium 公式ミラーの `0bd2dbe406066b94c9ab9b34fa19f00cfc4aea0c` を取得しました。通常速度のデスクトップ、LTR、通常ゲームモードを調べました。ソースの参照・再配布条件は BSD-3-Clause 相当です。 [Chromium の固定コミット](https://github.com/chromium/chromium/commit/0bd2dbe406066b94c9ab9b34fa19f00cfc4aea0c)・[LICENSE](https://github.com/chromium/chromium/blob/0bd2dbe406066b94c9ab9b34fa19f00cfc4aea0c/LICENSE)

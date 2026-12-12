@@ -12,6 +12,7 @@ dependencies = ["gymnasium>=1.2,<2", "numpy>=2.2,<3"]
 [project.optional-dependencies]
 render = ["pygame>=2.6.1,<3"]
 dev = ["pytest>=8,<10", "psutil>=6,<9", "ruff>=0.15,<1"]
+analysis = ["matplotlib>=3.10,<4"]
 
 [project.scripts]
 mesa-runner = "chrome_dino.cli:main"

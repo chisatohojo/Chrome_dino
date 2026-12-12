@@ -12,3 +12,4 @@ Chromium の通常デスクトップ版のルール調査に、Chromium Authors 
 - NumPy は BSD-3-Clause です。Windows wheel に付属するライブラリには個別の通知があります。 [NumPy LICENSE](https://github.com/numpy/numpy/blob/main/LICENSE.txt)
 - Pygame は LGPL 2.1 系です。フォントはインストール環境のシステム書体を使い、利用できない場合は Pygame の既定書体にフォールバックします。公開ツリーにはフォントファイルを含めていません。 [Pygame のライセンスと謝辞](https://www.pygame.org/docs/tut/intro/intro.html#license)
 - 開発用の pytest は MIT、psutil は BSD-3-Clause、Ruff は MIT です。 [pytest](https://github.com/pytest-dev/pytest/blob/main/LICENSE)・[psutil](https://github.com/giampaolo/psutil/blob/master/LICENSE)・[Ruff](https://github.com/astral-sh/ruff/blob/main/LICENSE)
+- 比較グラフの生成には PSF ライセンスを基にした Matplotlib を追加依存として使います。 [Matplotlib LICENSE](https://matplotlib.org/stable/project/license.html)
