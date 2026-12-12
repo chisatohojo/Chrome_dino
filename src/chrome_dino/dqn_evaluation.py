@@ -1,0 +1,384 @@
+"""Greedy, held-aside evaluation and replay-aligned network measurements."""
+
+import json
+from collections import Counter
+from dataclasses import asdict
+from pathlib import Path
+from time import perf_counter
+
+import numpy as np
+import torch
+
+from . import CHROMIUM_ENV_VERSION
+from .chromium_observation import OBSERVATION_VERSION
+from .chromium_replay import record_episode, verify_replay
+from .controls import ACTION_KEYS
+from .dqn import QNetwork
+from .dqn_training import ChromeBatch, Episode, digest_file, write_event
+from .evaluation import EXPECTED_BUILD, aggregate, locked_env, save_json
+from .evaluation_seeds import phase1_seeds
+
+MAJOR = (0, 100_000, 500_000, 1_000_000)
+MAIN = ("DQN-A", "DQN-B", "DQN-C")
+VIDEO_INDEX = 0
+
+
+def load_weights(path: Path):
+    checkpoint = torch.load(path, map_location="cpu", weights_only=True)
+    manifest = checkpoint["manifest"]
+    if (manifest["browser"], manifest["environment_version"], manifest["observation"]) != (
+        EXPECTED_BUILD,
+        CHROMIUM_ENV_VERSION,
+        OBSERVATION_VERSION,
+    ):
+        raise ValueError("checkpoint environment differs from the pinned evaluation")
+    with torch.random.fork_rng(devices=[]):
+        model = QNetwork().eval().requires_grad_(False)
+    model.load_state_dict(checkpoint["online"])
+    return model, checkpoint
+
+
+def evaluate_model(
+    browser: ChromeBatch, weights: Path, split: str, count: int, output: Path
+) -> dict:
+    seeds = phase1_seeds()[split][:count]
+    checksum = digest_file(weights)
+    if output.exists():
+        prior = json.loads(output.read_text(encoding="utf-8"))
+        if (prior["weights_sha256"], prior["split"], prior["seeds"]) != (checksum, split, seeds):
+            raise ValueError(f"evaluation provenance changed: {output}")
+        return prior
+    model, checkpoint = load_weights(weights)
+    result = []
+    pending = iter(enumerate(seeds))
+    slots = {}
+
+    def reserve(index):
+        item = next(pending, None)
+        if item is None:
+            slots.pop(index, None)
+        else:
+            episode, seed = item
+            env = browser.envs[index]
+            start = perf_counter()
+            ob, _ = env.reset(seed=seed)
+            slots[index] = (Episode(seed, episode), ob, start)
+
+    for slot in range(browser.n):
+        reserve(slot)
+    with torch.inference_mode():
+        while slots:
+            ids = list(slots)
+            observations = np.stack([slots[i][1] for i in ids])
+            actions = model(torch.from_numpy(observations)).argmax(1).tolist()
+            previous = [browser.envs[i].state for i in ids]
+            futures = [
+                browser.pool.submit(browser.envs[i].step, action) for i, action in zip(ids, actions)
+            ]
+            for i, action, before, future in zip(ids, actions, previous, futures):
+                obs, reward, term, trunc, info = future.result()
+                env = browser.envs[i]
+                episode, _, start = slots[i]
+                episode.step(action, False, reward, before, env.state)
+                if term or trunc:
+                    row = episode.report(checkpoint["step"], info["end_reason"])
+                    row.update(
+                        {
+                            "episode": episode.index,
+                            "environment_seed": episode.seed,
+                            "steps": info["frame"],
+                            "seconds": perf_counter() - start,
+                            "action_counts": row["selections"],
+                            "reached_maximum_speed": row["max_speed"],
+                            "collision_estimate": (
+                                env.state["obstacles"][0]["kind"]
+                                if term and env.state["obstacles"]
+                                else "unknown"
+                                if term
+                                else None
+                            ),
+                        }
+                    )
+                    result.append(row)
+                    reserve(i)
+                else:
+                    slots[i] = (episode, obs, start)
+    result.sort(key=lambda row: row["episode"])
+    summary = aggregate(result)
+    summary["first_pass_rate"] = sum(r["passed"] >= 1 for r in result) / len(result)
+    summary["second_pass_rate"] = sum(r["passed"] >= 2 for r in result) / len(result)
+    output_data = {
+        "model": checkpoint["manifest"]["experiment"],
+        "step": checkpoint["step"],
+        "weights_sha256": checksum,
+        "split": split,
+        "seeds": seeds,
+        "epsilon": 0.0,
+        "summary": summary,
+        "episodes": result,
+    }
+    save_json(output, output_data)
+    print(
+        json.dumps(
+            {k: output_data[k] for k in ("model", "step", "split")}
+            | {
+                "count": count,
+                "median": summary["median"],
+                "first_pass": summary["first_pass_rate"],
+            }
+        ),
+        flush=True,
+    )
+    return output_data
+
+
+def by_step(run: Path) -> dict[int, Path]:
+    result = {}
+    for path in sorted((run / "weights").glob("*.pt")):
+        result[int(path.stem.split("-")[0])] = path
+    return result
+
+
+def eval_path(root, name, step, split, count):
+    return root / "evaluation" / name / f"{split}{count}-{step:07d}.json"
+
+
+def assess_run(root, browser, name, *, finalize=False):
+    weights = by_step(root / name)
+    small = {}
+    for step, path in weights.items():
+        small[step] = evaluate_model(
+            browser,
+            path,
+            "development",
+            8,
+            eval_path(root, name, step, "development", 8),
+        )
+    if not finalize:
+        return
+    if 1_000_000 not in weights:
+        raise ValueError(f"{name} must reach the planned 1,000,000 transitions before finalizing")
+
+    def merit(data):
+        summary = data["summary"]
+        return summary["median"], summary["mean"], -data["step"]
+
+    leading = max(small.values(), key=merit)["step"]
+    development = {
+        step: evaluate_model(
+            browser,
+            weights[step],
+            "development",
+            32,
+            eval_path(root, name, step, "development", 32),
+        )
+        for step in sorted({leading, *MAJOR})
+    }
+    selected = max(development.values(), key=merit)["step"]
+    destination = root / "evaluation" / name / "selection.json"
+    decision = {
+        "development_candidates": sorted(development),
+        "selected_step": selected,
+        "selected_sha256": digest_file(weights[selected]),
+        "end_step": 1_000_000,
+        "end_sha256": digest_file(weights[1_000_000]),
+    }
+    if destination.exists():
+        if json.loads(destination.read_text(encoding="utf-8")) != decision:
+            raise ValueError("the validation selection was already frozen")
+    else:
+        save_json(destination, decision)
+    for step in sorted({selected, 1_000_000}):
+        evaluate_model(
+            browser,
+            weights[step],
+            "validation",
+            64,
+            eval_path(root, name, step, "validation", 64),
+        )
+
+
+def network_frame(model, observation):
+    with torch.inference_mode():
+        first, second, q = model.activations(torch.from_numpy(observation[None]))
+    return first[0].tolist(), second[0].tolist(), q[0].tolist()
+
+
+def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_seed=9317, png=False):
+    from .controls import Action
+
+    model, checkpoint = load_weights(weights)
+    checksum = digest_file(weights)
+    path.mkdir(parents=True, exist_ok=True)
+    replay_path, nn_path = path / "replay.jsonl", path / "nn.jsonl"
+    rng = np.random.default_rng(rng_seed)
+    with locked_env() as env:
+        obs, _ = env.reset(seed=seed)
+        with (
+            record_episode(replay_path, env, snapshots=True) as step,
+            nn_path.open(
+                "x",
+                encoding="utf-8",
+                buffering=1,
+            ) as trace,
+        ):
+            write_event(
+                trace,
+                {
+                    "kind": "header",
+                    "model": checkpoint["manifest"]["experiment"],
+                    "checkpoint_step": checkpoint["step"],
+                    "weights_sha256": checksum,
+                    "seed": seed,
+                    "epsilon": epsilon,
+                    "exploration_seed": rng_seed,
+                },
+            )
+            while True:
+                first, second, q = network_frame(model, obs)
+                greedy = int(np.argmax(q))
+                exploratory = bool(rng.random() < epsilon)
+                action = int(rng.integers(3)) if exploratory else greedy
+                frame = env.state["tick"]
+                record = {
+                    "kind": "frame",
+                    "frame": frame,
+                    "next_frame": frame + 1,
+                    "observation": obs.tolist(),
+                    "hidden1": first,
+                    "hidden2": second,
+                    "q": q,
+                    "greedy": greedy,
+                    "action": action,
+                    "exploratory": exploratory,
+                }
+                obs, reward, terminated, truncated, _ = step(ACTION_KEYS[Action(action)])
+                write_event(trace, {**record, "reward": reward})
+                if terminated or truncated:
+                    break
+    verify_network(path, weights)
+    result = verify_replay(replay_path, frames=path / "png" if png else None)
+    save_json(path / "verified.json", {**result, "weights_sha256": checksum, "epsilon": epsilon})
+    return result
+
+
+def verify_network(path, weights):
+    from .simulation import Keys
+
+    model, _ = load_weights(weights)
+    with (
+        (path / "nn.jsonl").open(encoding="utf-8") as stream,
+        (path / "replay.jsonl").open(encoding="utf-8") as replay,
+        locked_env() as env,
+    ):
+        header = json.loads(next(stream))
+        source = json.loads(next(replay))
+        if (header["weights_sha256"], header["seed"]) != (digest_file(weights), source["seed"]):
+            raise ValueError("network evidence provenance differs")
+        rng = np.random.default_rng(header["exploration_seed"])
+        obs, _ = env.reset(seed=header["seed"])
+        for line in replay:
+            actual = json.loads(line)
+            if actual["record"] == "end":
+                if stream.read(1):
+                    raise ValueError("unexpected extra NN frames")
+                return
+            expected = json.loads(next(stream))
+            if expected["frame"] != env.state["tick"] or expected["next_frame"] != actual["tick"]:
+                raise ValueError("pre-action observation is misaligned")
+            np.testing.assert_array_equal(
+                obs, np.asarray(expected["observation"], dtype=np.float32)
+            )
+            calculated = network_frame(model, obs)
+            for key, values in zip(("hidden1", "hidden2", "q"), calculated, strict=True):
+                np.testing.assert_allclose(expected[key], values, atol=1e-7, rtol=1e-6)
+            greedy = int(np.argmax(calculated[-1]))
+            explored = bool(rng.random() < header["epsilon"])
+            action = int(rng.integers(3)) if explored else greedy
+            if (action, greedy, explored, asdict(ACTION_KEYS[action])) != (
+                expected["action"],
+                expected["greedy"],
+                expected["exploratory"],
+                actual["input"],
+            ):
+                raise ValueError("recorded action differs from recomputed inference")
+            obs, reward, _, _, _ = env.step_keys(Keys(**actual["input"]))
+            if reward != expected["reward"] or env.state != actual["state"]:
+                raise ValueError("network trace produced a different game transition")
+        raise ValueError("missing replay footer")
+
+
+def growth(root: Path):
+    result = {}
+    seeds = phase1_seeds()["development"]
+    for name in MAIN:
+        weights = by_step(root / name)
+        decision = json.loads((root / "evaluation" / name / "selection.json").read_text())
+        stages = {
+            "untrained": 0,
+            "early": 10_000,
+            "middle": 500_000,
+            "late": 900_000,
+            "final": 1_000_000,
+            "selected": decision["selected_step"],
+        }
+        learned = next(
+            (
+                step
+                for step in sorted(weights)
+                if json.loads(eval_path(root, name, step, "development", 8).read_text())["summary"][
+                    "first_pass_rate"
+                ]
+                >= 0.5
+            ),
+            None,
+        )
+        if learned is not None:
+            stages["first_pass"] = learned
+        evidence = {}
+        for step in sorted(set(stages.values())):
+            path = root / "growth" / name / f"{step:07d}"
+            if not (path / "verified.json").exists():
+                record_network(
+                    path,
+                    weights[step],
+                    seeds[VIDEO_INDEX],
+                    png=name == "DQN-A" and step in (0, decision["selected_step"]),
+                )
+            evidence[str(step)] = json.loads((path / "verified.json").read_text())
+        result[name] = {
+            "stages": stages,
+            "first_pass_reached": learned is not None,
+            "evidence": evidence,
+        }
+    path = root / "growth" / "exploration-example"
+    if not (path / "verified.json").exists():
+        record_network(path, by_step(root / "DQN-A")[0], seeds[VIDEO_INDEX], epsilon=1.0)
+    save_json(root / "growth" / "index.json", result)
+
+
+def paired_validation(root: Path, baseline: Path) -> dict:
+    rows = [json.loads(line) for line in baseline.read_text(encoding="utf-8").splitlines()]
+    reference = {}
+    for row in rows:
+        reference.setdefault(row["agent"]["id"], {})[row["environment_seed"]] = row["score"]
+    comparison = {}
+    for name in MAIN:
+        files = sorted((root / "evaluation" / name).glob("validation64-*.json"))
+        comparison[name] = {}
+        for path in files:
+            data = json.loads(path.read_text())
+            comparison[name][str(data["step"])] = {}
+            for agent, scores in reference.items():
+                differences = [
+                    row["score"] - scores[row["environment_seed"]] for row in data["episodes"]
+                ]
+                counts = Counter(int(np.sign(value)) for value in differences)
+                comparison[name][str(data["step"])][agent] = {
+                    "mean_difference": float(np.mean(differences)),
+                    "median_difference": float(np.median(differences)),
+                    "wins": counts[1],
+                    "ties": counts[0],
+                    "losses": counts[-1],
+                }
+    return comparison

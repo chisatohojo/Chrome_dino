@@ -1,0 +1,244 @@
+{
+  "DQN-A": {
+    "evidence": {
+      "0": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0300460000000102,
+        "score": 41,
+        "tick": 270,
+        "trajectory_sha256": "6b6dd337ab17379c2cfb6957d77c209d6d0290667ecdf71528903d3a7be72589",
+        "weights_sha256": "9de53e3d91189092b718e4a383fa56efb6414e52d0f13257ba2e8e03eec35c46"
+      },
+      "10000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0300460000000102,
+        "score": 41,
+        "tick": 270,
+        "trajectory_sha256": "6b6dd337ab17379c2cfb6957d77c209d6d0290667ecdf71528903d3a7be72589",
+        "weights_sha256": "394d27df11b502629fdf2a52283ea573fb41263caf6ba413a4f0446e0e571874"
+      },
+      "1000000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 30.983226000000258,
+        "score": 225,
+        "tick": 1350,
+        "trajectory_sha256": "f8b786f0c235325b7e039ff5b0980aad4752d34bf51b0cbcba28769eac1bbbc6",
+        "weights_sha256": "a02384a983d4411695dd33aeb94a14d6ccd69e71cb4e052fdb533482a8dc9f22"
+      },
+      "25000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 10.407405000000052,
+        "score": 92,
+        "tick": 587,
+        "trajectory_sha256": "162a828bce0866546dd9b4fa0cf284e63302b054ce12fa55baeb9627c79342ea",
+        "weights_sha256": "d8704c45ba427929f3258df89548d69125c00d23edc72230e386c9789b040a3d"
+      },
+      "400000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 53.43540300000068,
+        "score": 382,
+        "tick": 2159,
+        "trajectory_sha256": "0e113564d06cbcffbc222c67643cf8ac1a98e6b867dc27a89639eaea0df51736",
+        "weights_sha256": "2a3c499758c1d7691721c27d19c1cf37b7cb4c7bed667766e57e9cee3dcfcd5c"
+      },
+      "500000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 30.983226000000258,
+        "score": 225,
+        "tick": 1350,
+        "trajectory_sha256": "d773532455b3b21f41383657e14ec9b135edb198937d01657e1f3f5163800c06",
+        "weights_sha256": "35929abd36e5976c208835d2dc5fa38d7ab0f65ccf32a09311a461251d9a527b"
+      },
+      "900000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 12.164226000000063,
+        "score": 103,
+        "tick": 653,
+        "trajectory_sha256": "b0021a71515ceb753e5e03214b78c04bee634a84bb364ce809ff0f3480a1e9ec",
+        "weights_sha256": "e42a50ea167f03922c61ce05e853512c63e6afe9bf081e4321bd35fd57cbd7ac"
+      }
+    },
+    "first_pass_reached": true,
+    "stages": {
+      "early": 10000,
+      "final": 1000000,
+      "first_pass": 25000,
+      "late": 900000,
+      "middle": 500000,
+      "selected": 400000,
+      "untrained": 0
+    }
+  },
+  "DQN-B": {
+    "evidence": {
+      "0": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0037780000000103,
+        "score": 41,
+        "tick": 269,
+        "trajectory_sha256": "df81ad22ca624abc1e5f9a8094182b2bd9c5fd6cb8d9826c8efd2093ce762d66",
+        "weights_sha256": "b88206ba59db211493a6b412db690a2959509b65c934534cd6c828919f859d5d"
+      },
+      "10000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0037780000000103,
+        "score": 41,
+        "tick": 269,
+        "trajectory_sha256": "df81ad22ca624abc1e5f9a8094182b2bd9c5fd6cb8d9826c8efd2093ce762d66",
+        "weights_sha256": "fd05fcb7b4deffb7662b0756ab1b54c11dda2f863e593b7864afddc1bf3227e8"
+      },
+      "1000000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 65.34975300000087,
+        "score": 470,
+        "tick": 2579,
+        "trajectory_sha256": "2ff3645d683e22b931de73fdb8258c8d967ceb04a97c9e70461944df548f1673",
+        "weights_sha256": "01963963a627db881088c8580d4fca679546d9520ddfb66db6afb9cbbf03d400"
+      },
+      "50000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 29.72625300000024,
+        "score": 217,
+        "tick": 1304,
+        "trajectory_sha256": "19d8126318c0a62061a176ccb133936d20578b1ffdc169ea11ea6f5201c901f6",
+        "weights_sha256": "fb7494cdc4d5d1f63399af7cac70730d4f7fe622789ac9f86b6f2ee5497d6919"
+      },
+      "500000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 65.37833100000087,
+        "score": 470,
+        "tick": 2580,
+        "trajectory_sha256": "b560a68f0c04de5945bfcfe2d74be01afb11e4306d9aee0be4b4cf08a7fa7ce4",
+        "weights_sha256": "3d1e8c5fff2a29cadc92a45cbbff2897d82b1dea21bf1a91a075cdf9be29652a"
+      },
+      "900000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 53.43540300000068,
+        "score": 382,
+        "tick": 2159,
+        "trajectory_sha256": "1bc45f73521c1e0674b2f7655551215439ccf826ccb7546c34e0aaaf3e6b62a9",
+        "weights_sha256": "7adc0f72a07c07234c11719f3ee32354949220dd85381f5a51f83f4ab77d13ba"
+      }
+    },
+    "first_pass_reached": true,
+    "stages": {
+      "early": 10000,
+      "final": 1000000,
+      "first_pass": 50000,
+      "late": 900000,
+      "middle": 500000,
+      "selected": 1000000,
+      "untrained": 0
+    }
+  },
+  "DQN-C": {
+    "evidence": {
+      "0": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0300460000000102,
+        "score": 41,
+        "tick": 270,
+        "trajectory_sha256": "6b6dd337ab17379c2cfb6957d77c209d6d0290667ecdf71528903d3a7be72589",
+        "weights_sha256": "47f55e67a10eacdcd31c6428158c5dc544d2fa65cfd969785b44054b31d9f854"
+      },
+      "10000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0300460000000102,
+        "score": 41,
+        "tick": 270,
+        "trajectory_sha256": "6b6dd337ab17379c2cfb6957d77c209d6d0290667ecdf71528903d3a7be72589",
+        "weights_sha256": "7d4362fa530e0271429e9919b15e126c9a44464a8bb20f7a03890bd1c2b7dc3a"
+      },
+      "1000000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 3.792280000000016,
+        "score": 52,
+        "tick": 337,
+        "trajectory_sha256": "d61d02466d47eda645cf9fcb354b0e99e907be77c548cd1c3c25522c29a7c7df",
+        "weights_sha256": "71fd477cf1ee23f9301a1e38e1ab1f0255a6738d1334480383865b8d37896f49"
+      },
+      "25000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 5.189466000000023,
+        "score": 60,
+        "tick": 390,
+        "trajectory_sha256": "dcfb5d4ce935da612b3a8fb0340f764aea32297b33d8b915a30449298b112a10",
+        "weights_sha256": "a93a9611c56eef320c51abb5c23fb49e9ee9f0e0474b70aaafb3068c2e54c695"
+      },
+      "300000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 88.35550600000116,
+        "score": 648,
+        "tick": 3373,
+        "trajectory_sha256": "19d0ac1456d42eb00b0ca6bd66e6cb3fbd42c5939b08241a120c55181840512a",
+        "weights_sha256": "afd696a107c1a76a5f6d7a8af5aace772426ec792e3a7f4f5f463683005cd03c"
+      },
+      "500000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 24.28575300000017,
+        "score": 181,
+        "tick": 1104,
+        "trajectory_sha256": "8a7195d8ecdc4c5273038dc3886106d24bbd8a41b54f441b397216e72cf6e6bc",
+        "weights_sha256": "bd8f2f00e677ef4609010753fbdc61176387bf45440d7c6ea16404fab2074ecb"
+      },
+      "900000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 25.859380000000193,
+        "score": 191,
+        "tick": 1162,
+        "trajectory_sha256": "e8bb415558d9bea7e823247d7239f1f7df1fb7285ddb584ad50fc0af5b46c2bf",
+        "weights_sha256": "c91a61708279c8c873b5876f83ecdaf349c1f9e1c1466c298a0b604ee9188c92"
+      }
+    },
+    "first_pass_reached": true,
+    "stages": {
+      "early": 10000,
+      "final": 1000000,
+      "first_pass": 25000,
+      "late": 900000,
+      "middle": 500000,
+      "selected": 300000,
+      "untrained": 0
+    }
+  }
+}

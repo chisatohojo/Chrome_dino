@@ -1,0 +1,37 @@
+{
+  "cuda": "12.8",
+  "cuda_available": true,
+  "micro": {},
+  "runs": {
+    "cpu-bench-4": {
+      "epsilon": 0.9886,
+      "full": "0006000.pt",
+      "kind": "progress",
+      "seconds": 6.598300799989374,
+      "step": 6000,
+      "steps_per_s": 909.3250189517977,
+      "torch_allocated_vram_mib": 0,
+      "updates": 1485,
+      "utilization": {
+        "gpu_pct": {
+          "max": 17,
+          "median": 1.0
+        },
+        "gpu_used_mib": {
+          "max": 1240,
+          "median": 1237.0
+        },
+        "rss_mib": {
+          "max": 2885.15625,
+          "median": 2762.357421875
+        },
+        "system_cpu_pct": {
+          "max": 37.7,
+          "median": 21.6
+        }
+      },
+      "weights": "0006000.pt"
+    }
+  },
+  "torch": "2.8.0+cu128"
+}

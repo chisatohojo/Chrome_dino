@@ -14,3 +14,4 @@ Chromium の通常デスクトップ版のルール調査に、Chromium Authors 
 - 開発用の pytest は MIT、psutil は BSD-3-Clause、Ruff は MIT です。 [pytest](https://github.com/pytest-dev/pytest/blob/main/LICENSE)・[psutil](https://github.com/giampaolo/psutil/blob/master/LICENSE)・[Ruff](https://github.com/astral-sh/ruff/blob/main/LICENSE)
 - 比較グラフの生成には PSF ライセンスを基にした Matplotlib を追加依存として使います。 [Matplotlib LICENSE](https://matplotlib.org/stable/project/license.html)
 - `ChromiumDino-v0` は利用者がインストールした Google Chrome を localhost で操作します。Chrome のバイナリ、ゲーム素材、ローカルの画面キャプチャは本リポジトリの配布物に含めません。追加依存は websocket-client と Pillow です。 [websocket-client LICENSE](https://github.com/websocket-client/websocket-client/blob/master/LICENSE) · [Pillow LICENSE](https://pillow.readthedocs.io/en/stable/about.html#license)
+- Phase 2 のニューラルネットワークは PyTorch の追加依存を使用します。 [PyTorch 2.8.0 LICENSE](https://github.com/pytorch/pytorch/blob/v2.8.0/LICENSE)

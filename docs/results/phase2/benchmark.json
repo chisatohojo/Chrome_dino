@@ -1,0 +1,105 @@
+{
+  "cuda": "12.8",
+  "cuda_available": true,
+  "micro": {
+    "cpu_batch64_us": 27.43689999624621,
+    "cpu_single_us": 18.830699991667643,
+    "cpu_update_us": 749.7057000000495,
+    "gpu_batch64_us": 83.92484999785665,
+    "gpu_to_cpu_sync_us": 162.39740001037717,
+    "gpu_update_us": 1505.7981999998447
+  },
+  "runs": {
+    "cpu-bench-1": {
+      "epsilon": 0.9886,
+      "full": "0006000.pt",
+      "kind": "progress",
+      "seconds": 5.508717799995793,
+      "step": 6000,
+      "steps_per_s": 1089.182676956983,
+      "torch_allocated_vram_mib": 0,
+      "updates": 1485,
+      "utilization": {
+        "gpu_pct": {
+          "max": 6,
+          "median": 1.5
+        },
+        "gpu_used_mib": {
+          "max": 1437,
+          "median": 1432.0
+        },
+        "rss_mib": {
+          "max": 1778.88671875,
+          "median": 1742.630859375
+        },
+        "system_cpu_pct": {
+          "max": 24.5,
+          "median": 11.85
+        }
+      },
+      "weights": "0006000.pt"
+    },
+    "cpu-bench-2": {
+      "epsilon": 0.9886,
+      "full": "0006000.pt",
+      "kind": "progress",
+      "seconds": 5.789203599997563,
+      "step": 6000,
+      "steps_per_s": 1036.4119859254088,
+      "torch_allocated_vram_mib": 0,
+      "updates": 1485,
+      "utilization": {
+        "gpu_pct": {
+          "max": 14,
+          "median": 0.0
+        },
+        "gpu_used_mib": {
+          "max": 1454,
+          "median": 1433.0
+        },
+        "rss_mib": {
+          "max": 2388.90234375,
+          "median": 2305.7734375
+        },
+        "system_cpu_pct": {
+          "max": 43.3,
+          "median": 15.6
+        }
+      },
+      "weights": "0006000.pt"
+    },
+    "cpu-bench-4": {
+      "skipped": "memory guard"
+    },
+    "cuda-bench-2": {
+      "epsilon": 0.9886,
+      "full": "0006000.pt",
+      "kind": "progress",
+      "seconds": 8.713675100007094,
+      "step": 6000,
+      "steps_per_s": 688.572838800831,
+      "torch_allocated_vram_mib": 17.4228515625,
+      "updates": 1485,
+      "utilization": {
+        "gpu_pct": {
+          "max": 56,
+          "median": 35.0
+        },
+        "gpu_used_mib": {
+          "max": 1427,
+          "median": 1401.0
+        },
+        "rss_mib": {
+          "max": 2378.2890625,
+          "median": 2315.55078125
+        },
+        "system_cpu_pct": {
+          "max": 34.4,
+          "median": 12.6
+        }
+      },
+      "weights": "0006000.pt"
+    }
+  },
+  "torch": "2.8.0+cu128"
+}

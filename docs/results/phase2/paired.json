@@ -1,0 +1,193 @@
+{
+  "DQN-A": {
+    "1000000": {
+      "noop": {
+        "losses": 0,
+        "mean_difference": 209.015625,
+        "median_difference": 207.5,
+        "ties": 0,
+        "wins": 64
+      },
+      "random": {
+        "losses": 0,
+        "mean_difference": 207.578125,
+        "median_difference": 203.5,
+        "ties": 0,
+        "wins": 64
+      },
+      "random_hold": {
+        "losses": 0,
+        "mean_difference": 204.765625,
+        "median_difference": 204.0,
+        "ties": 0,
+        "wins": 64
+      },
+      "rule_v1": {
+        "losses": 64,
+        "mean_difference": -1980.53125,
+        "median_difference": -1736.5,
+        "ties": 0,
+        "wins": 0
+      },
+      "rule_v2": {
+        "losses": 64,
+        "mean_difference": -3426.671875,
+        "median_difference": -3289.5,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "400000": {
+      "noop": {
+        "losses": 0,
+        "mean_difference": 374.03125,
+        "median_difference": 368.0,
+        "ties": 0,
+        "wins": 64
+      },
+      "random": {
+        "losses": 0,
+        "mean_difference": 372.59375,
+        "median_difference": 363.0,
+        "ties": 0,
+        "wins": 64
+      },
+      "random_hold": {
+        "losses": 0,
+        "mean_difference": 369.78125,
+        "median_difference": 359.0,
+        "ties": 0,
+        "wins": 64
+      },
+      "rule_v1": {
+        "losses": 64,
+        "mean_difference": -1815.515625,
+        "median_difference": -1557.0,
+        "ties": 0,
+        "wins": 0
+      },
+      "rule_v2": {
+        "losses": 64,
+        "mean_difference": -3261.65625,
+        "median_difference": -3070.5,
+        "ties": 0,
+        "wins": 0
+      }
+    }
+  },
+  "DQN-B": {
+    "1000000": {
+      "noop": {
+        "losses": 0,
+        "mean_difference": 450.09375,
+        "median_difference": 455.0,
+        "ties": 0,
+        "wins": 64
+      },
+      "random": {
+        "losses": 0,
+        "mean_difference": 448.65625,
+        "median_difference": 454.5,
+        "ties": 0,
+        "wins": 64
+      },
+      "random_hold": {
+        "losses": 0,
+        "mean_difference": 445.84375,
+        "median_difference": 450.0,
+        "ties": 0,
+        "wins": 64
+      },
+      "rule_v1": {
+        "losses": 64,
+        "mean_difference": -1739.453125,
+        "median_difference": -1526.5,
+        "ties": 0,
+        "wins": 0
+      },
+      "rule_v2": {
+        "losses": 64,
+        "mean_difference": -3185.59375,
+        "median_difference": -2943.0,
+        "ties": 0,
+        "wins": 0
+      }
+    }
+  },
+  "DQN-C": {
+    "1000000": {
+      "noop": {
+        "losses": 0,
+        "mean_difference": 9.78125,
+        "median_difference": 8.0,
+        "ties": 0,
+        "wins": 64
+      },
+      "random": {
+        "losses": 1,
+        "mean_difference": 8.34375,
+        "median_difference": 1.0,
+        "ties": 21,
+        "wins": 42
+      },
+      "random_hold": {
+        "losses": 12,
+        "mean_difference": 5.53125,
+        "median_difference": 1.0,
+        "ties": 6,
+        "wins": 46
+      },
+      "rule_v1": {
+        "losses": 64,
+        "mean_difference": -2179.765625,
+        "median_difference": -1955.0,
+        "ties": 0,
+        "wins": 0
+      },
+      "rule_v2": {
+        "losses": 64,
+        "mean_difference": -3625.90625,
+        "median_difference": -3434.0,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "300000": {
+      "noop": {
+        "losses": 0,
+        "mean_difference": 548.0625,
+        "median_difference": 510.5,
+        "ties": 0,
+        "wins": 64
+      },
+      "random": {
+        "losses": 0,
+        "mean_difference": 546.625,
+        "median_difference": 510.0,
+        "ties": 0,
+        "wins": 64
+      },
+      "random_hold": {
+        "losses": 0,
+        "mean_difference": 543.8125,
+        "median_difference": 507.5,
+        "ties": 0,
+        "wins": 64
+      },
+      "rule_v1": {
+        "losses": 64,
+        "mean_difference": -1641.484375,
+        "median_difference": -1450.5,
+        "ties": 0,
+        "wins": 0
+      },
+      "rule_v2": {
+        "losses": 64,
+        "mean_difference": -3087.625,
+        "median_difference": -2861.5,
+        "ties": 0,
+        "wins": 0
+      }
+    }
+  }
+}

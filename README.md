@@ -1,5 +1,31 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 2 の DQN
+
+Python 3.12 の実験環境で PyTorch を導入します。検証済みの組み合わせは PyTorch 2.8.0+cu128 と Chrome 158.0.8127.108（固定リビジョン）です。モデル推論・学習を CPU で行う場合も同じ構成を使用できます。 [PyTorch の配布元](https://pytorch.org/get-started/previous-versions/)
+
+```powershell
+.venv/Scripts/python.exe -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+.venv/Scripts/python.exe -m pip install -e ".[chromium,render,dev,analysis,dqn]"
+$vault = Join-Path $env:LOCALAPPDATA 'ChromeDinoResearch/phase1-v1-final.json'
+.venv/Scripts/python.exe scripts/phase2_train.py prepare --vault $vault
+.venv/Scripts/python.exe scripts/phase2_train.py benchmark
+.venv/Scripts/python.exe scripts/phase2_train.py train smoke 16000
+.venv/Scripts/python.exe scripts/phase2_train.py train smoke 20000 --resume outputs/phase2/smoke/full/0016000.pt
+.venv/Scripts/python.exe scripts/phase2_eval.py smoke-replay
+.venv/Scripts/python.exe scripts/phase2_train.py train pilot 100000
+foreach ($run in 'DQN-A','DQN-B','DQN-C') {
+  .venv/Scripts/python.exe scripts/phase2_train.py train $run 1000000
+  if ($LASTEXITCODE -ne 0) { break }
+}
+.venv/Scripts/python.exe scripts/phase2_eval.py watch
+.venv/Scripts/python.exe scripts/phase2_eval.py paired outputs/phase1-eval/validation/episodes.jsonl
+.venv/Scripts/python.exe scripts/phase2_eval.py growth
+.venv/Scripts/python.exe scripts/plot_phase2.py outputs/phase2 outputs/phase2/figures outputs/phase2/results
+```
+
+上記は新規出力先での手順です。既存成果がある場合は学習コマンドを `--root` で分けるか、同じ出力先・同じ設定を維持して `--resume` に直近の完全チェックポイントを指定します。学習用シードの準備と学習は別コマンドです。学習・評価コマンドは最終評価保管先を参照しません。 [DQN 仕様](docs/DQN_ARCHITECTURE.md) · [実測結果](docs/PHASE_2_REPORT.md)
+
 ## Phase 1 のベースライン評価
 
 評価は `ChromiumDino-v0` を使い、Chrome 158.0.8127.108 とリビジョン `5ff9b21a37fbc784561076fb23670ae4694bb605` を起動時に照合します。他ビルドを試す場合は、新しい出力先と `--allow-unvalidated` を指定します。Chrome の通常プロファイルと更新設定には触れません。実験用の独立した公式配布版を使用する場合は `CHROME_DINO_BINARY` で指定し、同じ製品版・リビジョンが得られることを確認してください。 [Chrome for Testing](https://googlechromelabs.github.io/chrome-for-testing/)
