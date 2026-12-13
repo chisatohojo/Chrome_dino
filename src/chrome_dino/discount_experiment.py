@@ -18,11 +18,15 @@ PAIRS = tuple((f"HDDQN-{letter}", f"G995-{letter}") for letter in "DEF")
 RUNS = tuple(name for _, name in PAIRS)
 
 
-def confirm_pair(config, baseline, name, spec):
+def confirm_pair(config, baseline, name, spec, control_overrides=None):
     archived, checkpoint = load_weights(baseline / name / "weights/0000000.pt")
     manifest = checkpoint["manifest"]
-    if config.gamma != 0.995 or manifest["dqn"] != {**asdict(config), "gamma": 0.99}:
-        raise ValueError(f"paired configuration differs beyond gamma: {name}")
+    if control_overrides is None:
+        if config.gamma != 0.995:
+            raise ValueError("expected Phase 3.2 gamma")
+        control_overrides = {"gamma": 0.99}
+    if manifest["dqn"] != {**asdict(config), **control_overrides}:
+        raise ValueError(f"unexpected paired configuration difference: {name}")
     if (
         manifest["seeds_sha256"] != digest_state(spec)
         or checkpoint["step"]
@@ -38,7 +42,17 @@ def confirm_pair(config, baseline, name, spec):
     }
 
 
-def allocate(root, prior, vault, config, *, smoke_count=512):
+def allocate(
+    root,
+    prior,
+    vault,
+    config,
+    *,
+    smoke_count=512,
+    pairs=PAIRS,
+    namespace="phase3-2",
+    control_overrides=None,
+):
     if smoke_count < 1:
         raise ValueError("positive smoke allocation required")
     path = root / "training-seeds.json"
@@ -60,7 +74,7 @@ def allocate(root, prior, vault, config, *, smoke_count=512):
     effective = set(map(chrome_seed, occupied))
     smoke = []
     for i in count():
-        seed = derive("phase3-2/smoke/environment", i)
+        seed = derive(f"{namespace}/smoke/environment", i)
         mapped = chrome_seed(seed)
         if mapped not in effective:
             effective.add(mapped)
@@ -72,15 +86,15 @@ def allocate(root, prior, vault, config, *, smoke_count=512):
         "smoke": {
             "environment": smoke,
             **{
-                mode: derive(f"phase3-2/smoke/{mode}", 0)
+                mode: derive(f"{namespace}/smoke/{mode}", 0)
                 for mode in ("initialization", "exploration", "sampling", "hold")
             },
         }
     }
     paired = {}
-    for old, new in PAIRS:
+    for old, new in pairs:
         spec = archives[-1]["runs"][old]
-        paired[new] = confirm_pair(config, prior[-1], old, spec)
+        paired[new] = confirm_pair(config, prior[-1], old, spec, control_overrides)
         runs[new] = spec
     save_json(root / "pairing.json", paired)
     save_json(path, {"runs": runs, "final_commitment": public["final_commitment"]})

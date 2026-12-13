@@ -19,6 +19,14 @@ EXPLORATION_DEFAULTS = {
     "hold_max": 12,
     "epsilon_basis": "target_tick_fraction",
 }
+REPLAY_DEFAULTS = {
+    "replay_mode": "uniform",
+    "priority_alpha": 0.6,
+    "priority_beta_initial": 0.4,
+    "priority_beta_final": 1.0,
+    "priority_epsilon": 0.00001,
+    "priority_beta_updates": 247_500,
+}
 
 
 @dataclass(frozen=True)
@@ -41,10 +49,26 @@ class DQNConfig:
     hold_min: int = 1
     hold_max: int = 12
     epsilon_basis: str = "target_tick_fraction"
+    replay_mode: str = "uniform"
+    priority_alpha: float = 0.6
+    priority_beta_initial: float = 0.4
+    priority_beta_final: float = 1.0
+    priority_epsilon: float = 0.00001
+    priority_beta_updates: int = 247_500
 
     def __post_init__(self):
         if self.algorithm not in ALGORITHMS:
             raise ValueError(f"unknown DQN algorithm: {self.algorithm!r}")
+        if (
+            self.replay_mode not in ("uniform", "prioritized")
+            or not 0 <= self.priority_alpha <= 1
+            or not 0 <= self.priority_beta_initial <= self.priority_beta_final <= 1
+            or not np.isfinite(self.priority_epsilon)
+            or self.priority_epsilon <= 0
+            or type(self.priority_beta_updates) is not int
+            or self.priority_beta_updates < 2
+        ):
+            raise ValueError("invalid replay priority configuration")
         if (
             self.exploration_mode not in ("per_tick", "action_hold")
             or self.epsilon_basis != "target_tick_fraction"
@@ -83,6 +107,14 @@ class DQNConfig:
         fraction = min(1.0, max(0, steps - self.warmup) / self.epsilon_decay)
         return self.epsilon_initial + fraction * (self.epsilon_final - self.epsilon_initial)
 
+    def beta(self, completed_updates: int) -> float:
+        last = self.priority_beta_updates - 1
+        if completed_updates >= last:
+            return self.priority_beta_final
+        return self.priority_beta_initial + max(0, completed_updates) / last * (
+            self.priority_beta_final - self.priority_beta_initial
+        )
+
 
 class QNetwork(nn.Module):
     def __init__(self):
@@ -111,6 +143,8 @@ class Batch(NamedTuple):
 
 class Replay:
     """Preallocated physical ring; the logical size and write cursor are independent."""
+
+    replay_mode = "uniform"
 
     def __init__(self, capacity: int, seed: int):
         if capacity < 1:
@@ -172,6 +206,8 @@ class Replay:
         }
 
     def restore(self, snapshot):
+        if snapshot.get("replay_mode", "uniform") != self.replay_mode:
+            raise ValueError("replay mode mismatch")
         if self.capacity != snapshot["capacity"]:
             raise ValueError("replay capacity mismatch")
         self.size, self.cursor = snapshot["size"], snapshot["cursor"]
@@ -191,6 +227,10 @@ def double_dqn_target(online: nn.Module, target: nn.Module, batch: Batch, gamma:
     actions = online(batch.next_obs).argmax(dim=1, keepdim=True)
     future = target(batch.next_obs).gather(1, actions).squeeze(1)
     return batch.rewards + gamma * future * (~batch.terminated)
+
+
+def weighted_huber(q, expected, weights):
+    return (F.smooth_l1_loss(q, expected, reduction="none") * weights).mean()
 
 
 class DQN:
@@ -217,14 +257,26 @@ class DQN:
         if self.actor is not self.online:
             self.actor.load_state_dict(self.online.state_dict())
 
-    def update(self, batch: Batch, measure=False, *, observe_gradient=None):
+    def update(
+        self,
+        batch: Batch,
+        measure=False,
+        *,
+        observe_gradient=None,
+        importance=None,
+        update_priorities=None,
+    ):
         if self.config.algorithm == "double_dqn":
             expected = double_dqn_target(self.online, self.target, batch, self.config.gamma)
         else:
             expected = dqn_target(self.target, batch, self.config.gamma)
         logits = self.online(batch.obs)
         q = logits.gather(1, batch.actions[:, None]).squeeze(1)
-        loss = F.smooth_l1_loss(q, expected)
+        loss = (
+            F.smooth_l1_loss(q, expected)
+            if importance is None
+            else weighted_huber(q, expected, importance)
+        )
         self.optimizer.zero_grad(set_to_none=True)
         loss.backward()
         norm = nn.utils.clip_grad_norm_(
@@ -235,6 +287,8 @@ class DQN:
         if observe_gradient is not None:
             observe_gradient(float(norm))
         self.optimizer.step()
+        if update_priorities is not None:
+            update_priorities((expected - q.detach()).cpu().numpy())
         self.updates += 1
         if self.updates % self.config.target_every == 0:
             self.sync_target()
@@ -254,6 +308,8 @@ class DQN:
                     bellman=expected.cpu().tolist(),
                     td_error=(q.detach() - expected).cpu().tolist(),
                 )
+            if importance is not None:
+                metrics["unweighted_loss"] = float(F.smooth_l1_loss(q.detach(), expected))
             return metrics
         return None
 

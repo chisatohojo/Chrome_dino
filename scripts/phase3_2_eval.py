@@ -22,11 +22,11 @@ from chrome_dino.evaluation import save_json
 from chrome_dino.exploration_metrics import decision_summary, first_attainment, warmup_summary
 
 
-def evaluate(root):
+def evaluate(root, runs=RUNS):
     if not (root / "trained.json").is_file():
         raise ValueError("complete the fixed training budgets before evaluating")
     with ChromeBatch(2) as browser:
-        for name in RUNS:
+        for name in runs:
             assess_run(root, browser, name, finalize=True)
 
 
@@ -43,13 +43,13 @@ def common_batch(baseline):
     return Batch(*(torch.cat(group) for group in zip(*rows, strict=True)))
 
 
-def inspect_buffers(root, baseline):
+def inspect_buffers(root, baseline, pairs=PAIRS):
     panel = common_batch(baseline)
     models = QNetwork().eval(), QNetwork().eval()
     result = {}
     out = root / "bellman"
     out.mkdir(exist_ok=True)
-    for old, new in PAIRS:
+    for old, new in pairs:
         for source, name in ((baseline, old), (root, new)):
             result[name] = {}
             for path in snapshots(source, name):
@@ -91,10 +91,12 @@ def learning_diagnostics(source, name, clip):
     if "batch_q" in logged[0]:
         for key in ("batch_q", "bellman", "td_error"):
             summary[key] = distribution([value for row in logged for value in row[key]])
+    if "unweighted_loss" in logged[0]:
+        summary["unweighted_loss"] = distribution([row["unweighted_loss"] for row in logged])
     return summary
 
 
-def comparisons(metrics):
+def comparisons(metrics, pairs=PAIRS):
     changes = {}
     for key in (
         "selected_validation_median",
@@ -104,8 +106,8 @@ def comparisons(metrics):
         "late_development_median",
         "auc_mean_score",
     ):
-        before = [metrics[old][2][key] for old, _ in PAIRS]
-        after = [metrics[new][2][key] for _, new in PAIRS]
+        before = [metrics[old][2][key] for old, _ in pairs]
+        after = [metrics[new][2][key] for _, new in pairs]
         deltas = [b - a for a, b in zip(before, after, strict=True)]
         changes[key] = {
             "deltas": dict(zip("DEF", deltas, strict=True)),
@@ -117,26 +119,29 @@ def comparisons(metrics):
     return {
         "training_seed_comparison": changes,
         "evaluation_seed_pairs": {
-            new[-1]: score_pairs(metrics[old], metrics[new]) for old, new in PAIRS
+            new[-1]: score_pairs(metrics[old], metrics[new]) for old, new in pairs
         },
     }
 
 
-def return_diagnostics(root, baseline, metrics):
-    rows = greedy_diagnostics(baseline, root, metrics, current=RUNS)
+def return_diagnostics(root, baseline, metrics, runs=RUNS, gamma=0.995):
+    rows = greedy_diagnostics(baseline, root, metrics, current=runs)
     for name, models in rows.items():
         for step, data in models.items():
             with np.load(root / "diagnostics" / name / f"{int(step):07d}.npz") as archive:
                 values = archive["rows"]
-            data["gamma"] = 0.995 if name in RUNS else 0.99
+            data["gamma"] = gamma if name in runs else 0.99
             data["error_with_scale"] = grouped_return_errors(values)
     return rows
 
 
-def publish(root, baseline, output, config):
+def publish(
+    root, baseline, output, config, *, pairs=PAIRS, auxiliary=(), history=("phase3", "phase3-1")
+):
+    runs = tuple(new for _, new in pairs)
     report = {}
     metrics = {}
-    for old, new in PAIRS:
+    for old, new in pairs:
         for source, name in ((baseline, old), (root, new)):
             splits, choice, summary = metric_set(source, name)
             metrics[name] = splits, choice, summary
@@ -154,18 +159,20 @@ def publish(root, baseline, output, config):
             }
     pairing = load(root / "pairing.json")
     portfolio = {}
-    for name in ("smoke", *RUNS):
+    for name in ("smoke", *runs, *auxiliary):
+        settings = load(root / name / "manifest.json")["dqn"]
         portfolio[name] = [
             {
                 "path": f.relative_to(root).as_posix(),
                 "bytes": f.stat().st_size,
                 "sha256": digest_file(f),
                 "step": int(f.stem.split("-")[0]),
-                "gamma": config.gamma,
+                "gamma": settings["gamma"],
+                "replay_mode": settings.get("replay_mode", "uniform"),
             }
             for f in sorted((root / name).glob("*/*.pt"))
         ]
-        if name != "smoke":
+        if name in runs:
             model, saved = load_weights(root / name / "weights/0000000.pt")
             if (
                 saved["manifest"]["dqn"] != asdict(config)
@@ -175,12 +182,12 @@ def publish(root, baseline, output, config):
             pairing[name]["warmup"] = load(root / name / "warmup-proof.json")
             pairing[name]["warmup"]["summary"] = warmup_summary(events(root / name), config.warmup)
     learning = {
-        name: learning_diagnostics(root if name in RUNS else baseline, name, config.clip_norm)
+        name: learning_diagnostics(root if name in runs else baseline, name, config.clip_norm)
         for name in metrics
     }
     result = {
         "runs": report,
-        **comparisons(metrics),
+        **comparisons(metrics, pairs),
         "historical": {
             "phase1": load(Path("docs/results/phase1/validation.json"))["agents"],
             **{
@@ -190,7 +197,7 @@ def publish(root, baseline, output, config):
                         "runs"
                     ].items()
                 }
-                for phase in ("phase3", "phase3-1")
+                for phase in history
             },
         },
         "final_evaluation_count": 0,
@@ -204,9 +211,11 @@ def publish(root, baseline, output, config):
         ("smoke", load(root / "smoke.json")),
     ):
         save_json(output / f"{label}.json", data)
-    save_json(output / "buffers.json", inspect_buffers(root, baseline))
-    save_json(output / "growth.json", growth(root, metrics, RUNS))
-    save_json(output / "returns.json", return_diagnostics(root, baseline, metrics))
+    save_json(output / "buffers.json", inspect_buffers(root, baseline, pairs))
+    save_json(output / "growth.json", growth(root, metrics, runs))
+    save_json(
+        output / "returns.json", return_diagnostics(root, baseline, metrics, runs, config.gamma)
+    )
 
 
 def main():

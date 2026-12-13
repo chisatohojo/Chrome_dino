@@ -13,7 +13,7 @@ from chrome_dino.discount_experiment import PAIRS
 COLORS = ("#42627d", "#9a431e")
 
 
-def curves(root, control, out, runs):
+def curves(root, control, out, runs, pairs=PAIRS):
     for title, kind, ylabel in (
         ("Greedy score on eight fixed development seeds", "development", "Median score"),
         ("Huber loss on sampled training batches", "loss", "Loss"),
@@ -21,7 +21,7 @@ def curves(root, control, out, runs):
         ("Cumulative training throughput", "speed", "Transitions/s"),
     ):
         fig, axes = figure(title, panels=3, share_y=True)
-        for ax, pair in zip(axes, PAIRS, strict=True):
+        for ax, pair in zip(axes, pairs, strict=True):
             for name, color, source in zip(pair, COLORS, (control, root), strict=True):
                 if kind == "development":
                     points = runs[name]["splits"]["development8"]
@@ -69,8 +69,8 @@ def selected_or_final(run, stage):
     return next(d["summary"] for d in run["splits"]["validation64"] if d["step"] == step)
 
 
-def validation(out, runs, reference):
-    labels = [name for pair in PAIRS for name in pair]
+def validation(out, runs, reference, pairs=PAIRS, legend=("γ 0.99", "γ 0.995")):
+    labels = [name for pair in pairs for name in pair]
     fig, (ax,) = figure("Validation score of selected and final checkpoints")
     for i, name in enumerate(labels):
         for j, stage in enumerate(("selected_step", "end_step")):
@@ -102,10 +102,10 @@ def validation(out, runs, reference):
         for group, color in enumerate(COLORS):
             ax.bar(
                 np.arange(3) + 0.35 * group,
-                [runs[pair[group]]["stability"][field] * scale for pair in PAIRS],
+                [runs[pair[group]]["stability"][field] * scale for pair in pairs],
                 width=0.35,
                 color=color,
-                label=("γ 0.99", "γ 0.995")[group],
+                label=legend[group],
             )
         ax.set_xticks(np.arange(3) + 0.175, list("DEF"))
         ax.set(title=title, ylabel="Score" if scale == 1 else "Percent")
@@ -121,7 +121,7 @@ def validation(out, runs, reference):
             name,
             row["stability"]["selected_validation_median"],
             row["stability"]["final_validation_median"],
-            COLORS[1 if name.startswith("G995-") else 0],
+            COLORS[1 if name in {pair[1] for pair in pairs} else 0],
         )
         for name, row in sorted(historical.items())
     ]
@@ -136,14 +136,14 @@ def validation(out, runs, reference):
     save(fig, out / "baselines.png")
 
 
-def q_diagnostics(root, out, runs, returns):
+def q_diagnostics(root, out, runs, returns, pairs=PAIRS, legend=("γ 0.99", "γ 0.995")):
     for kind, title in (
         ("q", "Online Q values"),
         ("bellman", "Bellman targets"),
         ("td_error", "TD error (Q minus target)"),
     ):
         fig, axes = figure(f"{title} on shared replay transitions", panels=3)
-        for ax, pair in zip(axes, PAIRS, strict=True):
+        for ax, pair in zip(axes, pairs, strict=True):
             rows = []
             for name in pair:
                 with np.load(root / "bellman" / f"{name}.npz") as file:
@@ -156,7 +156,7 @@ def q_diagnostics(root, out, runs, returns):
         save(fig, out / f"{kind}.png")
 
     fig, axes = figure("Final Q estimates and realized returns on completed trajectories", panels=3)
-    for ax, pair in zip(axes, PAIRS, strict=True):
+    for ax, pair in zip(axes, pairs, strict=True):
         limits = []
         for name, color in zip(pair, COLORS, strict=True):
             with np.load(root / "diagnostics" / name / "1000000.npz") as source:
@@ -186,7 +186,7 @@ def q_diagnostics(root, out, runs, returns):
     fig, axes = figure("Normalized mean absolute Q error", panels=2, share_y=True)
     for ax, stage in zip(axes, ("selected_step", "end_step"), strict=True):
         for group, color in enumerate(COLORS):
-            names = [pair[group] for pair in PAIRS]
+            names = [pair[group] for pair in pairs]
             standard = [
                 returns[n][str(runs[n]["decision"][stage])]["error_with_scale"]["overall"]
                 .get("normalized", {})
@@ -198,7 +198,7 @@ def q_diagnostics(root, out, runs, returns):
                 [value if value is not None else np.nan for value in standard],
                 width=0.35,
                 color=color,
-                label=("γ 0.99", "γ 0.995")[group],
+                label=legend[group],
             )
         ax.set_xticks(np.arange(3) + 0.175, list("DEF"))
         ax.set(
@@ -209,9 +209,9 @@ def q_diagnostics(root, out, runs, returns):
     save(fig, out / "normalized-error.png")
 
 
-def obstacles(out, runs, buffers, returns):
+def obstacles(out, runs, buffers, returns, pairs=PAIRS):
     fig, axes = figure("High-speed transitions in the replay buffer", panels=3, share_y=True)
-    for ax, pair in zip(axes, PAIRS, strict=True):
+    for ax, pair in zip(axes, pairs, strict=True):
         for name, color in zip(pair, COLORS, strict=True):
             points = sorted(map(int, buffers[name]))
             ax.plot(
@@ -231,7 +231,7 @@ def obstacles(out, runs, buffers, returns):
 
     fig, axes = figure("Pterodactyl passing on eight diagnostic seeds", panels=2, share_y=True)
     for ax, stage in zip(axes, ("selected_step", "end_step"), strict=True):
-        names = [name for pair in PAIRS for name in pair]
+        names = [name for pair in pairs for name in pair]
         results = [
             returns[name][str(runs[name]["decision"][stage])]["encounters"]["outcomes"][
                 "pterodactyl"

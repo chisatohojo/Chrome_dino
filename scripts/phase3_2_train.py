@@ -24,7 +24,9 @@ def session(root):
         try:
             msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
         except OSError as exc:
-            raise RuntimeError("Phase 3.2 training or evaluation is already active") from exc
+            raise RuntimeError(
+                "training or evaluation is already active in this output directory"
+            ) from exc
         try:
             yield
         finally:

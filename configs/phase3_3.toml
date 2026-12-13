@@ -1,0 +1,25 @@
+[dqn]
+algorithm = "double_dqn"
+exploration_mode = "action_hold"
+hold_min = 1
+hold_max = 12
+epsilon_basis = "target_tick_fraction"
+replay_mode = "prioritized"
+priority_alpha = 0.6
+priority_beta_initial = 0.4
+priority_beta_final = 1.0
+priority_beta_updates = 247500
+priority_epsilon = 0.00001
+learning_rate = 0.0003
+gamma = 0.99
+capacity = 200000
+warmup = 10000
+batch = 64
+update_every = 4
+target_every = 2000
+clip_norm = 10
+epsilon_initial = 1.0
+epsilon_final = 0.05
+epsilon_decay = 500000
+environments = 2
+inference_sync_updates = 1

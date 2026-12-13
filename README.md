@@ -1,5 +1,21 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 3.3 の優先度付き経験再生
+
+Phase 3.1のHDDQN-D/E/Fを凍結対照にして、`replay_mode` を `prioritized` へ変更します。主実験はγ=0.99、CPU 2環境、独立した新規学習3系統です。 [PERの仕様](docs/PRIORITIZED_REPLAY.md) · [実測報告](docs/PHASE_3_3_REPORT.md)
+
+保存先 `outputs/phase3-3/` を用意します。中断後は同じ設定と保存先で `train` を実行すると、完了済み予算を確認し、未完了の完全チェックポイントから再開します。
+
+```powershell
+$vault = Join-Path $env:LOCALAPPDATA 'ChromeDinoResearch/phase1-v1-final.json'
+.venv/Scripts/python.exe scripts/phase3_3_train.py prepare --vault $vault
+.venv/Scripts/python.exe scripts/phase3_3_train.py benchmark
+.venv/Scripts/python.exe scripts/phase3_3_train.py smoke
+.venv/Scripts/python.exe scripts/phase3_3_train.py train
+.venv/Scripts/python.exe scripts/phase3_3_eval.py
+.venv/Scripts/python.exe scripts/plot_phase3_3.py
+```
+
 ## Phase 3.2 の割引率比較
 
 Phase 3.1のHDDQN-D/E/Fを固定対照にして、割引率だけを0.995に変更します。比較は公式ChromeのCPU 2環境で、同じD/E/Fの初期条件から新規学習します。 [比較仕様](docs/DISCOUNT_FACTOR_EXPERIMENT.md) · [実測報告](docs/PHASE_3_2_REPORT.md)

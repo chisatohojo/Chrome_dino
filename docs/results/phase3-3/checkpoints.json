@@ -1,0 +1,686 @@
+{
+  "PER-D": [
+    {
+      "bytes": 24722606,
+      "gamma": 0.99,
+      "path": "PER-D/full/0100000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "5b8894a7abf036005f62c67931d174e9a400e1275bae5bc9c3d9537754eeacf9",
+      "step": 100000
+    },
+    {
+      "bytes": 49325998,
+      "gamma": 0.99,
+      "path": "PER-D/full/0200000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "cd26247ef6849983baaf9f656f8745b91d978bcef86df409b03386c167a53e6c",
+      "step": 200000
+    },
+    {
+      "bytes": 49329582,
+      "gamma": 0.99,
+      "path": "PER-D/full/0300000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "56608b600e53e7ad8e2cf393bbbc921042cc01d8b2cf4219a4fcb39e32f364b9",
+      "step": 300000
+    },
+    {
+      "bytes": 49331758,
+      "gamma": 0.99,
+      "path": "PER-D/full/0400000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "490e73fc08309b2f5d4daf089afab15d0776e774acf5b86cf5950906198ee566",
+      "step": 400000
+    },
+    {
+      "bytes": 49335918,
+      "gamma": 0.99,
+      "path": "PER-D/full/0500000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "037cb6c67d35712da0df6d9ca4ebaee19b12f873c2c23a4a2618648c9c3f9840",
+      "step": 500000
+    },
+    {
+      "bytes": 49334830,
+      "gamma": 0.99,
+      "path": "PER-D/full/0600000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "ce4b07c3d1a0c85210311c89685e05bba3f7f1b3aa6d0b6998fc15f1a9bc6b62",
+      "step": 600000
+    },
+    {
+      "bytes": 49338606,
+      "gamma": 0.99,
+      "path": "PER-D/full/0700000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "ca28a3cd84c6d4ed2402dbd71cf64aee82a147b449c4114c451ea2fb718cf4c2",
+      "step": 700000
+    },
+    {
+      "bytes": 49340910,
+      "gamma": 0.99,
+      "path": "PER-D/full/0800000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "0b61e9b481db1fc1ef6a34f20ad14a2181005e7fa2ec971bbe70b6b13d11c0c7",
+      "step": 800000
+    },
+    {
+      "bytes": 49339502,
+      "gamma": 0.99,
+      "path": "PER-D/full/0900000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "15b8eabcc946b0e86c53f2f1e24c194b3273d282f37cc622fce7bbcf44b50fa7",
+      "step": 900000
+    },
+    {
+      "bytes": 49340526,
+      "gamma": 0.99,
+      "path": "PER-D/full/1000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "7c684362483b0ef6f58bc2d0e09b33f395ea1f13d3606b73a7f573074fe1da6b",
+      "step": 1000000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "af46a7e7569026dde0e9db439c62516e3e256d11fc7834fcfff654c6e72c7b4b",
+      "step": 0
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0010000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "a5552a3e8241cec569ff16797e09c5894dc6a0a3adc26bc808da1af60b293082",
+      "step": 10000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0025000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "d332e51572b39fd2533b66be71ec09d9fd1141d9aef916356850adb0efbd355f",
+      "step": 25000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0050000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "41b09b94eec2254557152a0871eab024d66a719eb5a95a2d500bf656cc5c68e0",
+      "step": 50000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0100000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "1dcefff843b644d08993a32d574933f1898316d2c8a23c87e232360f5ff60885",
+      "step": 100000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0200000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "b3eb74f69e8dc71495517a2da194447c120df9911100cfda4663876b56f23c31",
+      "step": 200000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0300000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "b2fe5da7757c8aba8bc9eb084c71bd8af9f00c5db5b8003b5828e0d57c433cdf",
+      "step": 300000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0400000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "72cfd2a9f769cb3a07a2cca5ad13019dcf6cc527f76b96b9ffe3c17ead6d3754",
+      "step": 400000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0500000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "ab516a7ca56751246193b3ade358b9f5557fc7befb17cb99958f8a062c37af57",
+      "step": 500000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0600000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "c5815cc5de674b3dd86a75bdfc3d0d2321736352f45b2efa91279015738b699f",
+      "step": 600000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0700000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "e3defaeab454d57ecb7d8890999820520c5b74705a874343b9aa6b6fe4192bef",
+      "step": 700000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0800000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "332dce616a0e3232e79dc7bcbcea170d5fd422cabb45c849b0bab51bca9d7a06",
+      "step": 800000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/0900000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "7ac4861a5ed7bc06ffc8575bd55b269247c0c8e9eb7b51674e0bc48ff6ecadae",
+      "step": 900000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-D/weights/1000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "e6004d7780fbc18f9da369fea6e5d8bed5ae3d25ee012de7572afc69e77a8ef9",
+      "step": 1000000
+    }
+  ],
+  "PER-E": [
+    {
+      "bytes": 24722798,
+      "gamma": 0.99,
+      "path": "PER-E/full/0100000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "a13c2463ba6a14f9c85a3ad0c4c13c6f1da39f311fdfefe1c71ecf4ef4fb0923",
+      "step": 100000
+    },
+    {
+      "bytes": 49325678,
+      "gamma": 0.99,
+      "path": "PER-E/full/0200000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "fa4d755a355bc7c7c7ce7855ccef263ea806403681789fcf3d1dc026f062b62a",
+      "step": 200000
+    },
+    {
+      "bytes": 49329710,
+      "gamma": 0.99,
+      "path": "PER-E/full/0300000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "a4c1c3e67f04d920a22c4433384e86d996e80d2fa537292342b1ee2f34b7e0bf",
+      "step": 300000
+    },
+    {
+      "bytes": 49333614,
+      "gamma": 0.99,
+      "path": "PER-E/full/0400000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "a4d36e21d704a52790853fbe25d2d4e1b4c86ad608b2590a2a42af98fb2b4d35",
+      "step": 400000
+    },
+    {
+      "bytes": 49335022,
+      "gamma": 0.99,
+      "path": "PER-E/full/0500000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "46608ad6c0a475542941f03a70d193a0c1b90bcba538ef6a212a04716ecef9fc",
+      "step": 500000
+    },
+    {
+      "bytes": 49336110,
+      "gamma": 0.99,
+      "path": "PER-E/full/0600000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "e77fa852fd9c870145e75618171236a3fc0fbff845c9d5c60b94f7b560742a7e",
+      "step": 600000
+    },
+    {
+      "bytes": 49339374,
+      "gamma": 0.99,
+      "path": "PER-E/full/0700000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "2c2ee9dbd8d2a094ab69131b678110fcd7e9b9f2f002903444dac94648006cef",
+      "step": 700000
+    },
+    {
+      "bytes": 49343598,
+      "gamma": 0.99,
+      "path": "PER-E/full/0800000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "70c4517171006f484f5f1c337b69dc0d806769b101bc08b3dfaf383723761993",
+      "step": 800000
+    },
+    {
+      "bytes": 49336430,
+      "gamma": 0.99,
+      "path": "PER-E/full/0900000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "85da4e83e985477fa809348e0b57f250d03136abbd449c5182cf6956509192bc",
+      "step": 900000
+    },
+    {
+      "bytes": 49342574,
+      "gamma": 0.99,
+      "path": "PER-E/full/1000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "73d6beee2cdbcec185f6d025011bea511943c218f5fcb3021b3de27667e30324",
+      "step": 1000000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "7dffd737fe3f9f44f2faae26fd68e27990b47f4b8c198ebbe143a7258cd0203f",
+      "step": 0
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0010000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "b2359e65293b08a777e6b2a020dc0f2a8d3ea2378845846ec5c052ff4743641f",
+      "step": 10000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0025000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "a52f374db3f85ab39ff4d69f0ca8df88f2092cc7f56763c4504277d70d0e03da",
+      "step": 25000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0050000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "34a9bb89e771c2da2968454a5a4b83b86941e01d73e76288360d935d06b49529",
+      "step": 50000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0100000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "4848e5c47e7668f803d1af37d9b3e06977e61014ee73e4657582a4f2e3fa5bb4",
+      "step": 100000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0200000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "a79b09d00e63bd7b5e796d606aac7406ab1296cf64f500de80e9f16bdf94eb4a",
+      "step": 200000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0300000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "0489628038fa7932ecba209002716ef9861b27a81fb8f16c36758f759da23ef8",
+      "step": 300000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0400000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "595495cece8dc651b2cc209471bc9b9b558dd8df5ba035be3ccdfdfff44af2c7",
+      "step": 400000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0500000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "1beebee6a15b8971749f1125f59c0f15ad7ab7edc0d6a7d0bcc81281b67824d6",
+      "step": 500000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0600000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "6a29ad9a7201d7b79d60a194e191cfe9fecf40692d55ace82d1e2060edadfbed",
+      "step": 600000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0700000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "eddc9963bc12884d2a553f74a712b7bb414797fbe6e731b56158cc7f754f4f60",
+      "step": 700000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0800000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "5d817708b5229fdf462c6b19c2513a4cbf54d8f3b86fbf4a658204bc7537b768",
+      "step": 800000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/0900000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "71a0652153a304df9aca041d5fb9ad973d69336541c733d2de231a0c4f2229f9",
+      "step": 900000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-E/weights/1000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "3732bf26e3e2b93032029e4c53dd541ab59550b9e60ce8bbae5dd67ece5977d2",
+      "step": 1000000
+    }
+  ],
+  "PER-F": [
+    {
+      "bytes": 24722734,
+      "gamma": 0.99,
+      "path": "PER-F/full/0100000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "b2b49cb869e3603509c87eb9e0d4e44a8883b0554a92108f4cecea627406787d",
+      "step": 100000
+    },
+    {
+      "bytes": 49325934,
+      "gamma": 0.99,
+      "path": "PER-F/full/0200000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "0e800d8fefb729a97a937b8bb566bb17782d03380dba1eb0fef295392efeead5",
+      "step": 200000
+    },
+    {
+      "bytes": 49329390,
+      "gamma": 0.99,
+      "path": "PER-F/full/0300000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "14a56877b43be8dec4e18d92d8f3f5583d11e16d9e929313685e671ca4f37036",
+      "step": 300000
+    },
+    {
+      "bytes": 49332334,
+      "gamma": 0.99,
+      "path": "PER-F/full/0400000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "900dad1dea807c574921f4c0bb06fede0d04126c5162eef6322279c7327c08ad",
+      "step": 400000
+    },
+    {
+      "bytes": 49334318,
+      "gamma": 0.99,
+      "path": "PER-F/full/0500000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "2554778581242e4327afae2a32c5a3ed488458735bdb69c26924a998b0313f3f",
+      "step": 500000
+    },
+    {
+      "bytes": 49339566,
+      "gamma": 0.99,
+      "path": "PER-F/full/0600000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "64018dae155f6796e18379c1979bca2c281d6269ca050d456f52ef027512ccdb",
+      "step": 600000
+    },
+    {
+      "bytes": 49341486,
+      "gamma": 0.99,
+      "path": "PER-F/full/0700000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "b97d042e4a7cb60e7e5270a438249b697bd3c73b0046b6ff421a9609b2763263",
+      "step": 700000
+    },
+    {
+      "bytes": 49338670,
+      "gamma": 0.99,
+      "path": "PER-F/full/0800000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "405e67374facca74c7f4a4323bf9670578bf9fe11bfef742f390cfe381c7ae00",
+      "step": 800000
+    },
+    {
+      "bytes": 49338862,
+      "gamma": 0.99,
+      "path": "PER-F/full/0900000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "fd0f7c7d603e0294a2c36ecdd8273bb0cd809687fa2665c2188cbef7444b39f3",
+      "step": 900000
+    },
+    {
+      "bytes": 49339758,
+      "gamma": 0.99,
+      "path": "PER-F/full/1000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "1f89ab1c8e1c3bac67fdd8c67e42eb64a2b9e0f3b3ffb79b556a0a15349d2514",
+      "step": 1000000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "27b821d9d855e149459b48e39eca954b6a63f5cec4965c6959c002b1ed5dd21f",
+      "step": 0
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0010000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "a69af2c4be9f8a21404dbe8716f14aa90e5284d00fcfb933978c339e23777b76",
+      "step": 10000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0025000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "4e5f016aa4fd1b94e2e4145dfb35a09dccb7197cec571c44d5d02dccf603b14a",
+      "step": 25000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0050000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "f60eebc4cd4b2eb3fa0ec33d2f611a1150385fbb61329ab3ff6389fbb9a8c694",
+      "step": 50000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0100000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "78d5681702c2da5975090be8dcb73b3b66b6e43da79ebbc307d4b384900be0d5",
+      "step": 100000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0200000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "1d99259353b6352f6ec535c11dd3220fa30d8e98842e09fba34152a81be7e2a0",
+      "step": 200000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0300000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "1ceb74f7e06934ea30dbb3a6609109b55d2b5512c395c896a0e681ef95cae5c3",
+      "step": 300000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0400000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "5e0c43c268ed55774ba9dc6a43151722b9c9d28608edb1d2ca2b9e60fc67bf8b",
+      "step": 400000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0500000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "4307e001b05f0a53fd228fbde04f047f23c3ce25c44ff541b4c35c4d0fb37270",
+      "step": 500000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0600000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "0ac1f67066a54c29ce35669b225cab03e69f8be52dcedfdb0f031d161f9e75fb",
+      "step": 600000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0700000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "abd7c972b0a001b87e14efcc1b31feb7c089d20e6bfd811ba9e2ddc25e1cfae2",
+      "step": 700000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0800000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "2f32b156d9d2f107228c916069c4d66b1b161feb397c844534031b08fcb5d9fb",
+      "step": 800000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/0900000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "ec42954ceb21649f50736971a79a7426560efc58e4e405264d9ed683847d2bd2",
+      "step": 900000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "PER-F/weights/1000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "ba0ea79d2f5b2d13a95466cbe14e220e0cc8d4b191e42fcbb7659f58cd919a59",
+      "step": 1000000
+    }
+  ],
+  "benchmark-prioritized": [
+    {
+      "bytes": 1595438,
+      "gamma": 0.99,
+      "path": "benchmark-prioritized/full/0006000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "36bc36b2b8925545a439b3c65716ebaf2ff7055fad41d7ad4e459f114b690243",
+      "step": 6000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "benchmark-prioritized/weights/0000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "5ab0674162fce043146b82bb9c6fae105d9bd67a4c148568419bb88f1daa4eee",
+      "step": 0
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "benchmark-prioritized/weights/0006000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "9922273ba0be2e50f7fd63deada6b1cd34144f22401a0e07c24635550308b736",
+      "step": 6000
+    }
+  ],
+  "benchmark-uniform": [
+    {
+      "bytes": 1498932,
+      "gamma": 0.99,
+      "path": "benchmark-uniform/full/0006000.pt",
+      "replay_mode": "uniform",
+      "sha256": "8d05b1d853f8603d65bf031a3c3794ba5aeeb02570a1282dc013327df7230178",
+      "step": 6000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "benchmark-uniform/weights/0000000.pt",
+      "replay_mode": "uniform",
+      "sha256": "b5587291b5f724eda107210b31b2f27771b6cf7ce8b11156b7e2ecaa6d19117d",
+      "step": 0
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "benchmark-uniform/weights/0006000.pt",
+      "replay_mode": "uniform",
+      "sha256": "8e1fc9a085775451670375eb5c66d0e510441ac723054529d916b3b591b6e6bc",
+      "step": 6000
+    }
+  ],
+  "smoke": [
+    {
+      "bytes": 4056302,
+      "gamma": 0.99,
+      "path": "smoke/full/0016000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "c0dd46f9304287544f4825f25a38a10fc41b22ec00c8bbb55fa863d9c675fe13",
+      "step": 16000
+    },
+    {
+      "bytes": 5039854,
+      "gamma": 0.99,
+      "path": "smoke/full/0020000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "75bcd5b2ea63d202b7f32a36efc71a74a41fa2b1c9d0ffab6c5e6defb4eebdba",
+      "step": 20000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "smoke/weights/0000000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "5d1715089fae917ab18717cff0a1cd8d477a4b6561353e5d4c00f4f417c6b39a",
+      "step": 0
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "smoke/weights/0010000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "ed48d06142f7cc95dce212b02856c432181fcdc9c347f235f1922222b025cff7",
+      "step": 10000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "smoke/weights/0016000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "728ea46a60ad00e479fb0d599f55e683041721196fd1a7d235e6ba5118e0f9e6",
+      "step": 16000
+    },
+    {
+      "bytes": 28629,
+      "gamma": 0.99,
+      "path": "smoke/weights/0020000.pt",
+      "replay_mode": "prioritized",
+      "sha256": "409b339d8bc40d777116b50e8114b594b71d6d7dec96c5e2f419845f7fbde075",
+      "step": 20000
+    }
+  ]
+}

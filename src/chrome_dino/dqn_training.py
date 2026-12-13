@@ -6,6 +6,7 @@ import os
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import ExitStack, suppress
 from dataclasses import asdict, dataclass, field
+from functools import partial
 from itertools import groupby
 from pathlib import Path
 from time import perf_counter, time_ns
@@ -17,8 +18,9 @@ from . import CHROMIUM_ENV_ID, CHROMIUM_ENV_VERSION
 from .action_hold import ActionHold, Decision, start_probability
 from .chromium_observation import OBSERVATION_VERSION
 from .config import ExperimentConfig
-from .dqn import DQN, EXPLORATION_DEFAULTS, DQNConfig, Replay, choose
+from .dqn import DQN, EXPLORATION_DEFAULTS, REPLAY_DEFAULTS, DQNConfig, Replay, choose
 from .evaluation import EXPECTED_BUILD, locked_env, save_json
+from .prioritized_replay import PrioritizedReplay, sampled_details, tree_summary
 
 MILESTONES = (0, 10_000, 25_000, 50_000, 100_000, *range(200_000, 1_000_001, 100_000))
 
@@ -35,7 +37,10 @@ def digest_state(state) -> str:
 def normalized_manifest(manifest):
     if "dqn" not in manifest:
         return manifest
-    return {**manifest, "dqn": {"algorithm": "dqn", **EXPLORATION_DEFAULTS, **manifest["dqn"]}}
+    return {
+        **manifest,
+        "dqn": {"algorithm": "dqn", **EXPLORATION_DEFAULTS, **REPLAY_DEFAULTS, **manifest["dqn"]},
+    }
 
 
 def save_immutable(path: Path, data) -> Path:
@@ -234,7 +239,14 @@ def train(
         save_json(metadata, manifest)
 
     learner = DQN(config, seed_spec["initialization"], device)
-    replay = Replay(config.capacity, seed_spec["sampling"])
+    prioritized = config.replay_mode == "prioritized"
+    replay = (
+        PrioritizedReplay(
+            config.capacity, seed_spec["sampling"], config.priority_alpha, config.priority_epsilon
+        )
+        if prioritized
+        else Replay(config.capacity, seed_spec["sampling"])
+    )
     exploration = np.random.default_rng(seed_spec["exploration"])
     hold = (
         ActionHold(
@@ -260,6 +272,8 @@ def train(
         learner.target.load_state_dict(state["target"])
         learner.optimizer.load_state_dict(state["optimizer"])
         learner.updates = state["updates"]
+        if prioritized and state["priority_beta_next"] != config.beta(learner.updates):
+            raise ValueError("priority beta schedule differs from checkpoint")
         if learner.actor is not learner.online:
             learner.actor.load_state_dict(state["actor"])
         replay.restore(state["replay"])
@@ -327,6 +341,7 @@ def train(
                     "optimizer": learner.optimizer.state_dict(),
                     "actor": learner.actor.state_dict(),
                     "replay": replay.snapshot(),
+                    **({"priority_beta_next": config.beta(learner.updates)} if prioritized else {}),
                     "torch_rng": torch.get_rng_state(),
                     "exploration_rng": exploration.bit_generator.state,
                     **({"action_hold": hold.snapshot()} if hold is not None else {}),
@@ -434,11 +449,26 @@ def train(
                     and steps % config.update_every == 0
                     and replay.size >= config.batch
                 ):
-                    metrics = learner.update(
-                        replay.sample(config.batch, learner.device),
-                        measure=learner.updates == 0 or (learner.updates + 1) % 250 == 0,
-                        observe_gradient=gradient_callback,
-                    )
+                    measure = learner.updates == 0 or (learner.updates + 1) % 250 == 0
+                    details = {}
+                    if prioritized:
+                        beta = config.beta(learner.updates)
+                        draw = replay.sample(config.batch, learner.device, beta=beta)
+                        if measure:
+                            details["priority_sample"] = sampled_details(replay, draw, beta)
+                        metrics = learner.update(
+                            draw.batch,
+                            measure=measure,
+                            observe_gradient=gradient_callback,
+                            importance=draw.weights,
+                            update_priorities=partial(replay.update_priorities, draw.indices),
+                        )
+                    else:
+                        metrics = learner.update(
+                            replay.sample(config.batch, learner.device),
+                            measure=measure,
+                            observe_gradient=gradient_callback,
+                        )
                     if metrics is not None:
                         write_event(
                             events,
@@ -448,6 +478,7 @@ def train(
                                 "updates": learner.updates,
                                 "epsilon": config.epsilon(steps),
                                 **metrics,
+                                **details,
                             },
                         )
             if steps == upcoming:
@@ -485,6 +516,11 @@ def train(
                 if steps == config.warmup and warmup_check is not None:
                     events.flush()
                     warmup_check(replay, learner)
+                if prioritized:
+                    write_event(
+                        events,
+                        {"kind": "priority_population", "step": steps, **tree_summary(replay)},
+                    )
                 wall = total_wall + perf_counter() - started
                 latest = light() if steps in light_steps or steps == budget else None
                 checkpoint = full() if steps % full_every == 0 or steps == budget else None
