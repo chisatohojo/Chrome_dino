@@ -1,0 +1,27 @@
+{
+  "final_champion_genome": "6bc92c4e683220ad52e4abed8dfc3e6b8faf5ad4e8da078f9d8594a310c0bc3f",
+  "initial_champion_genome": "6bc92c4e683220ad52e4abed8dfc3e6b8faf5ad4e8da078f9d8594a310c0bc3f",
+  "mutations_with_new_genomes": 2,
+  "parallel_complete_generation_hash": "84539eb585fc6f7a7d17019fb91c3de175d260e5827a2b8a77617e5f18f5d9df",
+  "result": {
+    "active_episodes": 1,
+    "complete_generations": 4,
+    "done_episodes": 32,
+    "done_individuals": 16,
+    "generation": 4,
+    "partial_completed_episodes": 0,
+    "restore_steps": 50,
+    "seconds": 3.406618700013496,
+    "step": 4103
+  },
+  "verified_replay": {
+    "epsilon": 0.0,
+    "reason": "collision",
+    "record": "end",
+    "reward": 2.0037780000000103,
+    "score": 41,
+    "tick": 269,
+    "trajectory_sha256": "df81ad22ca624abc1e5f9a8094182b2bd9c5fd6cb8d9826c8efd2093ce762d66",
+    "weights_sha256": "ff0f14e6aad4f6dd9e7820fa5bf09ba56efaec12e9911b62ca8ced6d5b5bf6fc"
+  }
+}

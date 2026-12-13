@@ -1,5 +1,11 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 4.0 の固定構造GA
+
+公式Chrome上で27→64→64→3の方策を、独立したランダム初期化とガウス突然変異で進化させます。GA-A/B/Cは各200万遷移。 [GAの仕様・実行手順](docs/GENETIC_ALGORITHM.md) · [実測報告](docs/PHASE_4_0_REPORT.md)
+
+新規DQN系列実験の既定は、一様経験再生・行動保持型Double DQN・γ=0.99の設定です。 [既定設定](configs/phase3_1.toml)
+
 ## Phase 3.3 の優先度付き経験再生
 
 Phase 3.1のHDDQN-D/E/Fを凍結対照にして、`replay_mode` を `prioritized` へ変更します。主実験はγ=0.99、CPU 2環境、独立した新規学習3系統です。 [PERの仕様](docs/PRIORITIZED_REPLAY.md) · [実測報告](docs/PHASE_3_3_REPORT.md)

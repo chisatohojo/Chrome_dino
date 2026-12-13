@@ -1,0 +1,11 @@
+[ga]
+population = 32
+elite = 2
+parents = 8
+offspring = 28
+immigrants = 2
+sigma = 0.02
+courses = 2
+max_steps = 9000
+budget = 2000000
+interval = 25000

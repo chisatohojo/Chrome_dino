@@ -176,7 +176,7 @@ class EncounterTracker:
                 event["outcome"] = "estimated_collision"
             self.obstacles.append((item, event, gap))
 
-    def observe(self, state, action, q):
+    def observe(self, state, action=None, q=None):
         for i, (item, event, gap) in enumerate(self.obstacles):
             distance = item["x"] - state["x"] - state["width"]
             if item["x"] + item["width"] <= state["x"] or distance > 120:
@@ -191,7 +191,8 @@ class EncounterTracker:
                 }
                 self.encounters.append(event)
                 self.obstacles[i] = (item, event, gap)
-            event["samples"].append((action, *map(float, q), state["diving"]))
+            if q is not None:
+                event["samples"].append((action, *map(float, q), state["diving"]))
 
 
 def encounter_summary(events):
@@ -237,3 +238,19 @@ def encounter_summary(events):
             "preceding_gap_mean_px": float(np.mean(gaps)) if gaps else None,
         }
     return {"encounters": dict(counts), "outcomes": summary, "bird_altitudes_px": altitudes}
+
+
+def resolved_pass_rates(counts):
+    summary = {}
+    for kind in KINDS:
+        passed, collisions, unresolved = (
+            counts.get((kind, outcome), 0)
+            for outcome in ("passed", "estimated_collision", "approach")
+        )
+        summary[kind] = {
+            "passed": passed,
+            "estimated_collisions": collisions,
+            "unresolved": unresolved,
+            "pass_rate_resolved": passed / (passed + collisions) if passed + collisions else None,
+        }
+    return summary

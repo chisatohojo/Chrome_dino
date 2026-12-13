@@ -1,0 +1,24 @@
+{
+  "new_bytes": 451419643,
+  "new_models": 1059,
+  "parallel_reference": {
+    "equal_cases": 9,
+    "generation_history_sha256": "82e27aef8c3b202213e3aa7bfb8f4dceb8ae76b2c12079bc49e7e3fe7f1a54fe"
+  },
+  "prior": {
+    "checkpoints": {
+      "phase2": 84,
+      "phase3": 78,
+      "phase3-1": 222,
+      "phase3-2": 78,
+      "phase3-3": 84
+    },
+    "important_per_checkpoints": {
+      "PER-D/weights/1000000.pt": "e6004d7780fbc18f9da369fea6e5d8bed5ae3d25ee012de7572afc69e77a8ef9",
+      "PER-E/weights/0700000.pt": "eddc9963bc12884d2a553f74a712b7bb414797fbe6e731b56158cc7f754f4f60",
+      "PER-F/weights/1000000.pt": "ba0ea79d2f5b2d13a95466cbe14e220e0cc8d4b191e42fcbb7659f58cd919a59"
+    },
+    "preserved_output_files": 7128,
+    "total_checkpoints": 546
+  }
+}

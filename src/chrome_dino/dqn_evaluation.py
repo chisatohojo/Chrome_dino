@@ -14,6 +14,7 @@ from .action_hold import ActionHold, Decision
 from .chromium_observation import OBSERVATION_VERSION
 from .chromium_replay import record_episode, verify_replay
 from .controls import ACTION_KEYS
+from .ddqn_diagnostics import EncounterTracker, resolved_pass_rates
 from .dqn import ALGORITHMS, QNetwork
 from .dqn_training import ChromeBatch, Episode, digest_file, normalized_manifest, write_event
 from .evaluation import EXPECTED_BUILD, aggregate, locked_env, save_json
@@ -35,6 +36,13 @@ def load_weights(path: Path):
         OBSERVATION_VERSION,
     ):
         raise ValueError("checkpoint environment differs from the pinned evaluation")
+    if manifest.get("policy") == "fixed_ga":
+        from .genetic import GeneticPolicy, gene_hash, genes_from_weights
+
+        genes = genes_from_weights(checkpoint["online"])
+        if gene_hash(genes) != checkpoint["individual"]["sha256"]:
+            raise ValueError("genetic checkpoint genome checksum differs")
+        return GeneticPolicy(genes), checkpoint
     with torch.random.fork_rng(devices=[]):
         model = QNetwork().eval().requires_grad_(False)
     model.load_state_dict(checkpoint["online"])
@@ -42,7 +50,13 @@ def load_weights(path: Path):
 
 
 def evaluate_model(
-    browser: ChromeBatch, weights: Path, split: str, count: int, output: Path
+    browser: ChromeBatch,
+    weights: Path,
+    split: str,
+    count: int,
+    output: Path,
+    *,
+    track_obstacles: bool = False,
 ) -> dict:
     seeds = phase1_seeds()[split][:count]
     checksum = digest_file(weights)
@@ -52,9 +66,13 @@ def evaluate_model(
             raise ValueError(f"evaluation provenance changed: {output}")
         return prior
     model, checkpoint = load_weights(weights)
+    ga = checkpoint["manifest"].get("policy") == "fixed_ga"
+    track_obstacles = track_obstacles or ga
     result = []
     pending = iter(enumerate(seeds))
     slots = {}
+    trackers = {}
+    started = perf_counter()
 
     def reserve(index):
         item = next(pending, None)
@@ -66,14 +84,20 @@ def evaluate_model(
             start = perf_counter()
             ob, _ = env.reset(seed=seed)
             slots[index] = (Episode(seed, episode), ob, start)
+            if track_obstacles:
+                trackers[index] = EncounterTracker()
+                trackers[index].advance(env.state)
 
     for slot in range(browser.n):
         reserve(slot)
     with torch.inference_mode():
         while slots:
             ids = list(slots)
-            observations = np.stack([slots[i][1] for i in ids])
-            actions = model(torch.from_numpy(observations)).argmax(1).tolist()
+            if ga:
+                actions = [model.act(slots[i][1]) for i in ids]
+            else:
+                observations = np.stack([slots[i][1] for i in ids])
+                actions = model(torch.from_numpy(observations)).argmax(1).tolist()
             previous = [browser.envs[i].state for i in ids]
             futures = [
                 browser.pool.submit(browser.envs[i].step, action) for i, action in zip(ids, actions)
@@ -83,6 +107,10 @@ def evaluate_model(
                 env = browser.envs[i]
                 episode, _, start = slots[i]
                 episode.step(action, False, reward, before, env.state)
+                if track_obstacles:
+                    tracker = trackers[i]
+                    tracker.observe(before)
+                    tracker.advance(env.state)
                 if term or trunc:
                     row = episode.report(checkpoint["step"], info["end_reason"])
                     row.update(
@@ -102,6 +130,12 @@ def evaluate_model(
                             ),
                         }
                     )
+                    if track_obstacles:
+                        row["obstacle_encounters"] = [
+                            {key: value for key, value in event.items() if key != "samples"}
+                            for event in trackers.pop(i).encounters
+                        ]
+                        row["distance"] = env.state["distance"]
                     result.append(row)
                     reserve(i)
                 else:
@@ -111,6 +145,13 @@ def evaluate_model(
     summary["first_pass_rate"] = sum(r["passed"] >= 1 for r in result) / len(result)
     summary["second_pass_rate"] = sum(r["passed"] >= 2 for r in result) / len(result)
     summary["bird_band_rate"] = sum(r["bird"] for r in result) / len(result)
+    if track_obstacles:
+        events = Counter(
+            (e["kind"], e["outcome"]) for row in result for e in row["obstacle_encounters"]
+        )
+        summary["obstacles"] = resolved_pass_rates(events)
+        summary["third_pass_rate"] = sum(row["passed"] >= 3 for row in result) / len(result)
+        summary["wall_seconds"] = perf_counter() - started
     output_data = {
         "model": checkpoint["manifest"]["experiment"],
         "step": checkpoint["step"],
@@ -121,6 +162,8 @@ def evaluate_model(
         "summary": summary,
         "episodes": result,
     }
+    if ga:
+        output_data.update(generation=checkpoint["generation"], individual=checkpoint["individual"])
     save_json(output, output_data)
     print(
         json.dumps(
@@ -239,6 +282,9 @@ def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_see
     path.mkdir(parents=True, exist_ok=True)
     replay_path, nn_path = path / "replay.jsonl", path / "nn.jsonl"
     config = checkpoint["manifest"].get("dqn", {})
+    ga = ga_trace_metadata(checkpoint)
+    if ga and epsilon:
+        raise ValueError("genetic replay requires the recorded greedy policy")
     hold_range = (
         [config["hold_min"], config["hold_max"]]
         if config.get("exploration_mode") == "action_hold" and epsilon
@@ -266,6 +312,7 @@ def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_see
                     "epsilon": epsilon,
                     "exploration_seed": rng_seed,
                     "hold_range": hold_range,
+                    **ga,
                 },
             )
             while True:
@@ -290,6 +337,10 @@ def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_see
                     "hold_drawn": decision.drawn,
                 }
                 obs, reward, terminated, truncated, _ = step(ACTION_KEYS[Action(action)])
+                if ga:
+                    record["action_scores"] = record.pop("q")
+                    record["score_after"] = env.state["score"]
+                    record["alive_after"] = not terminated
                 write_event(trace, {**record, "reward": reward})
                 if terminated or truncated:
                     break
@@ -299,10 +350,24 @@ def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_see
     return result
 
 
+def ga_trace_metadata(checkpoint):
+    if checkpoint["manifest"].get("policy") != "fixed_ga":
+        return {}
+    individual = checkpoint["individual"]
+    return {
+        "policy": "fixed_ga",
+        "generation": checkpoint["generation"],
+        "individual_id": individual["id"],
+        "parent_id": individual["parent_id"],
+        "genome_sha256": individual["sha256"],
+    }
+
+
 def verify_network(path, weights):
     from .simulation import Keys
 
-    model, _ = load_weights(weights)
+    model, checkpoint = load_weights(weights)
+    ga = ga_trace_metadata(checkpoint)
     with (
         (path / "nn.jsonl").open(encoding="utf-8") as stream,
         (path / "replay.jsonl").open(encoding="utf-8") as replay,
@@ -312,6 +377,8 @@ def verify_network(path, weights):
         source = json.loads(next(replay))
         if (header["weights_sha256"], header["seed"]) != (digest_file(weights), source["seed"]):
             raise ValueError("network evidence provenance differs")
+        if any(header.get(key) != value for key, value in ga.items()):
+            raise ValueError("genetic ancestry differs from the replayed weights")
         policy = TracePolicy(
             header["exploration_seed"], header["epsilon"], header.get("hold_range")
         )
@@ -329,7 +396,9 @@ def verify_network(path, weights):
                 obs, np.asarray(expected["observation"], dtype=np.float32)
             )
             calculated = network_frame(model, obs)
-            for key, values in zip(("hidden1", "hidden2", "q"), calculated, strict=True):
+            for key, values in zip(
+                ("hidden1", "hidden2", "action_scores" if ga else "q"), calculated, strict=True
+            ):
                 np.testing.assert_allclose(expected[key], values, atol=1e-7, rtol=1e-6)
             greedy = int(np.argmax(calculated[-1]))
             decision = policy.decide(greedy)
@@ -350,6 +419,11 @@ def verify_network(path, weights):
             obs, reward, _, _, _ = env.step_keys(Keys(**actual["input"]))
             if reward != expected["reward"] or env.state != actual["state"]:
                 raise ValueError("network trace produced a different game transition")
+            if ga and (expected["score_after"], expected["alive_after"]) != (
+                env.state["score"],
+                not env.state["crashed"],
+            ):
+                raise ValueError("genetic network trace score or survival differs")
         raise ValueError("missing replay footer")
 
 
