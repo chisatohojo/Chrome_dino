@@ -1,5 +1,21 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 3.1 の行動保持型探索
+
+毎tick探索のDQN・Double DQNと、探索行動だけを1〜12 tick保持するDouble DQNを、新しい対応シードD/E/Fで比較します。評価では全方式が毎tick greedyで行動します。 [探索仕様と再開](docs/ACTION_HOLD_EXPLORATION.md) · [実測報告](docs/PHASE_3_1_REPORT.md)
+
+```powershell
+$vault = Join-Path $env:LOCALAPPDATA 'ChromeDinoResearch/phase1-v1-final.json'
+.venv/Scripts/python.exe scripts/phase3_1_train.py prepare --vault $vault
+.venv/Scripts/python.exe scripts/phase3_1_train.py smoke
+.venv/Scripts/python.exe scripts/phase3_1_train.py train
+.venv/Scripts/python.exe scripts/phase3_1_eval.py
+.venv/Scripts/python.exe scripts/plot_phase3_1.py
+.venv/Scripts/python.exe scripts/phase3_1_report.py
+```
+
+`prepare` を実行するのはシードの保管担当です。中断後は同じ設定と保存先で `train` を実行すると、完了済みの実験を確認し、未完了の直近の完全チェックポイントから再開します。
+
 ## Phase 3 の Double DQN
 
 通常DQNとDouble DQNを `[dqn].algorithm` で切り替えます。Phase 3はCPU 2環境で、Phase 2のA/B/Cと同じ初期重み・学習乱数から独立に収集を開始します。比較用の `outputs/phase2/` を読み取り専用で参照し、新しい成果物は `outputs/phase3/` に保存します。

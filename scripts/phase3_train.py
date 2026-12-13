@@ -48,11 +48,13 @@ def resource_samples():
         worker.join()
 
 
-def run(root, config, plan, name, budget, resume=None):
+def run(root, config, plan, name, budget, resume=None, *, telemetry=False):
     if psutil.virtual_memory().available < 3650 * 1024**2:
         raise RuntimeError("available RAM is below the two-browser guard (3650 MiB)")
     with resource_samples() as samples:
-        result = train(root / name, name, plan[name], config, budget, resume=resume)
+        result = train(
+            root / name, name, plan[name], config, budget, resume=resume, telemetry=telemetry
+        )
     if samples:
         stats = {
             field: {"median": median(values), "min": min(values), "max": max(values)}

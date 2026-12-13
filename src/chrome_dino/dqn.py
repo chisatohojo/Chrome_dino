@@ -13,6 +13,12 @@ from torch.nn import functional as F
 INPUTS = 27
 ACTIONS = 3
 ALGORITHMS = ("dqn", "double_dqn")
+EXPLORATION_DEFAULTS = {
+    "exploration_mode": "per_tick",
+    "hold_min": 1,
+    "hold_max": 12,
+    "epsilon_basis": "target_tick_fraction",
+}
 
 
 @dataclass(frozen=True)
@@ -31,10 +37,25 @@ class DQNConfig:
     environments: int = 2
     inference_sync_updates: int = 1
     algorithm: str = "dqn"
+    exploration_mode: str = "per_tick"
+    hold_min: int = 1
+    hold_max: int = 12
+    epsilon_basis: str = "target_tick_fraction"
 
     def __post_init__(self):
         if self.algorithm not in ALGORITHMS:
             raise ValueError(f"unknown DQN algorithm: {self.algorithm!r}")
+        if (
+            self.exploration_mode not in ("per_tick", "action_hold")
+            or self.epsilon_basis != "target_tick_fraction"
+        ):
+            raise ValueError("invalid exploration mode or epsilon basis")
+        if (
+            type(self.hold_min) is not int
+            or type(self.hold_max) is not int
+            or not 1 <= self.hold_min <= self.hold_max
+        ):
+            raise ValueError("invalid hold duration range")
         integers = (
             self.capacity,
             self.batch,

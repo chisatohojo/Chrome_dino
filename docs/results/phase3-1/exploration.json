@@ -1,0 +1,3695 @@
+{
+  "DDQN-D": {
+    "last100k": {
+      "drawn": {
+        "1": 5056
+      },
+      "eligible_ticks": 100000,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.05056,
+      "greedy_fraction": 0.94944,
+      "greedy_ticks": 94944,
+      "held_ticks": 0,
+      "realized": {
+        "1": 5056
+      },
+      "start_fraction_when_eligible": 0.05056,
+      "start_probability": 0.05000000000009424,
+      "starts": 5056,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 297364
+      },
+      "eligible_ticks": 1000000,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.297364,
+      "greedy_fraction": 0.702636,
+      "greedy_ticks": 702636,
+      "held_ticks": 0,
+      "realized": {
+        "1": 297364
+      },
+      "start_fraction_when_eligible": 0.297364,
+      "start_probability": 0.2970009500000474,
+      "starts": 297364,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 10000
+        },
+        "eligible_ticks": 10000,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 0,
+        "realized": {
+          "1": 10000
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 10000,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 14798
+        },
+        "eligible_ticks": 15000,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.9865333333333334,
+        "greedy_fraction": 0.013466666666666667,
+        "greedy_ticks": 202,
+        "held_ticks": 0,
+        "realized": {
+          "1": 14798
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9865333333333334,
+        "start_probability": 0.9857519,
+        "starts": 14798,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 23714
+        },
+        "eligible_ticks": 25000,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.94856,
+        "greedy_fraction": 0.05144,
+        "greedy_ticks": 1286,
+        "held_ticks": 0,
+        "realized": {
+          "1": 23714
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.94856,
+        "start_probability": 0.9477519000000002,
+        "starts": 23714,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 43774
+        },
+        "eligible_ticks": 50000,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.87548,
+        "greedy_fraction": 0.12452,
+        "greedy_ticks": 6226,
+        "held_ticks": 0,
+        "realized": {
+          "1": 43774
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.87548,
+        "start_probability": 0.8765018999999996,
+        "starts": 43774,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 73608
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.73608,
+        "greedy_fraction": 0.26392,
+        "greedy_ticks": 26392,
+        "held_ticks": 0,
+        "realized": {
+          "1": 73608
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.73608,
+        "start_probability": 0.7340018999999994,
+        "starts": 73608,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 54280
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.5428,
+        "greedy_fraction": 0.4572,
+        "greedy_ticks": 45720,
+        "held_ticks": 0,
+        "realized": {
+          "1": 54280
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.5428,
+        "start_probability": 0.5440018999999999,
+        "starts": 54280,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 35482
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.35482,
+        "greedy_fraction": 0.64518,
+        "greedy_ticks": 64518,
+        "held_ticks": 0,
+        "realized": {
+          "1": 35482
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.35482,
+        "start_probability": 0.3540019000000001,
+        "starts": 35482,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 16526
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.16526,
+        "greedy_fraction": 0.83474,
+        "greedy_ticks": 83474,
+        "held_ticks": 0,
+        "realized": {
+          "1": 16526
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.16526,
+        "start_probability": 0.16400189999999995,
+        "starts": 16526,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5089
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.05089,
+        "greedy_fraction": 0.94911,
+        "greedy_ticks": 94911,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5089
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.05089,
+        "start_probability": 0.05095019000009764,
+        "starts": 5089,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5036
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05036,
+        "greedy_fraction": 0.94964,
+        "greedy_ticks": 94964,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5036
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.05036,
+        "start_probability": 0.05000000000009424,
+        "starts": 5036,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5046
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05046,
+        "greedy_fraction": 0.94954,
+        "greedy_ticks": 94954,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5046
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.05046,
+        "start_probability": 0.05000000000009424,
+        "starts": 5046,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 4955
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04955,
+        "greedy_fraction": 0.95045,
+        "greedy_ticks": 95045,
+        "held_ticks": 0,
+        "realized": {
+          "1": 4955
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.04955,
+        "start_probability": 0.05000000000009424,
+        "starts": 4955,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5056
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05056,
+        "greedy_fraction": 0.94944,
+        "greedy_ticks": 94944,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5056
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.05056,
+        "start_probability": 0.05000000000009424,
+        "starts": 5056,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  },
+  "DDQN-E": {
+    "last100k": {
+      "drawn": {
+        "1": 5004
+      },
+      "eligible_ticks": 100000,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.05004,
+      "greedy_fraction": 0.94996,
+      "greedy_ticks": 94996,
+      "held_ticks": 0,
+      "realized": {
+        "1": 5004
+      },
+      "start_fraction_when_eligible": 0.05004,
+      "start_probability": 0.05000000000009424,
+      "starts": 5004,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 296890
+      },
+      "eligible_ticks": 1000000,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.29689,
+      "greedy_fraction": 0.70311,
+      "greedy_ticks": 703110,
+      "held_ticks": 0,
+      "realized": {
+        "1": 296890
+      },
+      "start_fraction_when_eligible": 0.29689,
+      "start_probability": 0.2970009500000474,
+      "starts": 296890,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 10000
+        },
+        "eligible_ticks": 10000,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 0,
+        "realized": {
+          "1": 10000
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 10000,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 14785
+        },
+        "eligible_ticks": 15000,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.9856666666666667,
+        "greedy_fraction": 0.014333333333333333,
+        "greedy_ticks": 215,
+        "held_ticks": 0,
+        "realized": {
+          "1": 14785
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9856666666666667,
+        "start_probability": 0.9857519,
+        "starts": 14785,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 23721
+        },
+        "eligible_ticks": 25000,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.94884,
+        "greedy_fraction": 0.05116,
+        "greedy_ticks": 1279,
+        "held_ticks": 0,
+        "realized": {
+          "1": 23721
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.94884,
+        "start_probability": 0.9477519000000002,
+        "starts": 23721,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 43862
+        },
+        "eligible_ticks": 50000,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.87724,
+        "greedy_fraction": 0.12276,
+        "greedy_ticks": 6138,
+        "held_ticks": 0,
+        "realized": {
+          "1": 43862
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.87724,
+        "start_probability": 0.8765018999999996,
+        "starts": 43862,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 73237
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.73237,
+        "greedy_fraction": 0.26763,
+        "greedy_ticks": 26763,
+        "held_ticks": 0,
+        "realized": {
+          "1": 73237
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.73237,
+        "start_probability": 0.7340018999999994,
+        "starts": 73237,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 54399
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.54399,
+        "greedy_fraction": 0.45601,
+        "greedy_ticks": 45601,
+        "held_ticks": 0,
+        "realized": {
+          "1": 54399
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.54399,
+        "start_probability": 0.5440018999999999,
+        "starts": 54399,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 35362
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.35362,
+        "greedy_fraction": 0.64638,
+        "greedy_ticks": 64638,
+        "held_ticks": 0,
+        "realized": {
+          "1": 35362
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.35362,
+        "start_probability": 0.3540019000000001,
+        "starts": 35362,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 16473
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.16473,
+        "greedy_fraction": 0.83527,
+        "greedy_ticks": 83527,
+        "held_ticks": 0,
+        "realized": {
+          "1": 16473
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.16473,
+        "start_probability": 0.16400189999999995,
+        "starts": 16473,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5153
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.05153,
+        "greedy_fraction": 0.94847,
+        "greedy_ticks": 94847,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5153
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.05153,
+        "start_probability": 0.05095019000009764,
+        "starts": 5153,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 4827
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04827,
+        "greedy_fraction": 0.95173,
+        "greedy_ticks": 95173,
+        "held_ticks": 0,
+        "realized": {
+          "1": 4827
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.04827,
+        "start_probability": 0.05000000000009424,
+        "starts": 4827,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5037
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05037,
+        "greedy_fraction": 0.94963,
+        "greedy_ticks": 94963,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5037
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.05037,
+        "start_probability": 0.05000000000009424,
+        "starts": 5037,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5030
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.0503,
+        "greedy_fraction": 0.9497,
+        "greedy_ticks": 94970,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5030
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.0503,
+        "start_probability": 0.05000000000009424,
+        "starts": 5030,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5004
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05004,
+        "greedy_fraction": 0.94996,
+        "greedy_ticks": 94996,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5004
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.05004,
+        "start_probability": 0.05000000000009424,
+        "starts": 5004,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  },
+  "DDQN-F": {
+    "last100k": {
+      "drawn": {
+        "1": 5061
+      },
+      "eligible_ticks": 100000,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.05061,
+      "greedy_fraction": 0.94939,
+      "greedy_ticks": 94939,
+      "held_ticks": 0,
+      "realized": {
+        "1": 5061
+      },
+      "start_fraction_when_eligible": 0.05061,
+      "start_probability": 0.05000000000009424,
+      "starts": 5061,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 297232
+      },
+      "eligible_ticks": 1000000,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.297232,
+      "greedy_fraction": 0.702768,
+      "greedy_ticks": 702768,
+      "held_ticks": 0,
+      "realized": {
+        "1": 297232
+      },
+      "start_fraction_when_eligible": 0.297232,
+      "start_probability": 0.2970009500000474,
+      "starts": 297232,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 10000
+        },
+        "eligible_ticks": 10000,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 0,
+        "realized": {
+          "1": 10000
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 10000,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 14812
+        },
+        "eligible_ticks": 15000,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.9874666666666667,
+        "greedy_fraction": 0.012533333333333334,
+        "greedy_ticks": 188,
+        "held_ticks": 0,
+        "realized": {
+          "1": 14812
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9874666666666667,
+        "start_probability": 0.9857519,
+        "starts": 14812,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 23680
+        },
+        "eligible_ticks": 25000,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.9472,
+        "greedy_fraction": 0.0528,
+        "greedy_ticks": 1320,
+        "held_ticks": 0,
+        "realized": {
+          "1": 23680
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.9472,
+        "start_probability": 0.9477519000000002,
+        "starts": 23680,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 43824
+        },
+        "eligible_ticks": 50000,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.87648,
+        "greedy_fraction": 0.12352,
+        "greedy_ticks": 6176,
+        "held_ticks": 0,
+        "realized": {
+          "1": 43824
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.87648,
+        "start_probability": 0.8765018999999996,
+        "starts": 43824,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 73528
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.73528,
+        "greedy_fraction": 0.26472,
+        "greedy_ticks": 26472,
+        "held_ticks": 0,
+        "realized": {
+          "1": 73528
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.73528,
+        "start_probability": 0.7340018999999994,
+        "starts": 73528,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 54529
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.54529,
+        "greedy_fraction": 0.45471,
+        "greedy_ticks": 45471,
+        "held_ticks": 0,
+        "realized": {
+          "1": 54529
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.54529,
+        "start_probability": 0.5440018999999999,
+        "starts": 54529,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 35397
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.35397,
+        "greedy_fraction": 0.64603,
+        "greedy_ticks": 64603,
+        "held_ticks": 0,
+        "realized": {
+          "1": 35397
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.35397,
+        "start_probability": 0.3540019000000001,
+        "starts": 35397,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 16338
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.16338,
+        "greedy_fraction": 0.83662,
+        "greedy_ticks": 83662,
+        "held_ticks": 0,
+        "realized": {
+          "1": 16338
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.16338,
+        "start_probability": 0.16400189999999995,
+        "starts": 16338,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5160
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.0516,
+        "greedy_fraction": 0.9484,
+        "greedy_ticks": 94840,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5160
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.0516,
+        "start_probability": 0.05095019000009764,
+        "starts": 5160,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 4952
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04952,
+        "greedy_fraction": 0.95048,
+        "greedy_ticks": 95048,
+        "held_ticks": 0,
+        "realized": {
+          "1": 4952
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.04952,
+        "start_probability": 0.05000000000009424,
+        "starts": 4952,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 4944
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04944,
+        "greedy_fraction": 0.95056,
+        "greedy_ticks": 95056,
+        "held_ticks": 0,
+        "realized": {
+          "1": 4944
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.04944,
+        "start_probability": 0.05000000000009424,
+        "starts": 4944,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5007
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05007,
+        "greedy_fraction": 0.94993,
+        "greedy_ticks": 94993,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5007
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.05007,
+        "start_probability": 0.05000000000009424,
+        "starts": 5007,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5061
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05061,
+        "greedy_fraction": 0.94939,
+        "greedy_ticks": 94939,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5061
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.05061,
+        "start_probability": 0.05000000000009424,
+        "starts": 5061,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  },
+  "DQN-D": {
+    "last100k": {
+      "drawn": {
+        "1": 5056
+      },
+      "eligible_ticks": 100000,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.05056,
+      "greedy_fraction": 0.94944,
+      "greedy_ticks": 94944,
+      "held_ticks": 0,
+      "realized": {
+        "1": 5056
+      },
+      "start_fraction_when_eligible": 0.05056,
+      "start_probability": 0.05000000000009424,
+      "starts": 5056,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 297364
+      },
+      "eligible_ticks": 1000000,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.297364,
+      "greedy_fraction": 0.702636,
+      "greedy_ticks": 702636,
+      "held_ticks": 0,
+      "realized": {
+        "1": 297364
+      },
+      "start_fraction_when_eligible": 0.297364,
+      "start_probability": 0.2970009500000474,
+      "starts": 297364,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 10000
+        },
+        "eligible_ticks": 10000,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 0,
+        "realized": {
+          "1": 10000
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 10000,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 14798
+        },
+        "eligible_ticks": 15000,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.9865333333333334,
+        "greedy_fraction": 0.013466666666666667,
+        "greedy_ticks": 202,
+        "held_ticks": 0,
+        "realized": {
+          "1": 14798
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9865333333333334,
+        "start_probability": 0.9857519,
+        "starts": 14798,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 23714
+        },
+        "eligible_ticks": 25000,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.94856,
+        "greedy_fraction": 0.05144,
+        "greedy_ticks": 1286,
+        "held_ticks": 0,
+        "realized": {
+          "1": 23714
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.94856,
+        "start_probability": 0.9477519000000002,
+        "starts": 23714,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 43774
+        },
+        "eligible_ticks": 50000,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.87548,
+        "greedy_fraction": 0.12452,
+        "greedy_ticks": 6226,
+        "held_ticks": 0,
+        "realized": {
+          "1": 43774
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.87548,
+        "start_probability": 0.8765018999999996,
+        "starts": 43774,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 73608
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.73608,
+        "greedy_fraction": 0.26392,
+        "greedy_ticks": 26392,
+        "held_ticks": 0,
+        "realized": {
+          "1": 73608
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.73608,
+        "start_probability": 0.7340018999999994,
+        "starts": 73608,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 54280
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.5428,
+        "greedy_fraction": 0.4572,
+        "greedy_ticks": 45720,
+        "held_ticks": 0,
+        "realized": {
+          "1": 54280
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.5428,
+        "start_probability": 0.5440018999999999,
+        "starts": 54280,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 35482
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.35482,
+        "greedy_fraction": 0.64518,
+        "greedy_ticks": 64518,
+        "held_ticks": 0,
+        "realized": {
+          "1": 35482
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.35482,
+        "start_probability": 0.3540019000000001,
+        "starts": 35482,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 16526
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.16526,
+        "greedy_fraction": 0.83474,
+        "greedy_ticks": 83474,
+        "held_ticks": 0,
+        "realized": {
+          "1": 16526
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.16526,
+        "start_probability": 0.16400189999999995,
+        "starts": 16526,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5089
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.05089,
+        "greedy_fraction": 0.94911,
+        "greedy_ticks": 94911,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5089
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.05089,
+        "start_probability": 0.05095019000009764,
+        "starts": 5089,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5036
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05036,
+        "greedy_fraction": 0.94964,
+        "greedy_ticks": 94964,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5036
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.05036,
+        "start_probability": 0.05000000000009424,
+        "starts": 5036,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5046
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05046,
+        "greedy_fraction": 0.94954,
+        "greedy_ticks": 94954,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5046
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.05046,
+        "start_probability": 0.05000000000009424,
+        "starts": 5046,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 4955
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04955,
+        "greedy_fraction": 0.95045,
+        "greedy_ticks": 95045,
+        "held_ticks": 0,
+        "realized": {
+          "1": 4955
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.04955,
+        "start_probability": 0.05000000000009424,
+        "starts": 4955,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5056
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05056,
+        "greedy_fraction": 0.94944,
+        "greedy_ticks": 94944,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5056
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.05056,
+        "start_probability": 0.05000000000009424,
+        "starts": 5056,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  },
+  "DQN-E": {
+    "last100k": {
+      "drawn": {
+        "1": 5004
+      },
+      "eligible_ticks": 100000,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.05004,
+      "greedy_fraction": 0.94996,
+      "greedy_ticks": 94996,
+      "held_ticks": 0,
+      "realized": {
+        "1": 5004
+      },
+      "start_fraction_when_eligible": 0.05004,
+      "start_probability": 0.05000000000009424,
+      "starts": 5004,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 296890
+      },
+      "eligible_ticks": 1000000,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.29689,
+      "greedy_fraction": 0.70311,
+      "greedy_ticks": 703110,
+      "held_ticks": 0,
+      "realized": {
+        "1": 296890
+      },
+      "start_fraction_when_eligible": 0.29689,
+      "start_probability": 0.2970009500000474,
+      "starts": 296890,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 10000
+        },
+        "eligible_ticks": 10000,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 0,
+        "realized": {
+          "1": 10000
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 10000,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 14785
+        },
+        "eligible_ticks": 15000,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.9856666666666667,
+        "greedy_fraction": 0.014333333333333333,
+        "greedy_ticks": 215,
+        "held_ticks": 0,
+        "realized": {
+          "1": 14785
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9856666666666667,
+        "start_probability": 0.9857519,
+        "starts": 14785,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 23721
+        },
+        "eligible_ticks": 25000,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.94884,
+        "greedy_fraction": 0.05116,
+        "greedy_ticks": 1279,
+        "held_ticks": 0,
+        "realized": {
+          "1": 23721
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.94884,
+        "start_probability": 0.9477519000000002,
+        "starts": 23721,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 43862
+        },
+        "eligible_ticks": 50000,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.87724,
+        "greedy_fraction": 0.12276,
+        "greedy_ticks": 6138,
+        "held_ticks": 0,
+        "realized": {
+          "1": 43862
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.87724,
+        "start_probability": 0.8765018999999996,
+        "starts": 43862,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 73237
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.73237,
+        "greedy_fraction": 0.26763,
+        "greedy_ticks": 26763,
+        "held_ticks": 0,
+        "realized": {
+          "1": 73237
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.73237,
+        "start_probability": 0.7340018999999994,
+        "starts": 73237,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 54399
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.54399,
+        "greedy_fraction": 0.45601,
+        "greedy_ticks": 45601,
+        "held_ticks": 0,
+        "realized": {
+          "1": 54399
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.54399,
+        "start_probability": 0.5440018999999999,
+        "starts": 54399,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 35362
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.35362,
+        "greedy_fraction": 0.64638,
+        "greedy_ticks": 64638,
+        "held_ticks": 0,
+        "realized": {
+          "1": 35362
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.35362,
+        "start_probability": 0.3540019000000001,
+        "starts": 35362,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 16473
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.16473,
+        "greedy_fraction": 0.83527,
+        "greedy_ticks": 83527,
+        "held_ticks": 0,
+        "realized": {
+          "1": 16473
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.16473,
+        "start_probability": 0.16400189999999995,
+        "starts": 16473,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5153
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.05153,
+        "greedy_fraction": 0.94847,
+        "greedy_ticks": 94847,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5153
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.05153,
+        "start_probability": 0.05095019000009764,
+        "starts": 5153,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 4827
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04827,
+        "greedy_fraction": 0.95173,
+        "greedy_ticks": 95173,
+        "held_ticks": 0,
+        "realized": {
+          "1": 4827
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.04827,
+        "start_probability": 0.05000000000009424,
+        "starts": 4827,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5037
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05037,
+        "greedy_fraction": 0.94963,
+        "greedy_ticks": 94963,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5037
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.05037,
+        "start_probability": 0.05000000000009424,
+        "starts": 5037,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5030
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.0503,
+        "greedy_fraction": 0.9497,
+        "greedy_ticks": 94970,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5030
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.0503,
+        "start_probability": 0.05000000000009424,
+        "starts": 5030,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5004
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05004,
+        "greedy_fraction": 0.94996,
+        "greedy_ticks": 94996,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5004
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.05004,
+        "start_probability": 0.05000000000009424,
+        "starts": 5004,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  },
+  "DQN-F": {
+    "last100k": {
+      "drawn": {
+        "1": 5061
+      },
+      "eligible_ticks": 100000,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.05061,
+      "greedy_fraction": 0.94939,
+      "greedy_ticks": 94939,
+      "held_ticks": 0,
+      "realized": {
+        "1": 5061
+      },
+      "start_fraction_when_eligible": 0.05061,
+      "start_probability": 0.05000000000009424,
+      "starts": 5061,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 297232
+      },
+      "eligible_ticks": 1000000,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.297232,
+      "greedy_fraction": 0.702768,
+      "greedy_ticks": 702768,
+      "held_ticks": 0,
+      "realized": {
+        "1": 297232
+      },
+      "start_fraction_when_eligible": 0.297232,
+      "start_probability": 0.2970009500000474,
+      "starts": 297232,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 10000
+        },
+        "eligible_ticks": 10000,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 0,
+        "realized": {
+          "1": 10000
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 10000,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 14812
+        },
+        "eligible_ticks": 15000,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.9874666666666667,
+        "greedy_fraction": 0.012533333333333334,
+        "greedy_ticks": 188,
+        "held_ticks": 0,
+        "realized": {
+          "1": 14812
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9874666666666667,
+        "start_probability": 0.9857519,
+        "starts": 14812,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 23680
+        },
+        "eligible_ticks": 25000,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.9472,
+        "greedy_fraction": 0.0528,
+        "greedy_ticks": 1320,
+        "held_ticks": 0,
+        "realized": {
+          "1": 23680
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.9472,
+        "start_probability": 0.9477519000000002,
+        "starts": 23680,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 43824
+        },
+        "eligible_ticks": 50000,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.87648,
+        "greedy_fraction": 0.12352,
+        "greedy_ticks": 6176,
+        "held_ticks": 0,
+        "realized": {
+          "1": 43824
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.87648,
+        "start_probability": 0.8765018999999996,
+        "starts": 43824,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 73528
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.73528,
+        "greedy_fraction": 0.26472,
+        "greedy_ticks": 26472,
+        "held_ticks": 0,
+        "realized": {
+          "1": 73528
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.73528,
+        "start_probability": 0.7340018999999994,
+        "starts": 73528,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 54529
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.54529,
+        "greedy_fraction": 0.45471,
+        "greedy_ticks": 45471,
+        "held_ticks": 0,
+        "realized": {
+          "1": 54529
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.54529,
+        "start_probability": 0.5440018999999999,
+        "starts": 54529,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 35397
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.35397,
+        "greedy_fraction": 0.64603,
+        "greedy_ticks": 64603,
+        "held_ticks": 0,
+        "realized": {
+          "1": 35397
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.35397,
+        "start_probability": 0.3540019000000001,
+        "starts": 35397,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 16338
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.16338,
+        "greedy_fraction": 0.83662,
+        "greedy_ticks": 83662,
+        "held_ticks": 0,
+        "realized": {
+          "1": 16338
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.16338,
+        "start_probability": 0.16400189999999995,
+        "starts": 16338,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5160
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.0516,
+        "greedy_fraction": 0.9484,
+        "greedy_ticks": 94840,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5160
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.0516,
+        "start_probability": 0.05095019000009764,
+        "starts": 5160,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 4952
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04952,
+        "greedy_fraction": 0.95048,
+        "greedy_ticks": 95048,
+        "held_ticks": 0,
+        "realized": {
+          "1": 4952
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.04952,
+        "start_probability": 0.05000000000009424,
+        "starts": 4952,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 4944
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04944,
+        "greedy_fraction": 0.95056,
+        "greedy_ticks": 95056,
+        "held_ticks": 0,
+        "realized": {
+          "1": 4944
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.04944,
+        "start_probability": 0.05000000000009424,
+        "starts": 4944,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5007
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05007,
+        "greedy_fraction": 0.94993,
+        "greedy_ticks": 94993,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5007
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.05007,
+        "start_probability": 0.05000000000009424,
+        "starts": 5007,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 5061
+        },
+        "eligible_ticks": 100000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05061,
+        "greedy_fraction": 0.94939,
+        "greedy_ticks": 94939,
+        "held_ticks": 0,
+        "realized": {
+          "1": 5061
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.05061,
+        "start_probability": 0.05000000000009424,
+        "starts": 5061,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  },
+  "HDDQN-D": {
+    "blocks_open_at_budget": [],
+    "last100k": {
+      "drawn": {
+        "1": 65,
+        "10": 52,
+        "11": 77,
+        "12": 56,
+        "2": 56,
+        "3": 68,
+        "4": 54,
+        "5": 79,
+        "6": 66,
+        "7": 62,
+        "8": 58,
+        "9": 59
+      },
+      "eligible_ticks": 96000,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.04752,
+      "greedy_fraction": 0.95248,
+      "greedy_ticks": 95248,
+      "held_ticks": 4000,
+      "realized": {
+        "1": 66,
+        "10": 50,
+        "11": 68,
+        "12": 54,
+        "2": 61,
+        "3": 69,
+        "4": 55,
+        "5": 83,
+        "6": 68,
+        "7": 62,
+        "8": 60,
+        "9": 56
+      },
+      "start_fraction_when_eligible": 0.007833333333333333,
+      "start_probability": 0.008032128514059435,
+      "starts": 752,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 3908,
+        "10": 3840,
+        "11": 3907,
+        "12": 3790,
+        "2": 3825,
+        "3": 3864,
+        "4": 3778,
+        "5": 3912,
+        "6": 3782,
+        "7": 3930,
+        "8": 3746,
+        "9": 3867
+      },
+      "eligible_ticks": 750792,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.295357,
+      "greedy_fraction": 0.704643,
+      "greedy_ticks": 704643,
+      "held_ticks": 249208,
+      "realized": {
+        "1": 3984,
+        "10": 3707,
+        "11": 3740,
+        "12": 3604,
+        "2": 3937,
+        "3": 3971,
+        "4": 3879,
+        "5": 4017,
+        "6": 3864,
+        "7": 3976,
+        "8": 3719,
+        "9": 3751
+      },
+      "start_fraction_when_eligible": 0.061467090752165714,
+      "start_probability": 0.06126078664589288,
+      "starts": 46149,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 133,
+          "10": 122,
+          "11": 126,
+          "12": 136,
+          "2": 154,
+          "3": 130,
+          "4": 128,
+          "5": 140,
+          "6": 121,
+          "7": 132,
+          "8": 135,
+          "9": 122
+        },
+        "eligible_ticks": 1579,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 8421,
+        "realized": {
+          "1": 134,
+          "10": 116,
+          "11": 124,
+          "12": 132,
+          "2": 158,
+          "3": 134,
+          "4": 131,
+          "5": 138,
+          "6": 127,
+          "7": 131,
+          "8": 133,
+          "9": 119
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 1579,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 191,
+          "10": 177,
+          "11": 200,
+          "12": 191,
+          "2": 175,
+          "3": 187,
+          "4": 163,
+          "5": 218,
+          "6": 175,
+          "7": 184,
+          "8": 193,
+          "9": 223
+        },
+        "eligible_ticks": 2468,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.9872666666666666,
+        "greedy_fraction": 0.012733333333333333,
+        "greedy_ticks": 191,
+        "held_ticks": 12532,
+        "realized": {
+          "1": 197,
+          "10": 176,
+          "11": 195,
+          "12": 181,
+          "2": 182,
+          "3": 192,
+          "4": 164,
+          "5": 218,
+          "6": 178,
+          "7": 187,
+          "8": 190,
+          "9": 217
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9226094003241491,
+        "start_probability": 0.9141947822299765,
+        "starts": 2277,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 290,
+          "10": 306,
+          "11": 352,
+          "12": 294,
+          "2": 290,
+          "3": 306,
+          "4": 293,
+          "5": 320,
+          "6": 307,
+          "7": 306,
+          "8": 280,
+          "9": 297
+        },
+        "eligible_ticks": 5021,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.9448,
+        "greedy_fraction": 0.0552,
+        "greedy_ticks": 1380,
+        "held_ticks": 19979,
+        "realized": {
+          "1": 296,
+          "10": 298,
+          "11": 338,
+          "12": 280,
+          "2": 295,
+          "3": 315,
+          "4": 299,
+          "5": 327,
+          "6": 311,
+          "7": 307,
+          "8": 286,
+          "9": 289
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.7251543517227644,
+        "start_probability": 0.7355956960779558,
+        "starts": 3641,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 609,
+          "10": 571,
+          "11": 565,
+          "12": 567,
+          "2": 540,
+          "3": 550,
+          "4": 577,
+          "5": 552,
+          "6": 571,
+          "7": 611,
+          "8": 565,
+          "9": 566
+        },
+        "eligible_ticks": 12981,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.87726,
+        "greedy_fraction": 0.12274,
+        "greedy_ticks": 6137,
+        "held_ticks": 37019,
+        "realized": {
+          "1": 626,
+          "10": 553,
+          "11": 545,
+          "12": 541,
+          "2": 559,
+          "3": 557,
+          "4": 595,
+          "5": 563,
+          "6": 576,
+          "7": 612,
+          "8": 562,
+          "9": 556
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.5272321084662198,
+        "start_probability": 0.5220374819588764,
+        "starts": 6844,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 985,
+          "10": 965,
+          "11": 931,
+          "12": 938,
+          "2": 967,
+          "3": 979,
+          "4": 923,
+          "5": 989,
+          "6": 948,
+          "7": 974,
+          "8": 952,
+          "9": 949
+        },
+        "eligible_ticks": 38138,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.73362,
+        "greedy_fraction": 0.26638,
+        "greedy_ticks": 26638,
+        "held_ticks": 61862,
+        "realized": {
+          "1": 1000,
+          "10": 945,
+          "11": 889,
+          "12": 898,
+          "2": 996,
+          "3": 1004,
+          "4": 948,
+          "5": 1002,
+          "6": 957,
+          "7": 993,
+          "8": 950,
+          "9": 917
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.3015365252504064,
+        "start_probability": 0.29820046796513233,
+        "starts": 11500,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 695,
+          "10": 714,
+          "11": 715,
+          "12": 684,
+          "2": 700,
+          "3": 720,
+          "4": 705,
+          "5": 673,
+          "6": 701,
+          "7": 735,
+          "8": 722,
+          "9": 695
+        },
+        "eligible_ticks": 54213,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.54246,
+        "greedy_fraction": 0.45754,
+        "greedy_ticks": 45754,
+        "held_ticks": 45787,
+        "realized": {
+          "1": 708,
+          "10": 680,
+          "11": 681,
+          "12": 654,
+          "2": 720,
+          "3": 745,
+          "4": 720,
+          "5": 688,
+          "6": 719,
+          "7": 752,
+          "8": 712,
+          "9": 682
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.15603268588714883,
+        "start_probability": 0.1549966006994529,
+        "starts": 8459,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 464,
+          "10": 473,
+          "11": 461,
+          "12": 461,
+          "2": 443,
+          "3": 456,
+          "4": 448,
+          "5": 458,
+          "6": 449,
+          "7": 447,
+          "8": 421,
+          "9": 445
+        },
+        "eligible_ticks": 70692,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.34734,
+        "greedy_fraction": 0.65266,
+        "greedy_ticks": 65266,
+        "held_ticks": 29308,
+        "realized": {
+          "1": 476,
+          "10": 455,
+          "11": 437,
+          "12": 435,
+          "2": 460,
+          "3": 470,
+          "4": 456,
+          "5": 477,
+          "6": 461,
+          "7": 450,
+          "8": 415,
+          "9": 434
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.07675550274429921,
+        "start_probability": 0.07790918660485449,
+        "starts": 5426,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 214,
+          "10": 213,
+          "11": 209,
+          "12": 195,
+          "2": 235,
+          "3": 204,
+          "4": 212,
+          "5": 212,
+          "6": 185,
+          "7": 221,
+          "8": 196,
+          "9": 222
+        },
+        "eligible_ticks": 86619,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.15899,
+        "greedy_fraction": 0.84101,
+        "greedy_ticks": 84101,
+        "held_ticks": 13381,
+        "realized": {
+          "1": 216,
+          "10": 201,
+          "11": 201,
+          "12": 179,
+          "2": 239,
+          "3": 208,
+          "4": 222,
+          "5": 227,
+          "6": 197,
+          "7": 226,
+          "8": 193,
+          "9": 209
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.029069834562855723,
+        "start_probability": 0.029350917468631443,
+        "starts": 2518,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 64,
+          "10": 79,
+          "11": 57,
+          "12": 52,
+          "2": 72,
+          "3": 65,
+          "4": 76,
+          "5": 73,
+          "6": 63,
+          "7": 64,
+          "8": 53,
+          "9": 72
+        },
+        "eligible_ticks": 95895,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.04895,
+        "greedy_fraction": 0.95105,
+        "greedy_ticks": 95105,
+        "held_ticks": 4105,
+        "realized": {
+          "1": 66,
+          "10": 76,
+          "11": 54,
+          "12": 48,
+          "2": 74,
+          "3": 69,
+          "4": 79,
+          "5": 77,
+          "6": 68,
+          "7": 62,
+          "8": 52,
+          "9": 65
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.008238177172949581,
+        "start_probability": 0.008192070119779323,
+        "starts": 790,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 64,
+          "10": 62,
+          "11": 84,
+          "12": 66,
+          "2": 63,
+          "3": 57,
+          "4": 78,
+          "5": 70,
+          "6": 74,
+          "7": 53,
+          "8": 46,
+          "9": 65
+        },
+        "eligible_ticks": 95737,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05045,
+        "greedy_fraction": 0.94955,
+        "greedy_ticks": 94955,
+        "held_ticks": 4263,
+        "realized": {
+          "1": 64,
+          "10": 56,
+          "11": 83,
+          "12": 60,
+          "2": 63,
+          "3": 59,
+          "4": 79,
+          "5": 74,
+          "6": 80,
+          "7": 56,
+          "8": 45,
+          "9": 63
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.008168210827579724,
+        "start_probability": 0.008032128514059433,
+        "starts": 782,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 78,
+          "10": 46,
+          "11": 70,
+          "12": 64,
+          "2": 68,
+          "3": 77,
+          "4": 61,
+          "5": 60,
+          "6": 65,
+          "7": 71,
+          "8": 69,
+          "9": 80
+        },
+        "eligible_ticks": 95748,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05061,
+        "greedy_fraction": 0.94939,
+        "greedy_ticks": 94939,
+        "held_ticks": 4252,
+        "realized": {
+          "1": 79,
+          "10": 43,
+          "11": 68,
+          "12": 61,
+          "2": 68,
+          "3": 78,
+          "4": 65,
+          "5": 68,
+          "6": 66,
+          "7": 72,
+          "8": 67,
+          "9": 74
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.008449262647783765,
+        "start_probability": 0.008032128514059433,
+        "starts": 809,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 56,
+          "10": 60,
+          "11": 60,
+          "12": 86,
+          "2": 62,
+          "3": 65,
+          "4": 60,
+          "5": 68,
+          "6": 57,
+          "7": 70,
+          "8": 56,
+          "9": 72
+        },
+        "eligible_ticks": 95701,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05071,
+        "greedy_fraction": 0.94929,
+        "greedy_ticks": 94929,
+        "held_ticks": 4299,
+        "realized": {
+          "1": 56,
+          "10": 58,
+          "11": 57,
+          "12": 81,
+          "2": 62,
+          "3": 71,
+          "4": 66,
+          "5": 75,
+          "6": 56,
+          "7": 66,
+          "8": 54,
+          "9": 70
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.008066791360591843,
+        "start_probability": 0.008032128514059433,
+        "starts": 772,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 65,
+          "10": 52,
+          "11": 77,
+          "12": 56,
+          "2": 56,
+          "3": 68,
+          "4": 54,
+          "5": 79,
+          "6": 66,
+          "7": 62,
+          "8": 58,
+          "9": 59
+        },
+        "eligible_ticks": 96000,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04752,
+        "greedy_fraction": 0.95248,
+        "greedy_ticks": 95248,
+        "held_ticks": 4000,
+        "realized": {
+          "1": 66,
+          "10": 50,
+          "11": 68,
+          "12": 54,
+          "2": 61,
+          "3": 69,
+          "4": 55,
+          "5": 83,
+          "6": 68,
+          "7": 62,
+          "8": 60,
+          "9": 56
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.007833333333333333,
+        "start_probability": 0.008032128514059435,
+        "starts": 752,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  },
+  "HDDQN-E": {
+    "blocks_open_at_budget": [],
+    "last100k": {
+      "drawn": {
+        "1": 64,
+        "10": 62,
+        "11": 62,
+        "12": 49,
+        "2": 55,
+        "3": 60,
+        "4": 66,
+        "5": 70,
+        "6": 72,
+        "7": 64,
+        "8": 51,
+        "9": 55
+      },
+      "eligible_ticks": 96221,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.04509,
+      "greedy_fraction": 0.95491,
+      "greedy_ticks": 95491,
+      "held_ticks": 3779,
+      "realized": {
+        "1": 69,
+        "10": 60,
+        "11": 55,
+        "12": 43,
+        "2": 56,
+        "3": 63,
+        "4": 68,
+        "5": 74,
+        "6": 73,
+        "7": 67,
+        "8": 49,
+        "9": 53
+      },
+      "start_fraction_when_eligible": 0.00758670144770892,
+      "start_probability": 0.008032128514059435,
+      "starts": 730,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 3892,
+        "10": 3834,
+        "11": 3732,
+        "12": 3869,
+        "2": 3801,
+        "3": 3851,
+        "4": 3806,
+        "5": 3867,
+        "6": 3856,
+        "7": 3851,
+        "8": 3902,
+        "9": 3784
+      },
+      "eligible_ticks": 751708,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.294337,
+      "greedy_fraction": 0.705663,
+      "greedy_ticks": 705663,
+      "held_ticks": 248292,
+      "realized": {
+        "1": 3982,
+        "10": 3717,
+        "11": 3568,
+        "12": 3672,
+        "2": 3921,
+        "3": 3968,
+        "4": 3914,
+        "5": 3957,
+        "6": 3939,
+        "7": 3864,
+        "8": 3883,
+        "9": 3660
+      },
+      "start_fraction_when_eligible": 0.06125383792642888,
+      "start_probability": 0.061361258510053515,
+      "starts": 46045,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 109,
+          "10": 125,
+          "11": 124,
+          "12": 133,
+          "2": 123,
+          "3": 128,
+          "4": 131,
+          "5": 133,
+          "6": 126,
+          "7": 129,
+          "8": 141,
+          "9": 133
+        },
+        "eligible_ticks": 1535,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 8465,
+        "realized": {
+          "1": 114,
+          "10": 122,
+          "11": 122,
+          "12": 129,
+          "2": 127,
+          "3": 129,
+          "4": 132,
+          "5": 137,
+          "6": 125,
+          "7": 128,
+          "8": 142,
+          "9": 126
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 1535,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 203,
+          "10": 197,
+          "11": 182,
+          "12": 164,
+          "2": 175,
+          "3": 182,
+          "4": 208,
+          "5": 193,
+          "6": 192,
+          "7": 180,
+          "8": 211,
+          "9": 222
+        },
+        "eligible_ticks": 2542,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.9844666666666667,
+        "greedy_fraction": 0.015533333333333333,
+        "greedy_ticks": 233,
+        "held_ticks": 12458,
+        "realized": {
+          "1": 211,
+          "10": 191,
+          "11": 177,
+          "12": 160,
+          "2": 184,
+          "3": 184,
+          "4": 210,
+          "5": 191,
+          "6": 193,
+          "7": 180,
+          "8": 212,
+          "9": 216
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9083398898505114,
+        "start_probability": 0.9138402721274888,
+        "starts": 2309,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 303,
+          "10": 320,
+          "11": 280,
+          "12": 313,
+          "2": 288,
+          "3": 286,
+          "4": 325,
+          "5": 334,
+          "6": 298,
+          "7": 296,
+          "8": 310,
+          "9": 318
+        },
+        "eligible_ticks": 5019,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.94608,
+        "greedy_fraction": 0.05392,
+        "greedy_ticks": 1348,
+        "held_ticks": 19981,
+        "realized": {
+          "1": 311,
+          "10": 312,
+          "11": 275,
+          "12": 296,
+          "2": 296,
+          "3": 295,
+          "4": 331,
+          "5": 338,
+          "6": 300,
+          "7": 297,
+          "8": 309,
+          "9": 311
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.7314206017134888,
+        "start_probability": 0.7354197143587241,
+        "starts": 3671,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 537,
+          "10": 565,
+          "11": 539,
+          "12": 598,
+          "2": 555,
+          "3": 576,
+          "4": 568,
+          "5": 596,
+          "6": 556,
+          "7": 583,
+          "8": 560,
+          "9": 574
+        },
+        "eligible_ticks": 12933,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.87748,
+        "greedy_fraction": 0.12252,
+        "greedy_ticks": 6126,
+        "held_ticks": 37067,
+        "realized": {
+          "1": 559,
+          "10": 552,
+          "11": 523,
+          "12": 576,
+          "2": 575,
+          "3": 579,
+          "4": 580,
+          "5": 611,
+          "6": 563,
+          "7": 573,
+          "8": 557,
+          "9": 559
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.5263279981442821,
+        "start_probability": 0.5233429464191275,
+        "starts": 6807,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 937,
+          "10": 961,
+          "11": 952,
+          "12": 945,
+          "2": 965,
+          "3": 949,
+          "4": 869,
+          "5": 927,
+          "6": 985,
+          "7": 954,
+          "8": 957,
+          "9": 924
+        },
+        "eligible_ticks": 38415,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.7291,
+        "greedy_fraction": 0.2709,
+        "greedy_ticks": 27090,
+        "held_ticks": 61585,
+        "realized": {
+          "1": 956,
+          "10": 937,
+          "11": 902,
+          "12": 909,
+          "2": 981,
+          "3": 976,
+          "4": 895,
+          "5": 935,
+          "6": 1005,
+          "7": 959,
+          "8": 974,
+          "9": 897
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.2948067161265131,
+        "start_probability": 0.2979437349157337,
+        "starts": 11325,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 751,
+          "10": 708,
+          "11": 713,
+          "12": 756,
+          "2": 665,
+          "3": 754,
+          "4": 684,
+          "5": 654,
+          "6": 648,
+          "7": 689,
+          "8": 676,
+          "9": 676
+        },
+        "eligible_ticks": 54577,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.53797,
+        "greedy_fraction": 0.46203,
+        "greedy_ticks": 46203,
+        "held_ticks": 45423,
+        "realized": {
+          "1": 759,
+          "10": 682,
+          "11": 686,
+          "12": 721,
+          "2": 680,
+          "3": 785,
+          "4": 703,
+          "5": 671,
+          "6": 661,
+          "7": 686,
+          "8": 679,
+          "9": 660
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.15343459699140663,
+        "start_probability": 0.1549140517704444,
+        "starts": 8374,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 486,
+          "10": 452,
+          "11": 390,
+          "12": 440,
+          "2": 484,
+          "3": 457,
+          "4": 470,
+          "5": 498,
+          "6": 476,
+          "7": 467,
+          "8": 494,
+          "9": 440
+        },
+        "eligible_ticks": 70811,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.34743,
+        "greedy_fraction": 0.65257,
+        "greedy_ticks": 65257,
+        "held_ticks": 29189,
+        "realized": {
+          "1": 493,
+          "10": 436,
+          "11": 373,
+          "12": 412,
+          "2": 501,
+          "3": 469,
+          "4": 487,
+          "5": 516,
+          "6": 493,
+          "7": 476,
+          "8": 478,
+          "9": 422
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.07843414158817133,
+        "start_probability": 0.07774282741117561,
+        "starts": 5554,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 220,
+          "10": 180,
+          "11": 214,
+          "12": 208,
+          "2": 228,
+          "3": 215,
+          "4": 214,
+          "5": 224,
+          "6": 249,
+          "7": 232,
+          "8": 217,
+          "9": 198
+        },
+        "eligible_ticks": 86505,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.16094,
+        "greedy_fraction": 0.83906,
+        "greedy_ticks": 83906,
+        "held_ticks": 13495,
+        "realized": {
+          "1": 223,
+          "10": 166,
+          "11": 194,
+          "12": 193,
+          "2": 249,
+          "3": 236,
+          "4": 225,
+          "5": 236,
+          "6": 250,
+          "7": 230,
+          "8": 208,
+          "9": 189
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.030044506097913416,
+        "start_probability": 0.029332504429553242,
+        "starts": 2599,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 78,
+          "10": 71,
+          "11": 62,
+          "12": 69,
+          "2": 57,
+          "3": 62,
+          "4": 68,
+          "5": 62,
+          "6": 69,
+          "7": 55,
+          "8": 78,
+          "9": 50
+        },
+        "eligible_ticks": 95859,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.04922,
+        "greedy_fraction": 0.95078,
+        "greedy_ticks": 95078,
+        "held_ticks": 4141,
+        "realized": {
+          "1": 78,
+          "10": 66,
+          "11": 58,
+          "12": 59,
+          "2": 59,
+          "3": 63,
+          "4": 72,
+          "5": 67,
+          "6": 76,
+          "7": 59,
+          "8": 77,
+          "9": 47
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.008147383135647149,
+        "start_probability": 0.008190936369913589,
+        "starts": 781,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 72,
+          "10": 72,
+          "11": 76,
+          "12": 69,
+          "2": 75,
+          "3": 47,
+          "4": 65,
+          "5": 57,
+          "6": 62,
+          "7": 63,
+          "8": 77,
+          "9": 66
+        },
+        "eligible_ticks": 95588,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05213,
+        "greedy_fraction": 0.94787,
+        "greedy_ticks": 94787,
+        "held_ticks": 4412,
+        "realized": {
+          "1": 74,
+          "10": 73,
+          "11": 70,
+          "12": 63,
+          "2": 77,
+          "3": 48,
+          "4": 66,
+          "5": 60,
+          "6": 68,
+          "7": 63,
+          "8": 74,
+          "9": 64
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.008379712934677992,
+        "start_probability": 0.008032128514059433,
+        "starts": 801,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 69,
+          "10": 60,
+          "11": 61,
+          "12": 64,
+          "2": 67,
+          "3": 65,
+          "4": 62,
+          "5": 64,
+          "6": 66,
+          "7": 80,
+          "8": 64,
+          "9": 72
+        },
+        "eligible_ticks": 95759,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.05035,
+        "greedy_fraction": 0.94965,
+        "greedy_ticks": 94965,
+        "held_ticks": 4241,
+        "realized": {
+          "1": 69,
+          "10": 60,
+          "11": 61,
+          "12": 56,
+          "2": 68,
+          "3": 67,
+          "4": 67,
+          "5": 66,
+          "6": 67,
+          "7": 86,
+          "8": 64,
+          "9": 64
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.008291648826742134,
+        "start_probability": 0.008032128514059433,
+        "starts": 794,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 63,
+          "10": 61,
+          "11": 77,
+          "12": 61,
+          "2": 64,
+          "3": 70,
+          "4": 76,
+          "5": 55,
+          "6": 57,
+          "7": 59,
+          "8": 66,
+          "9": 56
+        },
+        "eligible_ticks": 95944,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04821,
+        "greedy_fraction": 0.95179,
+        "greedy_ticks": 95179,
+        "held_ticks": 4056,
+        "realized": {
+          "1": 66,
+          "10": 60,
+          "11": 72,
+          "12": 55,
+          "2": 68,
+          "3": 74,
+          "4": 78,
+          "5": 55,
+          "6": 65,
+          "7": 60,
+          "8": 60,
+          "9": 52
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.007973401150671225,
+        "start_probability": 0.008032128514059435,
+        "starts": 765,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 64,
+          "10": 62,
+          "11": 62,
+          "12": 49,
+          "2": 55,
+          "3": 60,
+          "4": 66,
+          "5": 70,
+          "6": 72,
+          "7": 64,
+          "8": 51,
+          "9": 55
+        },
+        "eligible_ticks": 96221,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04509,
+        "greedy_fraction": 0.95491,
+        "greedy_ticks": 95491,
+        "held_ticks": 3779,
+        "realized": {
+          "1": 69,
+          "10": 60,
+          "11": 55,
+          "12": 43,
+          "2": 56,
+          "3": 63,
+          "4": 68,
+          "5": 74,
+          "6": 73,
+          "7": 67,
+          "8": 49,
+          "9": 53
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.00758670144770892,
+        "start_probability": 0.008032128514059435,
+        "starts": 730,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  },
+  "HDDQN-F": {
+    "blocks_open_at_budget": [],
+    "last100k": {
+      "drawn": {
+        "1": 65,
+        "10": 73,
+        "11": 61,
+        "12": 61,
+        "2": 79,
+        "3": 66,
+        "4": 65,
+        "5": 67,
+        "6": 71,
+        "7": 58,
+        "8": 68,
+        "9": 53
+      },
+      "eligible_ticks": 95895,
+      "epsilon": 0.05000000000009424,
+      "exploration_fraction": 0.04892,
+      "greedy_fraction": 0.95108,
+      "greedy_ticks": 95108,
+      "held_ticks": 4105,
+      "realized": {
+        "1": 66,
+        "10": 74,
+        "11": 52,
+        "12": 51,
+        "2": 79,
+        "3": 66,
+        "4": 69,
+        "5": 70,
+        "6": 76,
+        "7": 61,
+        "8": 70,
+        "9": 53
+      },
+      "start_fraction_when_eligible": 0.008206892955837113,
+      "start_probability": 0.008032128514059433,
+      "starts": 787,
+      "ticks": 100000
+    },
+    "whole": {
+      "drawn": {
+        "1": 3865,
+        "10": 3849,
+        "11": 3870,
+        "12": 3777,
+        "2": 3999,
+        "3": 3824,
+        "4": 3808,
+        "5": 3775,
+        "6": 3957,
+        "7": 3764,
+        "8": 3876,
+        "9": 3812
+      },
+      "eligible_ticks": 751447,
+      "epsilon": 0.2970009500000474,
+      "exploration_fraction": 0.294729,
+      "greedy_fraction": 0.705271,
+      "greedy_ticks": 705271,
+      "held_ticks": 248553,
+      "realized": {
+        "1": 3942,
+        "10": 3738,
+        "11": 3707,
+        "12": 3546,
+        "2": 4123,
+        "3": 3946,
+        "4": 3911,
+        "5": 3869,
+        "6": 4035,
+        "7": 3799,
+        "8": 3838,
+        "9": 3722
+      },
+      "start_fraction_when_eligible": 0.06144944354026299,
+      "start_probability": 0.061388528659211565,
+      "starts": 46176,
+      "ticks": 1000000
+    },
+    "windows": [
+      {
+        "drawn": {
+          "1": 129,
+          "10": 147,
+          "11": 117,
+          "12": 117,
+          "2": 118,
+          "3": 127,
+          "4": 132,
+          "5": 126,
+          "6": 133,
+          "7": 127,
+          "8": 148,
+          "9": 130
+        },
+        "eligible_ticks": 1551,
+        "epsilon": 1.0,
+        "exploration_fraction": 1.0,
+        "greedy_fraction": 0.0,
+        "greedy_ticks": 0,
+        "held_ticks": 8449,
+        "realized": {
+          "1": 133,
+          "10": 143,
+          "11": 114,
+          "12": 114,
+          "2": 121,
+          "3": 128,
+          "4": 134,
+          "5": 130,
+          "6": 133,
+          "7": 125,
+          "8": 145,
+          "9": 129
+        },
+        "start": 0,
+        "start_fraction_when_eligible": 1.0,
+        "start_probability": 1.0,
+        "starts": 1551,
+        "step": 10000,
+        "ticks": 10000
+      },
+      {
+        "drawn": {
+          "1": 187,
+          "10": 192,
+          "11": 228,
+          "12": 187,
+          "2": 207,
+          "3": 171,
+          "4": 187,
+          "5": 197,
+          "6": 182,
+          "7": 201,
+          "8": 161,
+          "9": 183
+        },
+        "eligible_ticks": 2493,
+        "epsilon": 0.9857519,
+        "exploration_fraction": 0.986,
+        "greedy_fraction": 0.014,
+        "greedy_ticks": 210,
+        "held_ticks": 12507,
+        "realized": {
+          "1": 190,
+          "10": 188,
+          "11": 218,
+          "12": 181,
+          "2": 212,
+          "3": 177,
+          "4": 189,
+          "5": 199,
+          "6": 183,
+          "7": 202,
+          "8": 159,
+          "9": 185
+        },
+        "start": 10000,
+        "start_fraction_when_eligible": 0.9157641395908543,
+        "start_probability": 0.9136548730562143,
+        "starts": 2283,
+        "step": 25000,
+        "ticks": 15000
+      },
+      {
+        "drawn": {
+          "1": 297,
+          "10": 299,
+          "11": 301,
+          "12": 314,
+          "2": 320,
+          "3": 317,
+          "4": 337,
+          "5": 296,
+          "6": 320,
+          "7": 304,
+          "8": 313,
+          "9": 300
+        },
+        "eligible_ticks": 4976,
+        "epsilon": 0.9477519000000002,
+        "exploration_fraction": 0.94968,
+        "greedy_fraction": 0.05032,
+        "greedy_ticks": 1258,
+        "held_ticks": 20024,
+        "realized": {
+          "1": 309,
+          "10": 294,
+          "11": 294,
+          "12": 293,
+          "2": 326,
+          "3": 322,
+          "4": 337,
+          "5": 296,
+          "6": 329,
+          "7": 312,
+          "8": 314,
+          "9": 292
+        },
+        "start": 25000,
+        "start_fraction_when_eligible": 0.7471864951768489,
+        "start_probability": 0.7366927830076933,
+        "starts": 3718,
+        "step": 50000,
+        "ticks": 25000
+      },
+      {
+        "drawn": {
+          "1": 531,
+          "10": 596,
+          "11": 581,
+          "12": 563,
+          "2": 608,
+          "3": 583,
+          "4": 571,
+          "5": 558,
+          "6": 573,
+          "7": 514,
+          "8": 563,
+          "9": 568
+        },
+        "eligible_ticks": 13059,
+        "epsilon": 0.8765018999999996,
+        "exploration_fraction": 0.875,
+        "greedy_fraction": 0.125,
+        "greedy_ticks": 6250,
+        "held_ticks": 36941,
+        "realized": {
+          "1": 544,
+          "10": 582,
+          "11": 561,
+          "12": 538,
+          "2": 624,
+          "3": 607,
+          "4": 577,
+          "5": 569,
+          "6": 577,
+          "7": 522,
+          "8": 554,
+          "9": 554
+        },
+        "start": 50000,
+        "start_fraction_when_eligible": 0.5214028639252622,
+        "start_probability": 0.5224734695142755,
+        "starts": 6809,
+        "step": 100000,
+        "ticks": 50000
+      },
+      {
+        "drawn": {
+          "1": 948,
+          "10": 947,
+          "11": 890,
+          "12": 977,
+          "2": 1002,
+          "3": 962,
+          "4": 948,
+          "5": 937,
+          "6": 988,
+          "7": 948,
+          "8": 966,
+          "9": 919
+        },
+        "eligible_ticks": 38528,
+        "epsilon": 0.7340018999999994,
+        "exploration_fraction": 0.72904,
+        "greedy_fraction": 0.27096,
+        "greedy_ticks": 27096,
+        "held_ticks": 61472,
+        "realized": {
+          "1": 962,
+          "10": 918,
+          "11": 860,
+          "12": 926,
+          "2": 1038,
+          "3": 983,
+          "4": 973,
+          "5": 957,
+          "6": 993,
+          "7": 961,
+          "8": 954,
+          "9": 908
+        },
+        "start": 100000,
+        "start_fraction_when_eligible": 0.29671926910299,
+        "start_probability": 0.29777773849785555,
+        "starts": 11432,
+        "step": 200000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 718,
+          "10": 693,
+          "11": 732,
+          "12": 660,
+          "2": 708,
+          "3": 695,
+          "4": 666,
+          "5": 741,
+          "6": 715,
+          "7": 713,
+          "8": 677,
+          "9": 681
+        },
+        "eligible_ticks": 54771,
+        "epsilon": 0.5440018999999999,
+        "exploration_fraction": 0.53628,
+        "greedy_fraction": 0.46372,
+        "greedy_ticks": 46372,
+        "held_ticks": 45229,
+        "realized": {
+          "1": 723,
+          "10": 678,
+          "11": 710,
+          "12": 619,
+          "2": 728,
+          "3": 721,
+          "4": 681,
+          "5": 753,
+          "6": 730,
+          "7": 714,
+          "8": 681,
+          "9": 662
+        },
+        "start": 200000,
+        "start_fraction_when_eligible": 0.1533475744463311,
+        "start_probability": 0.15512452847633817,
+        "starts": 8399,
+        "step": 300000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 482,
+          "10": 449,
+          "11": 483,
+          "12": 437,
+          "2": 507,
+          "3": 451,
+          "4": 461,
+          "5": 426,
+          "6": 500,
+          "7": 447,
+          "8": 491,
+          "9": 486
+        },
+        "eligible_ticks": 69963,
+        "epsilon": 0.3540019000000001,
+        "exploration_fraction": 0.35657,
+        "greedy_fraction": 0.64343,
+        "greedy_ticks": 64343,
+        "held_ticks": 30037,
+        "realized": {
+          "1": 499,
+          "10": 430,
+          "11": 461,
+          "12": 411,
+          "2": 527,
+          "3": 467,
+          "4": 479,
+          "5": 429,
+          "6": 507,
+          "7": 455,
+          "8": 483,
+          "9": 472
+        },
+        "start": 300000,
+        "start_fraction_when_eligible": 0.08032817346311621,
+        "start_probability": 0.07782445257793992,
+        "starts": 5620,
+        "step": 400000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 224,
+          "10": 210,
+          "11": 225,
+          "12": 196,
+          "2": 202,
+          "3": 219,
+          "4": 191,
+          "5": 189,
+          "6": 226,
+          "7": 219,
+          "8": 210,
+          "9": 231
+        },
+        "eligible_ticks": 86393,
+        "epsilon": 0.16400189999999995,
+        "exploration_fraction": 0.16149,
+        "greedy_fraction": 0.83851,
+        "greedy_ticks": 83851,
+        "held_ticks": 13607,
+        "realized": {
+          "1": 230,
+          "10": 197,
+          "11": 211,
+          "12": 176,
+          "2": 211,
+          "3": 227,
+          "4": 203,
+          "5": 204,
+          "6": 245,
+          "7": 213,
+          "8": 205,
+          "9": 220
+        },
+        "start": 400000,
+        "start_fraction_when_eligible": 0.029423680159272162,
+        "start_probability": 0.029289904118057014,
+        "starts": 2542,
+        "step": 500000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 77,
+          "10": 61,
+          "11": 53,
+          "12": 76,
+          "2": 53,
+          "3": 72,
+          "4": 53,
+          "5": 57,
+          "6": 57,
+          "7": 55,
+          "8": 81,
+          "9": 67
+        },
+        "eligible_ticks": 95871,
+        "epsilon": 0.05095019000009764,
+        "exploration_fraction": 0.04891,
+        "greedy_fraction": 0.95109,
+        "greedy_ticks": 95109,
+        "held_ticks": 4129,
+        "realized": {
+          "1": 77,
+          "10": 59,
+          "11": 50,
+          "12": 72,
+          "2": 55,
+          "3": 74,
+          "4": 56,
+          "5": 62,
+          "6": 59,
+          "7": 56,
+          "8": 80,
+          "9": 62
+        },
+        "start": 500000,
+        "start_fraction_when_eligible": 0.007948180367368652,
+        "start_probability": 0.008190906289889485,
+        "starts": 762,
+        "step": 600000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 77,
+          "10": 59,
+          "11": 78,
+          "12": 67,
+          "2": 57,
+          "3": 51,
+          "4": 64,
+          "5": 58,
+          "6": 61,
+          "7": 51,
+          "8": 64,
+          "9": 61
+        },
+        "eligible_ticks": 95975,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04773,
+        "greedy_fraction": 0.95227,
+        "greedy_ticks": 95227,
+        "held_ticks": 4025,
+        "realized": {
+          "1": 78,
+          "10": 59,
+          "11": 67,
+          "12": 60,
+          "2": 58,
+          "3": 55,
+          "4": 72,
+          "5": 68,
+          "6": 58,
+          "7": 52,
+          "8": 62,
+          "9": 59
+        },
+        "start": 600000,
+        "start_fraction_when_eligible": 0.007793696275071633,
+        "start_probability": 0.008032128514059435,
+        "starts": 748,
+        "step": 700000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 71,
+          "10": 66,
+          "11": 65,
+          "12": 46,
+          "2": 73,
+          "3": 62,
+          "4": 74,
+          "5": 57,
+          "6": 53,
+          "7": 62,
+          "8": 64,
+          "9": 68
+        },
+        "eligible_ticks": 96112,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04649,
+        "greedy_fraction": 0.95351,
+        "greedy_ticks": 95351,
+        "held_ticks": 3888,
+        "realized": {
+          "1": 72,
+          "10": 61,
+          "11": 62,
+          "12": 38,
+          "2": 74,
+          "3": 66,
+          "4": 79,
+          "5": 62,
+          "6": 61,
+          "7": 60,
+          "8": 63,
+          "9": 63
+        },
+        "start": 700000,
+        "start_fraction_when_eligible": 0.007917845846512402,
+        "start_probability": 0.008032128514059435,
+        "starts": 761,
+        "step": 800000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 59,
+          "10": 57,
+          "11": 56,
+          "12": 76,
+          "2": 65,
+          "3": 48,
+          "4": 59,
+          "5": 66,
+          "6": 78,
+          "7": 65,
+          "8": 70,
+          "9": 65
+        },
+        "eligible_ticks": 95860,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04904,
+        "greedy_fraction": 0.95096,
+        "greedy_ticks": 95096,
+        "held_ticks": 4140,
+        "realized": {
+          "1": 59,
+          "10": 55,
+          "11": 47,
+          "12": 67,
+          "2": 70,
+          "3": 53,
+          "4": 62,
+          "5": 70,
+          "6": 84,
+          "7": 66,
+          "8": 68,
+          "9": 63
+        },
+        "start": 800000,
+        "start_fraction_when_eligible": 0.007969956186104736,
+        "start_probability": 0.008032128514059433,
+        "starts": 764,
+        "step": 900000,
+        "ticks": 100000
+      },
+      {
+        "drawn": {
+          "1": 65,
+          "10": 73,
+          "11": 61,
+          "12": 61,
+          "2": 79,
+          "3": 66,
+          "4": 65,
+          "5": 67,
+          "6": 71,
+          "7": 58,
+          "8": 68,
+          "9": 53
+        },
+        "eligible_ticks": 95895,
+        "epsilon": 0.05000000000009424,
+        "exploration_fraction": 0.04892,
+        "greedy_fraction": 0.95108,
+        "greedy_ticks": 95108,
+        "held_ticks": 4105,
+        "realized": {
+          "1": 66,
+          "10": 74,
+          "11": 52,
+          "12": 51,
+          "2": 79,
+          "3": 66,
+          "4": 69,
+          "5": 70,
+          "6": 76,
+          "7": 61,
+          "8": 70,
+          "9": 53
+        },
+        "start": 900000,
+        "start_fraction_when_eligible": 0.008206892955837113,
+        "start_probability": 0.008032128514059433,
+        "starts": 787,
+        "step": 1000000,
+        "ticks": 100000
+      }
+    ]
+  }
+}

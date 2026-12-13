@@ -10,6 +10,7 @@ import numpy as np
 import torch
 
 from . import CHROMIUM_ENV_VERSION
+from .action_hold import ActionHold, Decision
 from .chromium_observation import OBSERVATION_VERSION
 from .chromium_replay import record_episode, verify_replay
 from .controls import ACTION_KEYS
@@ -109,6 +110,7 @@ def evaluate_model(
     summary = aggregate(result)
     summary["first_pass_rate"] = sum(r["passed"] >= 1 for r in result) / len(result)
     summary["second_pass_rate"] = sum(r["passed"] >= 2 for r in result) / len(result)
+    summary["bird_band_rate"] = sum(r["bird"] for r in result) / len(result)
     output_data = {
         "model": checkpoint["manifest"]["experiment"],
         "step": checkpoint["step"],
@@ -206,6 +208,29 @@ def network_frame(model, observation):
     return first[0].tolist(), second[0].tolist(), q[0].tolist()
 
 
+class TracePolicy:
+    def __init__(self, rng_seed, epsilon, hold_range=None):
+        self.rng = np.random.default_rng(rng_seed)
+        self.epsilon = epsilon
+        self.hold = (
+            ActionHold(
+                1,
+                *hold_range,
+                self.rng,
+                np.random.default_rng(np.random.SeedSequence([rng_seed, 12])),
+            )
+            if hold_range
+            else None
+        )
+
+    def decide(self, greedy):
+        if self.hold is not None:
+            return self.hold.decide(1, self.epsilon, lambda _: [greedy])[0]
+        if self.rng.random() < self.epsilon:
+            return Decision(int(self.rng.integers(3)), "start", 0, 1)
+        return Decision(greedy, "greedy", 0, 0)
+
+
 def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_seed=9317, png=False):
     from .controls import Action
 
@@ -213,7 +238,13 @@ def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_see
     checksum = digest_file(weights)
     path.mkdir(parents=True, exist_ok=True)
     replay_path, nn_path = path / "replay.jsonl", path / "nn.jsonl"
-    rng = np.random.default_rng(rng_seed)
+    config = checkpoint["manifest"].get("dqn", {})
+    hold_range = (
+        [config["hold_min"], config["hold_max"]]
+        if config.get("exploration_mode") == "action_hold" and epsilon
+        else None
+    )
+    policy = TracePolicy(rng_seed, epsilon, hold_range)
     with locked_env() as env:
         obs, _ = env.reset(seed=seed)
         with (
@@ -234,13 +265,14 @@ def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_see
                     "seed": seed,
                     "epsilon": epsilon,
                     "exploration_seed": rng_seed,
+                    "hold_range": hold_range,
                 },
             )
             while True:
                 first, second, q = network_frame(model, obs)
                 greedy = int(np.argmax(q))
-                exploratory = bool(rng.random() < epsilon)
-                action = int(rng.integers(3)) if exploratory else greedy
+                decision = policy.decide(greedy)
+                action = decision.action
                 frame = env.state["tick"]
                 record = {
                     "kind": "frame",
@@ -252,7 +284,10 @@ def record_network(path: Path, weights: Path, seed: int, *, epsilon=0.0, rng_see
                     "q": q,
                     "greedy": greedy,
                     "action": action,
-                    "exploratory": exploratory,
+                    "exploratory": decision.source != "greedy",
+                    "source": decision.source,
+                    "hold_remaining": decision.remaining,
+                    "hold_drawn": decision.drawn,
                 }
                 obs, reward, terminated, truncated, _ = step(ACTION_KEYS[Action(action)])
                 write_event(trace, {**record, "reward": reward})
@@ -277,7 +312,9 @@ def verify_network(path, weights):
         source = json.loads(next(replay))
         if (header["weights_sha256"], header["seed"]) != (digest_file(weights), source["seed"]):
             raise ValueError("network evidence provenance differs")
-        rng = np.random.default_rng(header["exploration_seed"])
+        policy = TracePolicy(
+            header["exploration_seed"], header["epsilon"], header.get("hold_range")
+        )
         obs, _ = env.reset(seed=header["seed"])
         for line in replay:
             actual = json.loads(line)
@@ -295,8 +332,14 @@ def verify_network(path, weights):
             for key, values in zip(("hidden1", "hidden2", "q"), calculated, strict=True):
                 np.testing.assert_allclose(expected[key], values, atol=1e-7, rtol=1e-6)
             greedy = int(np.argmax(calculated[-1]))
-            explored = bool(rng.random() < header["epsilon"])
-            action = int(rng.integers(3)) if explored else greedy
+            decision = policy.decide(greedy)
+            action, explored = decision.action, decision.source != "greedy"
+            if "source" in expected and (
+                expected["source"],
+                expected["hold_remaining"],
+                expected["hold_drawn"],
+            ) != (decision.source, decision.remaining, decision.drawn):
+                raise ValueError("recorded exploration decision differs")
             if (action, greedy, explored, asdict(ACTION_KEYS[action])) != (
                 expected["action"],
                 expected["greedy"],

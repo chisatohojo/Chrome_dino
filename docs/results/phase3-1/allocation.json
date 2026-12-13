@@ -1,0 +1,38 @@
+{
+  "DDQN-D": {
+    "allocation_sha256": "ae31b79ca2090e5a7827b8d7368eb97e61d33390f9c792124cc55176ad5b46eb",
+    "initial_tensor_sha256": "b56aca4df32f45a612895fb0a5a0ddb59870178abb122fdc6f2abd1dafe08896"
+  },
+  "DDQN-E": {
+    "allocation_sha256": "b469b629df6116d1063d4bd4cdb492b55b6d0729ae670628c967f6654f262888",
+    "initial_tensor_sha256": "adca62e7350f02d7006476561f4730147dcd2424df8b3d3db751109fb03b50cc"
+  },
+  "DDQN-F": {
+    "allocation_sha256": "ff3ee8523240be35dc1b0078b3415004d83e05f01992adb985b5455ca234ce80",
+    "initial_tensor_sha256": "0daec8c5e32b7b7b3202ec8ee0ef51dcb50c919b4047569123eaaa81f4dbafb2"
+  },
+  "DQN-D": {
+    "allocation_sha256": "ae31b79ca2090e5a7827b8d7368eb97e61d33390f9c792124cc55176ad5b46eb",
+    "initial_tensor_sha256": "b56aca4df32f45a612895fb0a5a0ddb59870178abb122fdc6f2abd1dafe08896"
+  },
+  "DQN-E": {
+    "allocation_sha256": "b469b629df6116d1063d4bd4cdb492b55b6d0729ae670628c967f6654f262888",
+    "initial_tensor_sha256": "adca62e7350f02d7006476561f4730147dcd2424df8b3d3db751109fb03b50cc"
+  },
+  "DQN-F": {
+    "allocation_sha256": "ff3ee8523240be35dc1b0078b3415004d83e05f01992adb985b5455ca234ce80",
+    "initial_tensor_sha256": "0daec8c5e32b7b7b3202ec8ee0ef51dcb50c919b4047569123eaaa81f4dbafb2"
+  },
+  "HDDQN-D": {
+    "allocation_sha256": "ae31b79ca2090e5a7827b8d7368eb97e61d33390f9c792124cc55176ad5b46eb",
+    "initial_tensor_sha256": "b56aca4df32f45a612895fb0a5a0ddb59870178abb122fdc6f2abd1dafe08896"
+  },
+  "HDDQN-E": {
+    "allocation_sha256": "b469b629df6116d1063d4bd4cdb492b55b6d0729ae670628c967f6654f262888",
+    "initial_tensor_sha256": "adca62e7350f02d7006476561f4730147dcd2424df8b3d3db751109fb03b50cc"
+  },
+  "HDDQN-F": {
+    "allocation_sha256": "ff3ee8523240be35dc1b0078b3415004d83e05f01992adb985b5455ca234ce80",
+    "initial_tensor_sha256": "0daec8c5e32b7b7b3202ec8ee0ef51dcb50c919b4047569123eaaa81f4dbafb2"
+  }
+}

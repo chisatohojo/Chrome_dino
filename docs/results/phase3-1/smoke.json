@@ -1,0 +1,22 @@
+{
+  "exploring": {
+    "epsilon": 1.0,
+    "reason": "collision",
+    "record": "end",
+    "reward": 6.642346000000032,
+    "score": 69,
+    "tick": 445,
+    "trajectory_sha256": "2e2c8bf854600f912d12c43c820f057434bc7cbabf791d9b360f54bf4a57dab0",
+    "weights_sha256": "ae7ab7702c2a3fc9f65fd04a1afa6d7aa23c37d188623f9e55d15c41f5f529db"
+  },
+  "greedy": {
+    "epsilon": 0.0,
+    "reason": "collision",
+    "record": "end",
+    "reward": 2.0825850000000106,
+    "score": 42,
+    "tick": 272,
+    "trajectory_sha256": "466497f9d4662ba10c3eefaebb648b14cf434bbb508e821e2eb937425060d2be",
+    "weights_sha256": "ae7ab7702c2a3fc9f65fd04a1afa6d7aa23c37d188623f9e55d15c41f5f529db"
+  }
+}

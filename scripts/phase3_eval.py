@@ -9,6 +9,7 @@ import torch
 from plot_phase2 import exploration_diagnostics
 
 from chrome_dino.ddqn_diagnostics import (
+    SPEED_EDGES,
     EncounterTracker,
     discounted_returns,
     encounter_summary,
@@ -26,7 +27,7 @@ from chrome_dino.dqn_evaluation import (
     load_weights,
     record_network,
 )
-from chrome_dino.dqn_training import ChromeBatch, digest_file
+from chrome_dino.dqn_training import ChromeBatch, Episode, digest_file
 from chrome_dino.evaluation import locked_env, save_json
 from chrome_dino.evaluation_seeds import phase1_seeds
 
@@ -154,7 +155,9 @@ def greedy_episode(env, model, seed, gamma):
     tracker = EncounterTracker()
     obs, _ = env.reset(seed=seed)
     tracker.advance(env.state)
+    motion = Episode(seed, 0)
     bird_band = False
+    speeds = []
     with torch.inference_mode():
         while True:
             q = model(torch.from_numpy(obs[None]))[0].numpy()
@@ -163,8 +166,11 @@ def greedy_episode(env, model, seed, gamma):
             q_values.append(float(q[action]))
             actions.append(action)
             tracker.observe(env.state, action, q)
+            before = env.state
+            speeds.append(before["speed"])
             obs, reward, term, trunc, info = env.step(action)
             rewards.append(reward)
+            motion.step(action, False, reward, before, env.state)
             tracker.advance(env.state)
             bird_band |= env.state["speed"] >= 8.5
             if term or trunc:
@@ -174,6 +180,12 @@ def greedy_episode(env, model, seed, gamma):
         "frames": len(rewards),
         "bird_band": bird_band,
         "score": env.state["score"],
+        "speed_frame_counts": np.histogram(speeds, bins=SPEED_EDGES)[0].tolist(),
+        "last_speed": speeds[-1],
+        "jump_release_heights": motion.release_heights,
+        "jumps": motion.jumps,
+        "dives": motion.dives,
+        "bird_encountered": any(e["kind"] == "pterodactyl" for e in tracker.encounters),
     }
     returns = discounted_returns(rewards, gamma, episode["reason"])
     if returns is None:
@@ -185,12 +197,12 @@ def greedy_episode(env, model, seed, gamma):
     return episode, rows, tracker.encounters
 
 
-def greedy_diagnostics(base, root, metrics):
+def greedy_diagnostics(base, root, metrics, current=MAIN):
     result = {}
     seeds = phase1_seeds()["development"][:8]
     with locked_env() as env:
         for name, (_, decision, _) in metrics.items():
-            source = root if name in MAIN else base
+            source = root if name in current else base
             paths = by_step(source / name)
             models = {}
             for step in sorted({decision["selected_step"], 1_000_000}):
@@ -219,12 +231,29 @@ def greedy_diagnostics(base, root, metrics):
                     "weights_sha256": digest_file(paths[step]),
                     "episodes": episodes,
                     "bird_band_count": sum(e["bird_band"] for e in episodes),
+                    "bird_encounter_episode_count": sum(e["bird_encountered"] for e in episodes),
+                    "speed_bands": speed_collisions(episodes),
                     "return_error": return_summary(rows),
                     "encounters": encounter_summary(all_events),
                 }
                 save_json(output, models[str(step)])
             result[name] = models
     return result
+
+
+def speed_collisions(episodes):
+    frames = np.sum([e["speed_frame_counts"] for e in episodes], axis=0)
+    collisions = np.histogram(
+        [e["last_speed"] for e in episodes if e["reason"] == "collision"], bins=SPEED_EDGES
+    )[0]
+    return {
+        "edges": SPEED_EDGES,
+        "frames": frames.tolist(),
+        "collisions": collisions.tolist(),
+        "collision_per_frame": np.divide(
+            collisions, frames, out=np.zeros_like(frames, dtype=float), where=frames > 0
+        ).tolist(),
+    }
 
 
 def publish(base, root, destination):

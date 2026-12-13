@@ -6,6 +6,7 @@ import os
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import ExitStack, suppress
 from dataclasses import asdict, dataclass, field
+from itertools import groupby
 from pathlib import Path
 from time import perf_counter, time_ns
 
@@ -13,9 +14,10 @@ import numpy as np
 import torch
 
 from . import CHROMIUM_ENV_ID, CHROMIUM_ENV_VERSION
+from .action_hold import ActionHold, Decision, start_probability
 from .chromium_observation import OBSERVATION_VERSION
 from .config import ExperimentConfig
-from .dqn import DQN, DQNConfig, Replay, choose
+from .dqn import DQN, EXPLORATION_DEFAULTS, DQNConfig, Replay, choose
 from .evaluation import EXPECTED_BUILD, locked_env, save_json
 
 MILESTONES = (0, 10_000, 25_000, 50_000, 100_000, *range(200_000, 1_000_001, 100_000))
@@ -33,7 +35,7 @@ def digest_state(state) -> str:
 def normalized_manifest(manifest):
     if "dqn" not in manifest:
         return manifest
-    return {**manifest, "dqn": {"algorithm": "dqn", **manifest["dqn"]}}
+    return {**manifest, "dqn": {"algorithm": "dqn", **EXPLORATION_DEFAULTS, **manifest["dqn"]}}
 
 
 def save_immutable(path: Path, data) -> Path:
@@ -147,6 +149,49 @@ def write_event(stream, row):
     stream.write(json.dumps(row, allow_nan=False) + "\n")
 
 
+def key_holds(actions):
+    result = {"jump": {}, "duck": {}}
+    for action, group in groupby(actions):
+        if action:
+            bins = result[("jump", "duck")[action - 1]]
+            length = str(sum(1 for _ in group))
+            bins[length] = bins.get(length, 0) + 1
+    return result
+
+
+class ExplorationWindow:
+    """Statistics for one saved interval across all Chrome slots."""
+
+    def __init__(self, start):
+        self.row = {
+            "kind": "exploration",
+            "start": start,
+            "starts": 0,
+            "held": 0,
+            "greedy": 0,
+            "epsilon_sum": 0.0,
+            "probability_sum": 0.0,
+            "eligible": 0,
+            "drawn": {},
+            "realized": {},
+            "warm_speed": [0, 0, 0, 0],
+        }
+
+    def observe(self, decision, epsilon, p, speed, *, warm, realized):
+        row = self.row
+        row["epsilon_sum"] += epsilon
+        if decision.source != "hold":
+            row["eligible"] += 1
+            row["probability_sum"] += p
+        row[{"start": "starts", "hold": "held", "greedy": "greedy"}[decision.source]] += 1
+        for value, name in ((decision.drawn, "drawn"), (realized, "realized")):
+            if value:
+                key = str(value)
+                row[name][key] = row[name].get(key, 0) + 1
+        if warm:
+            row["warm_speed"][(speed >= 7) + (speed >= 8.5) + (speed >= 13)] += 1
+
+
 def train(
     path: Path,
     name: str,
@@ -158,6 +203,7 @@ def train(
     resume: Path | None = None,
     light_steps=MILESTONES,
     full_every=100_000,
+    telemetry=False,
 ):
     if budget < 1 or full_every < 1:
         raise ValueError("positive training budget and checkpoint interval required")
@@ -188,6 +234,17 @@ def train(
     learner = DQN(config, seed_spec["initialization"], device)
     replay = Replay(config.capacity, seed_spec["sampling"])
     exploration = np.random.default_rng(seed_spec["exploration"])
+    hold = (
+        ActionHold(
+            config.environments,
+            config.hold_min,
+            config.hold_max,
+            exploration,
+            np.random.default_rng(seed_spec["hold"]),
+        )
+        if config.exploration_mode == "action_hold"
+        else None
+    )
     seeds = seed_spec["environment"]
     state = torch.load(resume, map_location="cpu", weights_only=True) if resume else None
     steps = next_seed = 0
@@ -205,10 +262,13 @@ def train(
             learner.actor.load_state_dict(state["actor"])
         replay.restore(state["replay"])
         exploration.bit_generator.state = state["exploration_rng"]
+        if hold is not None:
+            hold.restore(state["action_hold"])
         torch.set_rng_state(state["torch_rng"])
         if learner.device.type == "cuda":
             torch.cuda.set_rng_state_all(state["cuda_rng"])
         steps, next_seed, total_wall = state["step"], state["next_seed"], state["seconds"]
+    window = ExplorationWindow(steps) if telemetry else None
 
     def new_episode(env):
         nonlocal next_seed
@@ -267,6 +327,7 @@ def train(
                     "replay": replay.snapshot(),
                     "torch_rng": torch.get_rng_state(),
                     "exploration_rng": exploration.bit_generator.state,
+                    **({"action_hold": hold.snapshot()} if hold is not None else {}),
                     "cuda_rng": torch.cuda.get_rng_state_all()
                     if learner.device.type == "cuda"
                     else [],
@@ -281,15 +342,43 @@ def train(
         if steps == 0:
             light()
         boundaries = iter(
-            sorted({budget, *range(full_every, budget + 1, full_every), *light_steps})
+            sorted(
+                {
+                    budget,
+                    *range(full_every, budget + 1, full_every),
+                    *light_steps,
+                    *([config.warmup] if telemetry else []),
+                }
+            )
         )
         upcoming = next(s for s in boundaries if s > steps)
         while steps < budget:
             count = min(config.environments, upcoming - steps)
             eps = config.epsilon(steps)
-            actions, explored = choose(
-                learner.actor, np.stack(observations[:count]), eps, exploration
-            )
+            batch_obs = np.stack(observations[:count])
+            if hold is None:
+                actions, explored = choose(learner.actor, batch_obs, eps, exploration)
+                decisions = (
+                    [
+                        Decision(int(action), "start" if pick else "greedy", 0, int(pick))
+                        for action, pick in zip(actions, explored, strict=True)
+                    ]
+                    if telemetry
+                    else ()
+                )
+                p = eps
+            else:
+
+                def greedy(indices, batch_obs=batch_obs):
+                    with torch.inference_mode():
+                        return (
+                            learner.actor(torch.from_numpy(batch_obs[indices])).argmax(1).tolist()
+                        )
+
+                decisions = hold.decide(count, eps, greedy)
+                actions = [d.action for d in decisions]
+                explored = [d.source != "greedy" for d in decisions]
+                p = start_probability(eps, config.hold_min, config.hold_max)
             previous = [env.state for env in browser.envs[:count]]
             replies = browser.step(actions)
             append_transitions(replay, observations[:count], actions, replies)
@@ -299,10 +388,36 @@ def train(
                 steps += 1
                 episodes[i].step(action, random_pick, reward, previous[i], env.state)
                 observations[i] = obs
-                if terminated or truncated:
-                    write_event(
-                        events, {"kind": "episode", **episodes[i].report(steps, info["end_reason"])}
+                ended = terminated or truncated
+                if window is not None:
+                    decision = decisions[i]
+                    realized = 0
+                    if random_pick and (not decision.remaining or ended):
+                        realized = hold.requested[i] - decision.remaining if hold is not None else 1
+                    window.observe(
+                        decision,
+                        eps,
+                        p,
+                        previous[i]["speed"],
+                        warm=steps <= config.warmup,
+                        realized=realized,
                     )
+                if ended:
+                    extras = (
+                        {"key_holds": key_holds(episodes[i].actions)}
+                        if telemetry and steps <= config.warmup
+                        else {}
+                    )
+                    write_event(
+                        events,
+                        {
+                            "kind": "episode",
+                            **episodes[i].report(steps, info["end_reason"]),
+                            **extras,
+                        },
+                    )
+                    if hold is not None:
+                        hold.reset(i)
                     episodes[i], observations[i] = new_episode(env)
                 if (
                     steps > config.warmup
@@ -325,6 +440,26 @@ def train(
                             },
                         )
             if steps == upcoming:
+                if window is not None:
+                    write_event(events, {**window.row, "step": steps})
+                    window = ExplorationWindow(steps)
+                    if steps == config.warmup:
+                        write_event(
+                            events,
+                            {
+                                "kind": "warmup_active",
+                                "step": steps,
+                                "episodes": [
+                                    {
+                                        "steps": len(ep.actions),
+                                        "passed": ep.passed,
+                                        "dives": ep.dives,
+                                        "key_holds": key_holds(ep.actions),
+                                    }
+                                    for ep in episodes
+                                ],
+                            },
+                        )
                 wall = total_wall + perf_counter() - started
                 latest = light() if steps in light_steps or steps == budget else None
                 checkpoint = full() if steps % full_every == 0 or steps == budget else None
