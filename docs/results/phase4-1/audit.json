@@ -1,0 +1,20 @@
+{
+  "new_artifacts": 996,
+  "new_bytes": 127365882,
+  "parallel_benchmark": {
+    "matches": 9,
+    "sha256": "65bfc85308b6a622c10c622ebcf64a6ef68d1328f5661e65d4f4a2d6b49739be"
+  },
+  "prior": {
+    "checkpoints": {
+      "phase2": 84,
+      "phase3": 78,
+      "phase3-1": 222,
+      "phase3-2": 78,
+      "phase3-3": 84,
+      "phase4-0": 1059
+    },
+    "files": 9650,
+    "total_checkpoints": 1605
+  }
+}

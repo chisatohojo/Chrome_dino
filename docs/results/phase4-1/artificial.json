@@ -1,0 +1,36 @@
+{
+  "calibration": {
+    "1.2": [
+      13,
+      17
+    ],
+    "1.5": [
+      5,
+      10
+    ],
+    "2.0": [
+      2,
+      2
+    ],
+    "3.0": [
+      1,
+      1
+    ]
+  },
+  "calibration_generations": 85,
+  "calibration_trials": 3,
+  "changes": [
+    "connections_added",
+    "connections_removed",
+    "connections_toggled",
+    "nodes_added",
+    "nodes_removed"
+  ],
+  "matched_generations": 32,
+  "species_ids": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

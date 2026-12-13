@@ -1,5 +1,9 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 4.1 のNEAT
+
+27入力・3出力の直接接続から始め、NEAT-Python 2.0.0で構造と重みを進化させます。NEAT-A/B/Cの各200万遷移を、固定構造GAの対応する学習コースと同じ開発・検証シードで比較します。 [実験仕様・実行手順](docs/NEAT_ARCHITECTURE.md) · [実測報告](docs/PHASE_4_1_REPORT.md)
+
 ## Phase 4.0 の固定構造GA
 
 公式Chrome上で27→64→64→3の方策を、独立したランダム初期化とガウス突然変異で進化させます。GA-A/B/Cは各200万遷移。 [GAの仕様・実行手順](docs/GENETIC_ALGORITHM.md) · [実測報告](docs/PHASE_4_0_REPORT.md)

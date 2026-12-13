@@ -40,8 +40,8 @@ def assessment_plan(rows):
     return mapped, sorted({*mapped.values(), *periodic})
 
 
-def weight_path(root, name, rows, step):
-    filename = f"{rows[step]['generation']:05d}.pt" if step else "initial.pt"
+def weight_path(root, name, rows, step, suffix=".pt"):
+    filename = (f"{rows[step]['generation']:05d}" if step else "initial") + suffix
     return root / name / "weights" / filename
 
 
@@ -50,14 +50,14 @@ def merit(data):
     return summary["median"], summary["mean"], -data["step"]
 
 
-def develop(root, name, browser):
+def develop(root, name, browser, *, suffix=".pt"):
     rows = generations(root, name)
     mapping, candidates = assessment_plan(rows)
 
     def evaluate(step, count):
         return evaluate_model(
             browser,
-            weight_path(root, name, rows, step),
+            weight_path(root, name, rows, step, suffix),
             "development",
             count,
             eval_path(root, name, step, "development", count),
@@ -77,7 +77,7 @@ def develop(root, name, browser):
         return {
             "step": step,
             "generation": rows[step]["generation"] if step else -1,
-            "sha256": digest_file(weight_path(root, name, rows, step)),
+            "sha256": digest_file(weight_path(root, name, rows, step, suffix)),
         }
 
     decision = {
@@ -102,7 +102,7 @@ def develop(root, name, browser):
     return decision
 
 
-def validate(root, name, browser, decision):
+def validate(root, name, browser, decision, *, suffix=".pt"):
     rows = generations(root, name)
     frozen = {
         row["step"]: row["sha256"]
@@ -111,7 +111,7 @@ def validate(root, name, browser, decision):
     }
     results = {}
     for step, sha in sorted(frozen.items()):
-        weights = weight_path(root, name, rows, step)
+        weights = weight_path(root, name, rows, step, suffix)
         if digest_file(weights) != sha:
             raise ValueError(f"frozen validation weights differ for {name} at {step}")
         results[step] = evaluate_model(

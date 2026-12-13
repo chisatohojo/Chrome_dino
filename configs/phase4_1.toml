@@ -1,0 +1,6 @@
+[experiment]
+population = 32
+courses = 2
+max_steps = 9000
+budget = 2000000
+interval = 25000

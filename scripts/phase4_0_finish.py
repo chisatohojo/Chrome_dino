@@ -80,7 +80,13 @@ def verify(root):
     return results
 
 
-def publish(root):
+def publish(
+    root,
+    *,
+    base=BASE,
+    phase_files=PHASE_FILES,
+    message="Run fixed-topology genetic evolution experiment",
+):
     def git(*args):
         return subprocess.check_output(["git", *args], encoding="utf-8")
 
@@ -91,24 +97,22 @@ def publish(root):
         git("branch", "--show-current").strip() != "main"
         or git("remote", "get-url", "origin").strip() != ORIGIN
     ):
-        raise ValueError("Phase 4.0 must publish to the original main and origin")
-    if git("rev-parse", "HEAD").strip() != BASE or remote_revision() != BASE:
+        raise ValueError("publish to the original main and origin")
+    if git("rev-parse", "HEAD").strip() != base or remote_revision() != base:
         raise ValueError("main has moved since the beginning of this experiment")
     status = git("status", "--porcelain=v1", "-z", "--untracked-files=all")
     changes = [entry for entry in status.split("\0") if entry]
     if any(entry[0] not in " ?" for entry in changes):
         raise ValueError("pre-existing staged changes require review")
     if any(
-        not any(entry[3:] == path or entry[3:].startswith(path + "/") for path in PHASE_FILES)
+        not any(entry[3:] == path or entry[3:].startswith(path + "/") for path in phase_files)
         for entry in changes
     ):
         raise ValueError("unrelated working tree changes require review")
     subprocess.run(["git", "diff", "--check"], check=True)
-    subprocess.run(["git", "add", "--", *PHASE_FILES], check=True)
+    subprocess.run(["git", "add", "--", *phase_files], check=True)
     subprocess.run(["git", "diff", "--cached", "--check"], check=True)
-    subprocess.run(
-        ["git", "commit", "-m", "Run fixed-topology genetic evolution experiment"], check=True
-    )
+    subprocess.run(["git", "commit", "-m", message], check=True)
     subprocess.run(["git", "push", "origin", "main"], check=True)
     local = git("rev-parse", "HEAD").strip()
     remote = remote_revision()

@@ -57,6 +57,7 @@ def evaluate_model(
     output: Path,
     *,
     track_obstacles: bool = False,
+    track_dynamics: bool = False,
 ) -> dict:
     seeds = phase1_seeds()[split][:count]
     checksum = digest_file(weights)
@@ -65,13 +66,21 @@ def evaluate_model(
         if (prior["weights_sha256"], prior["split"], prior["seeds"]) != (checksum, split, seeds):
             raise ValueError(f"evaluation provenance changed: {output}")
         return prior
-    model, checkpoint = load_weights(weights)
-    ga = checkpoint["manifest"].get("policy") == "fixed_ga"
-    track_obstacles = track_obstacles or ga
+    topology_evolution = weights.suffix == ".json"
+    if topology_evolution:
+        from .neat_training import load_model
+
+        model, checkpoint = load_model(weights)
+    else:
+        model, checkpoint = load_weights(weights)
+    evolved = checkpoint["manifest"].get("policy") in ("fixed_ga", "neat")
+    track_dynamics = track_dynamics or topology_evolution
+    track_obstacles = track_obstacles or evolved or track_dynamics
     result = []
     pending = iter(enumerate(seeds))
     slots = {}
     trackers = {}
+    high_speed_ticks = {}
     started = perf_counter()
 
     def reserve(index):
@@ -87,13 +96,15 @@ def evaluate_model(
             if track_obstacles:
                 trackers[index] = EncounterTracker()
                 trackers[index].advance(env.state)
+            if track_dynamics:
+                high_speed_ticks[index] = 0
 
     for slot in range(browser.n):
         reserve(slot)
     with torch.inference_mode():
         while slots:
             ids = list(slots)
-            if ga:
+            if evolved:
                 actions = [model.act(slots[i][1]) for i in ids]
             else:
                 observations = np.stack([slots[i][1] for i in ids])
@@ -107,6 +118,8 @@ def evaluate_model(
                 env = browser.envs[i]
                 episode, _, start = slots[i]
                 episode.step(action, False, reward, before, env.state)
+                if track_dynamics:
+                    high_speed_ticks[i] += env.state["speed"] >= 8.5
                 if track_obstacles:
                     tracker = trackers[i]
                     tracker.observe(before)
@@ -136,6 +149,8 @@ def evaluate_model(
                             for event in trackers.pop(i).encounters
                         ]
                         row["distance"] = env.state["distance"]
+                    if track_dynamics:
+                        row["high_speed_ticks"] = high_speed_ticks.pop(i)
                     result.append(row)
                     reserve(i)
                 else:
@@ -152,6 +167,25 @@ def evaluate_model(
         summary["obstacles"] = resolved_pass_rates(events)
         summary["third_pass_rate"] = sum(row["passed"] >= 3 for row in result) / len(result)
         summary["wall_seconds"] = perf_counter() - started
+    if track_dynamics:
+        birds = [
+            event
+            for row in result
+            for event in row["obstacle_encounters"]
+            if event["kind"] == "pterodactyl"
+        ]
+        altitudes = {}
+        for height in sorted({event["altitude"] for event in birds}):
+            outcomes = Counter(event["outcome"] for event in birds if event["altitude"] == height)
+            counts = {("pterodactyl", outcome): n for outcome, n in outcomes.items()}
+            altitudes[str(height)] = resolved_pass_rates(counts)["pterodactyl"]
+        summary.update(
+            fifth_pass_rate=sum(row["passed"] >= 5 for row in result) / len(result),
+            tenth_pass_rate=sum(row["passed"] >= 10 for row in result) / len(result),
+            high_speed_seconds=sum(row["high_speed_ticks"] for row in result) / 60,
+            bird_encounters=len(birds),
+            bird_altitudes=altitudes,
+        )
     output_data = {
         "model": checkpoint["manifest"]["experiment"],
         "step": checkpoint["step"],
@@ -162,7 +196,7 @@ def evaluate_model(
         "summary": summary,
         "episodes": result,
     }
-    if ga:
+    if evolved:
         output_data.update(generation=checkpoint["generation"], individual=checkpoint["individual"])
     save_json(output, output_data)
     print(

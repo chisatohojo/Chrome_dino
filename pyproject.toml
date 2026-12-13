@@ -15,6 +15,7 @@ dev = ["pytest>=8,<10", "psutil>=6,<9", "ruff>=0.15,<1"]
 analysis = ["matplotlib>=3.10,<4"]
 chromium = ["websocket-client>=1.8,<2", "pillow>=10,<14"]
 dqn = ["torch>=2.8,<3"]
+neat = ["neat-python==2.0.0", "torch>=2.8,<3"]
 
 [project.scripts]
 mesa-runner = "chrome_dino.cli:main"

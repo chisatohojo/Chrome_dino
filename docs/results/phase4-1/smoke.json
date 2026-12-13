@@ -1,0 +1,25 @@
+{
+  "genome_trace_sha256": "452e23e3a492d00fb68f8fc88f8cc46e140fcc811395de675f53b972ef21afe0",
+  "node_add_records": 1,
+  "result": {
+    "active_episodes": 2,
+    "complete_generations": 2,
+    "done_episodes": 44,
+    "done_individuals": 22,
+    "generation": 2,
+    "partial_completed_episodes": 12,
+    "restore_steps": 106,
+    "seconds": 5.791581700003007,
+    "step": 11127
+  },
+  "verified_replay": {
+    "model_sha256": "6ac55852fd49f5891ab077d1b7cbafab935ca55ef050ac6b101478f517cee886",
+    "reason": "collision",
+    "record": "end",
+    "reward": 2.0300460000000102,
+    "score": 41,
+    "seed": 11209706917655993464,
+    "tick": 270,
+    "trajectory_sha256": "701809f924dc91c87df91480b957b2ce5038c9076959c79421af3eb9cebc8658"
+  }
+}

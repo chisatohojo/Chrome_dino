@@ -207,14 +207,64 @@ def train(root, name, config, seeds, workers, panel, *, pause_after=None, batch_
             "restore_steps": 0,
         }
         publish_model(root / "weights" / "initial.pt", manifest, 0, -1, population[0], genes[0])
+
+    def evaluate_generation():
+        ranked = rank_population(state["population"], state["episodes"], config.courses)
+        return ranked, ranked[0]["fitness"]
+
+    def advance(ranked):
+        new = state["generation"] + 1
+        genes, population = breed(config, new, state["genes"].numpy(), ranked, streams)
+        state.update(genes=torch.from_numpy(genes), population=population)
+
+    return drive_generations(
+        root,
+        name,
+        config,
+        seeds,
+        workers,
+        state,
+        fresh,
+        make_policies=lambda: [GeneticPolicy(row) for row in state["genes"].numpy()],
+        evaluate_generation=evaluate_generation,
+        publish=lambda ranked: publish_generation(root, manifest, state, ranked, panel),
+        advance=advance,
+        snapshot=lambda: state.update(
+            rng={key: rng.bit_generator.state for key, rng in streams.items()}
+        ),
+        pause_after=pause_after,
+        batch_factory=batch_factory,
+    )
+
+
+def drive_generations(
+    root,
+    name,
+    config,
+    seeds,
+    workers,
+    state,
+    fresh,
+    *,
+    make_policies,
+    evaluate_generation,
+    publish,
+    advance,
+    snapshot,
+    pause_after,
+    batch_factory,
+):
+    """Execute the deterministic episode queue shared by population experiments."""
+    cursor = root / "latest.json"
+    complete = root / "complete.json"
     wall_before, started = state["seconds"], perf_counter()
     running = {}
 
     def checkpoint_state(reason, browser):
         if shutil.disk_usage(root).free < 1024**3:
-            raise OSError("GA output storage has less than 1 GiB available")
+            raise OSError("population experiment storage has less than 1 GiB available")
         state["seconds"] = wall_before + perf_counter() - started
-        state["rng"] = {key: rng.bit_generator.state for key, rng in streams.items()}
+        snapshot()
         state["active"] = [
             {
                 "slot": slot,
@@ -245,9 +295,9 @@ def train(root, name, config, seeds, workers, panel, *, pause_after=None, batch_
             for action in episode.actions:
                 observation, _, terminated, truncated, _ = env.step(action)
                 if terminated or truncated:
-                    raise ValueError("active GA episode ended during restoration")
+                    raise ValueError("active episode ended during restoration")
             if digest_state(env.state) != active["state_sha256"]:
-                raise ValueError("restored GA episode differs")
+                raise ValueError("restored episode differs")
             state["restore_steps"] += len(episode.actions)
             running[slot] = job, episode, observation
 
@@ -260,23 +310,23 @@ def train(root, name, config, seeds, workers, panel, *, pause_after=None, batch_
             running[slot] = job, Episode(seed, job), env.reset(seed=seed)[0]
             state["next_job"] += 1
 
-        policies = [GeneticPolicy(row) for row in state["genes"].numpy()]
+        policies = make_policies()
         next_checkpoint = (state["step"] // config.interval + 1) * config.interval
         while True:
             if len(state["episodes"]) == config.population * config.courses:
-                ranked = rank_population(state["population"], state["episodes"], config.courses)
+                ranked, best_fitness = evaluate_generation()
                 count = state["generation"] + 1
                 if state["complete_generations"] < count:
                     state["complete_generations"] = count
                     checkpoint_state("generation", browser)
-                publish_generation(root, manifest, state, ranked, panel)
+                publish(ranked)
                 print(
                     json.dumps(
                         {
                             "run": name,
                             "generation": state["generation"],
                             "step": state["step"],
-                            "fitness": ranked[0]["fitness"],
+                            "fitness": best_fitness,
                         }
                     ),
                     flush=True,
@@ -285,16 +335,11 @@ def train(root, name, config, seeds, workers, panel, *, pause_after=None, batch_
                     pause_after is None or state["step"] < pause_after
                 ):
                     new = state["generation"] + 1
-                    genes, population = breed(config, new, state["genes"].numpy(), ranked, streams)
+                    advance(ranked)
                     state.update(
-                        generation=new,
-                        courses=seeds["courses"][new],
-                        genes=torch.from_numpy(genes),
-                        population=population,
-                        episodes=[],
-                        next_job=0,
+                        generation=new, courses=seeds["courses"][new], episodes=[], next_job=0
                     )
-                    policies = [GeneticPolicy(row) for row in genes]
+                    policies = make_policies()
             finished = state["step"] == config.budget
             if finished or (pause_after is not None and state["step"] >= pause_after):
                 checkpoint_state("end" if finished else "paused", browser)
