@@ -1,0 +1,234 @@
+{
+  "G995-D": {
+    "evidence": {
+      "0": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0300460000000102,
+        "score": 41,
+        "tick": 270,
+        "trajectory_sha256": "6b6dd337ab17379c2cfb6957d77c209d6d0290667ecdf71528903d3a7be72589",
+        "weights_sha256": "5d2e314c443e2c20b23b7bd0fd699a8c97693fc6bdea9f697da3db8d2bae8e56"
+      },
+      "10000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0300460000000102,
+        "score": 41,
+        "tick": 270,
+        "trajectory_sha256": "6b6dd337ab17379c2cfb6957d77c209d6d0290667ecdf71528903d3a7be72589",
+        "weights_sha256": "a4f8b7a62ee3be0dbb2a94c76ecc76359a20457d7e033b0f078de31d0651f020"
+      },
+      "1000000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 88.32613500000116,
+        "score": 648,
+        "tick": 3372,
+        "trajectory_sha256": "100cb33c2bbcc0e5a08219448512cb267aca8ea08bf6c3cad93545b342120676",
+        "weights_sha256": "05a085ec76a1c1b667256ac819e39e717e30f33fbd44beaea6438a751cb32c3e"
+      },
+      "200000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 65.34975300000087,
+        "score": 470,
+        "tick": 2579,
+        "trajectory_sha256": "da57ff61f7745b25bff140d19e3789dc79de46b3dda84848ca8f637390c00157",
+        "weights_sha256": "b2f09d66efdad461deec06ef4f68f4ca0beb1924abb451ba735f87abb1f88589"
+      },
+      "300000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 24.28575300000017,
+        "score": 181,
+        "tick": 1104,
+        "trajectory_sha256": "0d5090bab2bd6fc96f287e3b62bf830cde748eddd81f30df9f2bb0fe6eea5519",
+        "weights_sha256": "01cc6a3a813dcb8baf7c1b8f8d0e7f6ee64b730ee9e9dee4c379f08a31b4b4a9"
+      },
+      "500000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 24.28575300000017,
+        "score": 181,
+        "tick": 1104,
+        "trajectory_sha256": "f3e6a1df4713b290635316f30afa59434ba067dbb75e9f1ec17d58397864ab03",
+        "weights_sha256": "33b38fa14cd2ccc7aa476f50fd60dba7425dc540582f8d0393976bd69759be84"
+      },
+      "900000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 86.97615000000114,
+        "score": 637,
+        "tick": 3326,
+        "trajectory_sha256": "ffdb4910b21ba55cf66949a52f88a625346219d84655a09917ec78a6ac1f697d",
+        "weights_sha256": "1c9134529136d9de7e82d7ffff99965e602cd1324723aff3d271b07a5a253b68"
+      }
+    },
+    "stages": {
+      "before_drawdown": 200000,
+      "drawdown_low": 300000,
+      "early": 10000,
+      "final": 1000000,
+      "middle": 500000,
+      "prior_to_low": 200000,
+      "selected": 900000,
+      "untrained": 0
+    }
+  },
+  "G995-E": {
+    "evidence": {
+      "0": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0300460000000102,
+        "score": 41,
+        "tick": 270,
+        "trajectory_sha256": "701809f924dc91c87df91480b957b2ce5038c9076959c79421af3eb9cebc8658",
+        "weights_sha256": "c7edc993176a72e147a53da142d41acb909a3d936e7af01508b6e5a47855232f"
+      },
+      "10000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0300460000000102,
+        "score": 41,
+        "tick": 270,
+        "trajectory_sha256": "701809f924dc91c87df91480b957b2ce5038c9076959c79421af3eb9cebc8658",
+        "weights_sha256": "189acff41c81b868a1edfa54fd372b51543611816930f749cf0f0457f5e2bf5d"
+      },
+      "1000000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 12.164226000000063,
+        "score": 103,
+        "tick": 653,
+        "trajectory_sha256": "b5383d9ea4e8b34183c5d76d6288d084e7d51c676a083080ce79e00d660b32a5",
+        "weights_sha256": "fcafb91e57ee794edd983bcc1ec0f91919e47ff22577292e58297bd52f909891"
+      },
+      "500000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 25.859380000000193,
+        "score": 191,
+        "tick": 1162,
+        "trajectory_sha256": "99b79277a41b1a4449adabd052818d1238420f79df5e1070927f327060760fd0",
+        "weights_sha256": "84aca226c0c4a05305ed348b960e97f6644c1063213e01fcf49a2bbd42852349"
+      },
+      "700000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 65.37833100000087,
+        "score": 470,
+        "tick": 2580,
+        "trajectory_sha256": "81d8e2b9455357bf410e5d5710f00c156e638254e1d9f9d1f20957ad39071dc4",
+        "weights_sha256": "fca6a683bb4174dfd69f16b957176cd2d01b978115934ccc71ad22bdd21210ef"
+      },
+      "900000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 22.391028000000148,
+        "score": 168,
+        "tick": 1034,
+        "trajectory_sha256": "bc69609dee6b877f476174ffc1c736818357ec8bcbdd523c8d1e526952a3b381",
+        "weights_sha256": "da1c1c69a814ae584da22764c3fd533e45cfcc98974ef5761a951a20f595dfb1"
+      }
+    },
+    "stages": {
+      "before_drawdown": 700000,
+      "drawdown_low": 1000000,
+      "early": 10000,
+      "final": 1000000,
+      "middle": 500000,
+      "prior_to_low": 900000,
+      "selected": 700000,
+      "untrained": 0
+    }
+  },
+  "G995-F": {
+    "evidence": {
+      "0": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0037780000000103,
+        "score": 41,
+        "tick": 269,
+        "trajectory_sha256": "df81ad22ca624abc1e5f9a8094182b2bd9c5fd6cb8d9826c8efd2093ce762d66",
+        "weights_sha256": "a5daf14ba4467e50f23b5d7334cb962ede17f6092d1cf5bc0a8abd541cab6183"
+      },
+      "10000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 2.0037780000000103,
+        "score": 41,
+        "tick": 269,
+        "trajectory_sha256": "df81ad22ca624abc1e5f9a8094182b2bd9c5fd6cb8d9826c8efd2093ce762d66",
+        "weights_sha256": "47d7509449bf44a5f64f279bd87b3a1675c4fc00e4cb535e57e6b524e591f00a"
+      },
+      "1000000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 27.953703000000218,
+        "score": 205,
+        "tick": 1239,
+        "trajectory_sha256": "27a7b21c04c822d6a0fd7894656af8ca7b5b3938f4df8aad747b6e2971f0d287",
+        "weights_sha256": "e87803e2695b7976f0040995f4bfe951aee889bb26046e0c3ad574962a479103"
+      },
+      "400000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 88.29676500000116,
+        "score": 647,
+        "tick": 3371,
+        "trajectory_sha256": "f81890f0813b341d124bc81d531f6e8c57394ad7818739629ce9945df4b387bd",
+        "weights_sha256": "da630f2d328f146156e51c2c0e1e077fbd62b0a34abf88f653c104eedbdb2c40"
+      },
+      "500000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 53.43540300000068,
+        "score": 382,
+        "tick": 2159,
+        "trajectory_sha256": "5bf1d31cdb121b7dd484e0a9628a5b24d74717111d05f9ae5d343819810fd561",
+        "weights_sha256": "3824f249bdfb473766626f1a8a0e7fba94c925f97de74d214a3d5aa5fbb5c9b6"
+      },
+      "900000": {
+        "epsilon": 0.0,
+        "reason": "collision",
+        "record": "end",
+        "reward": 92.62488600000118,
+        "score": 682,
+        "tick": 3518,
+        "trajectory_sha256": "1320e20d357ff4f658e8d26c6bea4e9d9ac82fcf9da6cb08f2711344c25b1d51",
+        "weights_sha256": "d0d03f0568561a1ed1c405b499fd93579c7a429374c33e0275680bee04cd1526"
+      }
+    },
+    "stages": {
+      "before_drawdown": 400000,
+      "drawdown_low": 1000000,
+      "early": 10000,
+      "final": 1000000,
+      "middle": 500000,
+      "prior_to_low": 900000,
+      "selected": 400000,
+      "untrained": 0
+    }
+  }
+}

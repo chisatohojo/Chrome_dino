@@ -204,6 +204,8 @@ def train(
     light_steps=MILESTONES,
     full_every=100_000,
     telemetry=False,
+    warmup_check=None,
+    detailed_diagnostics=False,
 ):
     if budget < 1 or full_every < 1:
         raise ValueError("positive training budget and checkpoint interval required")
@@ -352,6 +354,14 @@ def train(
             )
         )
         upcoming = next(s for s in boundaries if s > steps)
+        grad_updates = grad_clipped = 0
+
+        def observe_gradient(norm):
+            nonlocal grad_updates, grad_clipped
+            grad_updates += 1
+            grad_clipped += norm > config.clip_norm
+
+        gradient_callback = observe_gradient if detailed_diagnostics else None
         while steps < budget:
             count = min(config.environments, upcoming - steps)
             eps = config.epsilon(steps)
@@ -427,6 +437,7 @@ def train(
                     metrics = learner.update(
                         replay.sample(config.batch, learner.device),
                         measure=learner.updates == 0 or (learner.updates + 1) % 250 == 0,
+                        observe_gradient=gradient_callback,
                     )
                     if metrics is not None:
                         write_event(
@@ -440,6 +451,17 @@ def train(
                             },
                         )
             if steps == upcoming:
+                if detailed_diagnostics:
+                    write_event(
+                        events,
+                        {
+                            "kind": "gradients",
+                            "step": steps,
+                            "updates": grad_updates,
+                            "clipped": grad_clipped,
+                        },
+                    )
+                    grad_updates = grad_clipped = 0
                 if window is not None:
                     write_event(events, {**window.row, "step": steps})
                     window = ExplorationWindow(steps)
@@ -460,6 +482,9 @@ def train(
                                 ],
                             },
                         )
+                if steps == config.warmup and warmup_check is not None:
+                    events.flush()
+                    warmup_check(replay, learner)
                 wall = total_wall + perf_counter() - started
                 latest = light() if steps in light_steps or steps == budget else None
                 checkpoint = full() if steps % full_every == 0 or steps == budget else None

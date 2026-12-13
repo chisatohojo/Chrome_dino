@@ -1,5 +1,20 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 3.2 の割引率比較
+
+Phase 3.1のHDDQN-D/E/Fを固定対照にして、割引率だけを0.995に変更します。比較は公式ChromeのCPU 2環境で、同じD/E/Fの初期条件から新規学習します。 [比較仕様](docs/DISCOUNT_FACTOR_EXPERIMENT.md) · [実測報告](docs/PHASE_3_2_REPORT.md)
+
+保存先 `outputs/phase3-2/` を用意してから実行します。再開時は同じ設定・保存先で `train` を使います。完了済み予算は設定を照合してスキップします。
+
+```powershell
+$vault = Join-Path $env:LOCALAPPDATA 'ChromeDinoResearch/phase1-v1-final.json'
+.venv/Scripts/python.exe scripts/phase3_2_train.py prepare --vault $vault
+.venv/Scripts/python.exe scripts/phase3_2_train.py smoke
+.venv/Scripts/python.exe scripts/phase3_2_train.py train
+.venv/Scripts/python.exe scripts/phase3_2_eval.py
+.venv/Scripts/python.exe scripts/plot_phase3_2.py
+```
+
 ## Phase 3.1 の行動保持型探索
 
 毎tick探索のDQN・Double DQNと、探索行動だけを1〜12 tick保持するDouble DQNを、新しい対応シードD/E/Fで比較します。評価では全方式が毎tick greedyで行動します。 [探索仕様と再開](docs/ACTION_HOLD_EXPLORATION.md) · [実測報告](docs/PHASE_3_1_REPORT.md)

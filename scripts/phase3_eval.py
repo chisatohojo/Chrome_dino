@@ -27,7 +27,7 @@ from chrome_dino.dqn_evaluation import (
     load_weights,
     record_network,
 )
-from chrome_dino.dqn_training import ChromeBatch, Episode, digest_file
+from chrome_dino.dqn_training import ChromeBatch, Episode, digest_file, key_holds
 from chrome_dino.evaluation import locked_env, save_json
 from chrome_dino.evaluation_seeds import phase1_seeds
 
@@ -82,10 +82,10 @@ def score_pairs(base_eval, ddqn_eval):
     return result
 
 
-def growth(root, metrics):
+def growth(root, metrics, names=MAIN):
     result = {}
     seed = phase1_seeds()["development"][0]
-    for name in MAIN:
+    for name in names:
         _, decision, stability_metrics = metrics[name]
         stages = {
             "untrained": 0,
@@ -185,6 +185,10 @@ def greedy_episode(env, model, seed, gamma):
         "jump_release_heights": motion.release_heights,
         "jumps": motion.jumps,
         "dives": motion.dives,
+        "passed": motion.passed,
+        "highest_speed_reached": motion.max_speed,
+        "action_counts": motion.selections,
+        "key_holds": key_holds(motion.actions),
         "bird_encountered": any(e["kind"] == "pterodactyl" for e in tracker.encounters),
     }
     returns = discounted_returns(rewards, gamma, episode["reason"])

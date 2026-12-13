@@ -217,7 +217,7 @@ class DQN:
         if self.actor is not self.online:
             self.actor.load_state_dict(self.online.state_dict())
 
-    def update(self, batch: Batch, measure=False):
+    def update(self, batch: Batch, measure=False, *, observe_gradient=None):
         if self.config.algorithm == "double_dqn":
             expected = double_dqn_target(self.online, self.target, batch, self.config.gamma)
         else:
@@ -232,6 +232,8 @@ class DQN:
             self.config.clip_norm,
             error_if_nonfinite=True,
         )
+        if observe_gradient is not None:
+            observe_gradient(float(norm))
         self.optimizer.step()
         self.updates += 1
         if self.updates % self.config.target_every == 0:
@@ -239,13 +241,20 @@ class DQN:
         if self.updates % self.config.inference_sync_updates == 0:
             self.sync_actor()
         if measure:
-            return {
+            metrics = {
                 "loss": float(loss.detach()),
                 "q_mean": float(logits.detach().mean()),
                 "q_max": float(logits.detach().max()),
                 "grad_norm": float(norm),
                 "q_values": logits.detach().cpu().flatten()[::8].tolist(),
             }
+            if observe_gradient is not None:
+                metrics.update(
+                    batch_q=logits.detach().cpu().flatten().tolist(),
+                    bellman=expected.cpu().tolist(),
+                    td_error=(q.detach() - expected).cpu().tolist(),
+                )
+            return metrics
         return None
 
 

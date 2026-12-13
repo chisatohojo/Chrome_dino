@@ -1,0 +1,556 @@
+{
+  "G995-D": [
+    {
+      "bytes": 23122356,
+      "gamma": 0.995,
+      "path": "G995-D/full/0100000.pt",
+      "sha256": "f4a2dc4c92207f6c08944fa07ced8456438efa45a6602eb6d7f8f5e2cb2d25f3",
+      "step": 100000
+    },
+    {
+      "bytes": 46125428,
+      "gamma": 0.995,
+      "path": "G995-D/full/0200000.pt",
+      "sha256": "ca0ebbe5640823c505fffb45a77724f85c9c3bbb18004187744ff2d26ef89691",
+      "step": 200000
+    },
+    {
+      "bytes": 46128308,
+      "gamma": 0.995,
+      "path": "G995-D/full/0300000.pt",
+      "sha256": "d31a9aaf49d0e7a5c3a65bbde32a9ce100f0ebf050f81d0d6258f90c8ed4470c",
+      "step": 300000
+    },
+    {
+      "bytes": 46132212,
+      "gamma": 0.995,
+      "path": "G995-D/full/0400000.pt",
+      "sha256": "eb54ccb3e70908041afbb259504e1ff576dacceb01f60af347da72ab0eb1aad9",
+      "step": 400000
+    },
+    {
+      "bytes": 46133108,
+      "gamma": 0.995,
+      "path": "G995-D/full/0500000.pt",
+      "sha256": "2f6196131deb321aa4c0d8f18afef594fa1f11d8db9fc3877949af361f824853",
+      "step": 500000
+    },
+    {
+      "bytes": 46136820,
+      "gamma": 0.995,
+      "path": "G995-D/full/0600000.pt",
+      "sha256": "d5f4e2c4b3a339712b8932f2edd53ad18524d00912b73456579f05ef5e211df4",
+      "step": 600000
+    },
+    {
+      "bytes": 46136180,
+      "gamma": 0.995,
+      "path": "G995-D/full/0700000.pt",
+      "sha256": "760f05400abd9ca670d8e6cb50391ac7f49fce214c6a4dec7441d987f8c73ef8",
+      "step": 700000
+    },
+    {
+      "bytes": 46136820,
+      "gamma": 0.995,
+      "path": "G995-D/full/0800000.pt",
+      "sha256": "d470e658a9e125254e5d67c428207a7deb7674a3eced87b95c42498592cfbd3f",
+      "step": 800000
+    },
+    {
+      "bytes": 46137652,
+      "gamma": 0.995,
+      "path": "G995-D/full/0900000.pt",
+      "sha256": "4322de0e2968346de2b8e20611c78a2c20ff1e974e56642f179721f74df6d9d3",
+      "step": 900000
+    },
+    {
+      "bytes": 46140532,
+      "gamma": 0.995,
+      "path": "G995-D/full/1000000.pt",
+      "sha256": "2342113949a00b3f7849b6c4d22cef12e40ee6eed5ffe27ff4da541a403ce338",
+      "step": 1000000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0000000.pt",
+      "sha256": "5d2e314c443e2c20b23b7bd0fd699a8c97693fc6bdea9f697da3db8d2bae8e56",
+      "step": 0
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0010000.pt",
+      "sha256": "a4f8b7a62ee3be0dbb2a94c76ecc76359a20457d7e033b0f078de31d0651f020",
+      "step": 10000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0025000.pt",
+      "sha256": "09357b7032f5242d0a5bdbe6855f2ba013d7aab644ac600ae2812d13e1aedebd",
+      "step": 25000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0050000.pt",
+      "sha256": "ee0c982a4b64e1173e3034fcf87fbbee8a2c29095b870c4c3610f3234c2d3e3b",
+      "step": 50000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0100000.pt",
+      "sha256": "aae95ec7263536c2186749f03f809f8e43701a99599d52e797c58269b9192e1b",
+      "step": 100000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0200000.pt",
+      "sha256": "b2f09d66efdad461deec06ef4f68f4ca0beb1924abb451ba735f87abb1f88589",
+      "step": 200000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0300000.pt",
+      "sha256": "01cc6a3a813dcb8baf7c1b8f8d0e7f6ee64b730ee9e9dee4c379f08a31b4b4a9",
+      "step": 300000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0400000.pt",
+      "sha256": "41e35ead1d82dbc296fb2630128b0fc65960e1e6c7a92b97674acda0dd7737d0",
+      "step": 400000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0500000.pt",
+      "sha256": "33b38fa14cd2ccc7aa476f50fd60dba7425dc540582f8d0393976bd69759be84",
+      "step": 500000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0600000.pt",
+      "sha256": "6681369c4d844cd2dd278eebee311e368885d30c32509239af26bc8fadca5461",
+      "step": 600000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0700000.pt",
+      "sha256": "0c3d0772e86c48800505a9736f24c75af20c64025106732d184666a7171c25bb",
+      "step": 700000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0800000.pt",
+      "sha256": "aab7d9e8fce051b91d49944775268a7f9ace33d1f316baa44e2d1ef57f81ab8d",
+      "step": 800000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/0900000.pt",
+      "sha256": "1c9134529136d9de7e82d7ffff99965e602cd1324723aff3d271b07a5a253b68",
+      "step": 900000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-D/weights/1000000.pt",
+      "sha256": "05a085ec76a1c1b667256ac819e39e717e30f33fbd44beaea6438a751cb32c3e",
+      "step": 1000000
+    }
+  ],
+  "G995-E": [
+    {
+      "bytes": 23121396,
+      "gamma": 0.995,
+      "path": "G995-E/full/0100000.pt",
+      "sha256": "853e804203f16ab6c2cbb418d9f3f57fd8ed1706cf8e5ea1f69199181e80cdf9",
+      "step": 100000
+    },
+    {
+      "bytes": 46124852,
+      "gamma": 0.995,
+      "path": "G995-E/full/0200000.pt",
+      "sha256": "dee52cc9dc8c9cde83317f0f308bb78537472248d85c5de68c47dccfbfe715be",
+      "step": 200000
+    },
+    {
+      "bytes": 46128052,
+      "gamma": 0.995,
+      "path": "G995-E/full/0300000.pt",
+      "sha256": "4bcb6a8793a7d389fd6a0d4d8e1a8fae2a55d3014ecceed1503e19b360903fc1",
+      "step": 300000
+    },
+    {
+      "bytes": 46132532,
+      "gamma": 0.995,
+      "path": "G995-E/full/0400000.pt",
+      "sha256": "a2a0263780582ebdb1e3c233e1091174f4c0e1383e2a38100f42be85a6c843cb",
+      "step": 400000
+    },
+    {
+      "bytes": 46134388,
+      "gamma": 0.995,
+      "path": "G995-E/full/0500000.pt",
+      "sha256": "9b2a83c55be2c5d042d7c4fee716be3c1202dd96a068c551ba4794efe8e4c64a",
+      "step": 500000
+    },
+    {
+      "bytes": 46135988,
+      "gamma": 0.995,
+      "path": "G995-E/full/0600000.pt",
+      "sha256": "58cb4a4bdcafe725f201d688dd446dbd8688636ad63f0273456a0494e755df92",
+      "step": 600000
+    },
+    {
+      "bytes": 46135796,
+      "gamma": 0.995,
+      "path": "G995-E/full/0700000.pt",
+      "sha256": "7a8527cbf7fe1fbe62a38f66f15b067a89a81c5f3dd15a045240597f0cd7b40a",
+      "step": 700000
+    },
+    {
+      "bytes": 46136180,
+      "gamma": 0.995,
+      "path": "G995-E/full/0800000.pt",
+      "sha256": "f9cd2212feeffc911d86a3cee2011837af06253e9b1f750d1abb5bbbba62fe60",
+      "step": 800000
+    },
+    {
+      "bytes": 46136628,
+      "gamma": 0.995,
+      "path": "G995-E/full/0900000.pt",
+      "sha256": "76214e10e47822234d28ce4d78012a5af5f29857eaf1f8891717dc3ccc9789c6",
+      "step": 900000
+    },
+    {
+      "bytes": 46137652,
+      "gamma": 0.995,
+      "path": "G995-E/full/1000000.pt",
+      "sha256": "2af4eed3c7a06bbdd853b3f6ee7bb79dea80fb64a72819011e537586f040f63a",
+      "step": 1000000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0000000.pt",
+      "sha256": "c7edc993176a72e147a53da142d41acb909a3d936e7af01508b6e5a47855232f",
+      "step": 0
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0010000.pt",
+      "sha256": "189acff41c81b868a1edfa54fd372b51543611816930f749cf0f0457f5e2bf5d",
+      "step": 10000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0025000.pt",
+      "sha256": "08f8f103a52251069eb96e68dd8936387ab0496c418fd180c8567ed9ff4e9dd3",
+      "step": 25000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0050000.pt",
+      "sha256": "61b523dc20e7993a99b948b2c8eb274e4ed8545241a8a7af34ccf54a924e9c06",
+      "step": 50000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0100000.pt",
+      "sha256": "fa30f7c9e42d56a648495edb580c797d77971ab768022c0363f9d326f1d659ee",
+      "step": 100000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0200000.pt",
+      "sha256": "9a6a2ef0ec2aceb50ee1d71aca420a1eb2af4329c0bb6013a00643081dd317df",
+      "step": 200000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0300000.pt",
+      "sha256": "e26f8d05979c1946a6d901c6bd26948e025adaf9675fde95b2ea9cafd5dfe6ae",
+      "step": 300000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0400000.pt",
+      "sha256": "5ae218f84a087db7c9a7b17cd9401957a3e3e5b063dd08d74d1bf3ab0e230219",
+      "step": 400000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0500000.pt",
+      "sha256": "84aca226c0c4a05305ed348b960e97f6644c1063213e01fcf49a2bbd42852349",
+      "step": 500000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0600000.pt",
+      "sha256": "15eb5781412e2f1115485db9323fb0132b0c65810a5ec9520b67e639ed5bd91a",
+      "step": 600000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0700000.pt",
+      "sha256": "fca6a683bb4174dfd69f16b957176cd2d01b978115934ccc71ad22bdd21210ef",
+      "step": 700000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0800000.pt",
+      "sha256": "1cd94735e8a97175b9162c81c2011cc64919b712df1a79141dd801393de664b2",
+      "step": 800000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/0900000.pt",
+      "sha256": "da1c1c69a814ae584da22764c3fd533e45cfcc98974ef5761a951a20f595dfb1",
+      "step": 900000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-E/weights/1000000.pt",
+      "sha256": "fcafb91e57ee794edd983bcc1ec0f91919e47ff22577292e58297bd52f909891",
+      "step": 1000000
+    }
+  ],
+  "G995-F": [
+    {
+      "bytes": 23121972,
+      "gamma": 0.995,
+      "path": "G995-F/full/0100000.pt",
+      "sha256": "765829f412e41bd1050626e1bf4405aab4f195918ef12ea42c2665347bf34741",
+      "step": 100000
+    },
+    {
+      "bytes": 46124788,
+      "gamma": 0.995,
+      "path": "G995-F/full/0200000.pt",
+      "sha256": "575a034bbbac7abaa2c75b4e5d84d6ffc924db499e8e7df630f32f3f5c1a0a59",
+      "step": 200000
+    },
+    {
+      "bytes": 46128436,
+      "gamma": 0.995,
+      "path": "G995-F/full/0300000.pt",
+      "sha256": "7821ed9b922b1b96d75be590bfc4c135d7e27146d7f0278708251f5d55c8f70d",
+      "step": 300000
+    },
+    {
+      "bytes": 46131572,
+      "gamma": 0.995,
+      "path": "G995-F/full/0400000.pt",
+      "sha256": "93fe3aef7e0b027a42fd8f164cb743fbaedd5d5ca997fba03fa33e7b9659fb1e",
+      "step": 400000
+    },
+    {
+      "bytes": 46134004,
+      "gamma": 0.995,
+      "path": "G995-F/full/0500000.pt",
+      "sha256": "ddf1680345fbe3e6ec7328744516df64e7d77742613338a34bae909308145260",
+      "step": 500000
+    },
+    {
+      "bytes": 46135156,
+      "gamma": 0.995,
+      "path": "G995-F/full/0600000.pt",
+      "sha256": "72b078ce6e935448225d946e4ea68d8b45a72dee4cfb46d09bb225be0b012914",
+      "step": 600000
+    },
+    {
+      "bytes": 46138100,
+      "gamma": 0.995,
+      "path": "G995-F/full/0700000.pt",
+      "sha256": "cb8d77207bdda82bb898a31b397dcd9a27e1f295ff40feb549ca2dce1d770105",
+      "step": 700000
+    },
+    {
+      "bytes": 46135668,
+      "gamma": 0.995,
+      "path": "G995-F/full/0800000.pt",
+      "sha256": "ba32abed2168f850849d56e64a8f85391f8129c8ec78fc90e6c87ea8e686a124",
+      "step": 800000
+    },
+    {
+      "bytes": 46145076,
+      "gamma": 0.995,
+      "path": "G995-F/full/0900000.pt",
+      "sha256": "ab47c00fc5a2ac82c29877b36126e07c41a30e3796144c80cdb2996e4a202144",
+      "step": 900000
+    },
+    {
+      "bytes": 46140852,
+      "gamma": 0.995,
+      "path": "G995-F/full/1000000.pt",
+      "sha256": "d3d6b03609edb079361da75c7782ff5e4b5f12588c2dc2f48c11fcaab8ff25ed",
+      "step": 1000000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0000000.pt",
+      "sha256": "a5daf14ba4467e50f23b5d7334cb962ede17f6092d1cf5bc0a8abd541cab6183",
+      "step": 0
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0010000.pt",
+      "sha256": "47d7509449bf44a5f64f279bd87b3a1675c4fc00e4cb535e57e6b524e591f00a",
+      "step": 10000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0025000.pt",
+      "sha256": "9c84dc9ac9f37054f34abe7b406ebbbb0626efaa723243c3f225fa5a69d46121",
+      "step": 25000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0050000.pt",
+      "sha256": "fe07f24f1f2d4a67569c003fe3d2515ae43b650031cb15e2318148c84c62ec12",
+      "step": 50000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0100000.pt",
+      "sha256": "6fd1a179af659d27ac3df7708c9b4d9f645e95cdf8c591eee190de4c0a86a367",
+      "step": 100000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0200000.pt",
+      "sha256": "2ad64c02429ef791463212db4e5ac19a28f98196e39bd77c5b71f62f538e97cb",
+      "step": 200000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0300000.pt",
+      "sha256": "c68adcf8fbedd3f5eb30c3a9a0bb8c0231ca219f76bd5197a3d2beec33291e6d",
+      "step": 300000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0400000.pt",
+      "sha256": "da630f2d328f146156e51c2c0e1e077fbd62b0a34abf88f653c104eedbdb2c40",
+      "step": 400000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0500000.pt",
+      "sha256": "3824f249bdfb473766626f1a8a0e7fba94c925f97de74d214a3d5aa5fbb5c9b6",
+      "step": 500000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0600000.pt",
+      "sha256": "2ee13970f8be6eaf4739b0f6c94a1febebec459db54d92d67999e32544ecfc2f",
+      "step": 600000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0700000.pt",
+      "sha256": "f55fad046fb7adb7c15f0f9dd1028c158cabb646e8a1da3b3d978d9747888d60",
+      "step": 700000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0800000.pt",
+      "sha256": "fd676f5fad1e69e6129d5404327b2f943740bb232890aeeb248c6ea9c60a43d3",
+      "step": 800000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/0900000.pt",
+      "sha256": "d0d03f0568561a1ed1c405b499fd93579c7a429374c33e0275680bee04cd1526",
+      "step": 900000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "G995-F/weights/1000000.pt",
+      "sha256": "e87803e2695b7976f0040995f4bfe951aee889bb26046e0c3ad574962a479103",
+      "step": 1000000
+    }
+  ],
+  "smoke": [
+    {
+      "bytes": 3799156,
+      "gamma": 0.995,
+      "path": "smoke/full/0016000.pt",
+      "sha256": "372fec89c6e5767fe2646e5aa9fd063142feed548d8fc59e14cb04e5b59ef1f2",
+      "step": 16000
+    },
+    {
+      "bytes": 4719284,
+      "gamma": 0.995,
+      "path": "smoke/full/0020000.pt",
+      "sha256": "83b003884e483fc121a339331b985c82aad5cfd9b52f51a906a76ae4b7fbb377",
+      "step": 20000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "smoke/weights/0000000.pt",
+      "sha256": "6c5da02694963d571cba46ba03acaade2ca63dcc0e18baba17b47056bb0311fc",
+      "step": 0
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "smoke/weights/0010000.pt",
+      "sha256": "9f177cda83f1d6d55501eac244a6e8b68e05774106037eb3941fe1e1a636f553",
+      "step": 10000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "smoke/weights/0016000.pt",
+      "sha256": "e09e6334ede19b06895fd6422b7f15c0521680903cb9deb89b514d211d7bbff5",
+      "step": 16000
+    },
+    {
+      "bytes": 28437,
+      "gamma": 0.995,
+      "path": "smoke/weights/0020000.pt",
+      "sha256": "4aff0c07ae4fa191da0a5c3b2c8253bfc2b927a7065e6fcb2d90f928dcb80c06",
+      "step": 20000
+    }
+  ]
+}

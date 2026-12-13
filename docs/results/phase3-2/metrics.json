@@ -1,0 +1,5644 @@
+{
+  "config": {
+    "algorithm": "double_dqn",
+    "batch": 64,
+    "capacity": 200000,
+    "clip_norm": 10.0,
+    "environments": 2,
+    "epsilon_basis": "target_tick_fraction",
+    "epsilon_decay": 500000,
+    "epsilon_final": 0.05,
+    "epsilon_initial": 1.0,
+    "exploration_mode": "action_hold",
+    "gamma": 0.995,
+    "hold_max": 12,
+    "hold_min": 1,
+    "inference_sync_updates": 1,
+    "learning_rate": 0.0003,
+    "target_every": 2000,
+    "update_every": 4,
+    "warmup": 10000
+  },
+  "evaluation_seed_pairs": {
+    "D": {
+      "final": {
+        "losses": 31,
+        "mean_difference": -13.25,
+        "median_difference": 0.0,
+        "ties": 2,
+        "wins": 31
+      },
+      "selected": {
+        "losses": 19,
+        "mean_difference": 1.109375,
+        "median_difference": 0.0,
+        "ties": 29,
+        "wins": 16
+      }
+    },
+    "E": {
+      "final": {
+        "losses": 60,
+        "mean_difference": -255.1875,
+        "median_difference": -296.5,
+        "ties": 1,
+        "wins": 3
+      },
+      "selected": {
+        "losses": 41,
+        "mean_difference": -157.28125,
+        "median_difference": -82.5,
+        "ties": 13,
+        "wins": 10
+      }
+    },
+    "F": {
+      "final": {
+        "losses": 64,
+        "mean_difference": -403.34375,
+        "median_difference": -371.0,
+        "ties": 0,
+        "wins": 0
+      },
+      "selected": {
+        "losses": 33,
+        "mean_difference": -63.625,
+        "median_difference": -1.0,
+        "ties": 30,
+        "wins": 1
+      }
+    }
+  },
+  "final_evaluation_count": 0,
+  "historical": {
+    "phase1": {
+      "noop": {
+        "action_ratios": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "collisions": {
+          "cactusLarge": 31,
+          "cactusSmall": 33,
+          "pterodactyl": 0,
+          "unknown": 0
+        },
+        "ducks": 0,
+        "episode_seconds_sum": 14.646829400095157,
+        "episodes": 64,
+        "iqr": 0.0,
+        "jumps": 0,
+        "limit_rate": 0,
+        "max": 41,
+        "maximum_speed_rate": 0,
+        "mean": 41,
+        "mean_reward": 2.04277004687501,
+        "mean_steps": 270.484375,
+        "mean_survival_s": 4.508072916666666,
+        "median": 41.0,
+        "min": 41,
+        "q1": 41.0,
+        "q3": 41.0,
+        "std": 0.0,
+        "steps_per_episode_second": 1181.894014542665
+      },
+      "random": {
+        "action_ratios": [
+          0.33637336035579574,
+          0.33637336035579574,
+          0.32725327928840847
+        ],
+        "collisions": {
+          "cactusLarge": 32,
+          "cactusSmall": 32,
+          "pterodactyl": 0,
+          "unknown": 0
+        },
+        "ducks": 1305,
+        "episode_seconds_sum": 16.063537500216626,
+        "episodes": 64,
+        "iqr": 1.0,
+        "jumps": 1171,
+        "limit_rate": 0,
+        "max": 56,
+        "maximum_speed_rate": 0,
+        "mean": 42.4375,
+        "mean_reward": 2.228515453125011,
+        "mean_steps": 277.546875,
+        "mean_survival_s": 4.62578125,
+        "median": 42.0,
+        "min": 41,
+        "q1": 41.0,
+        "q3": 42.0,
+        "std": 3.126309249548023,
+        "steps_per_episode_second": 1105.7962792915605
+      },
+      "random_hold": {
+        "action_ratios": [
+          0.34286769750382606,
+          0.32481925167555015,
+          0.3323130508206238
+        ],
+        "collisions": {
+          "cactusLarge": 32,
+          "cactusSmall": 32,
+          "pterodactyl": 0,
+          "unknown": 0
+        },
+        "ducks": 501,
+        "episode_seconds_sum": 15.73173710014089,
+        "episodes": 64,
+        "iqr": 8.0,
+        "jumps": 443,
+        "limit_rate": 0,
+        "max": 79,
+        "maximum_speed_rate": 0,
+        "mean": 45.25,
+        "mean_reward": 2.716488968750013,
+        "mean_steps": 296.078125,
+        "mean_survival_s": 4.934635416666667,
+        "median": 41.0,
+        "min": 41,
+        "q1": 41.0,
+        "q3": 49.0,
+        "std": 7.485435593988237,
+        "steps_per_episode_second": 1204.5077971605754
+      },
+      "rule_v1": {
+        "action_ratios": [
+          0.512396782899361,
+          0.4689154894059953,
+          0.01868772769464371
+        ],
+        "collisions": {
+          "cactusLarge": 40,
+          "cactusSmall": 22,
+          "pterodactyl": 2,
+          "unknown": 0
+        },
+        "ducks": 782,
+        "episode_seconds_sum": 340.99229939989164,
+        "episodes": 64,
+        "iqr": 924.5,
+        "jumps": 7713,
+        "limit_rate": 0,
+        "max": 4909,
+        "maximum_speed_rate": 0.765625,
+        "mean": 2230.546875,
+        "mean_reward": 258.9297211093873,
+        "mean_steps": 8736.515625,
+        "mean_survival_s": 145.60859375,
+        "median": 2004.5,
+        "min": 1108,
+        "q1": 1709.25,
+        "q3": 2633.75,
+        "std": 814.7031970939838,
+        "steps_per_episode_second": 1639.7349763734217
+      },
+      "rule_v2": {
+        "action_ratios": [
+          0.4888662361863899,
+          0.48803984665620065,
+          0.023093917157409445
+        ],
+        "collisions": {
+          "cactusLarge": 32,
+          "cactusSmall": 15,
+          "pterodactyl": 0,
+          "unknown": 0
+        },
+        "ducks": 1499,
+        "episode_seconds_sum": 523.2728010999854,
+        "episodes": 64,
+        "iqr": 2584.75,
+        "jumps": 12155,
+        "limit_rate": 0.265625,
+        "max": 5238,
+        "maximum_speed_rate": 0.984375,
+        "mean": 3676.6875,
+        "mean_reward": 407.3261215313055,
+        "mean_steps": 13197.46875,
+        "mean_survival_s": 219.9578125,
+        "median": 3494.0,
+        "min": 1464,
+        "q1": 2653.25,
+        "q3": 5238.0,
+        "std": 1223.4610271359832,
+        "steps_per_episode_second": 1614.1446645506217
+      }
+    },
+    "phase3": {
+      "DDQN-A": {
+        "auc_mean_score": 299.8675,
+        "auc_score_transitions": 299867500.0,
+        "drawdown": 0.9116719242902208,
+        "drawdown_from": 200000,
+        "drawdown_to": 600000,
+        "final_minus_selected": 0.0,
+        "final_validation_median": 475.5,
+        "late_development_median": 377.0,
+        "maximum_median": 487.5,
+        "retention": 1.0,
+        "selected_validation_median": 475.5
+      },
+      "DDQN-B": {
+        "auc_mean_score": 265.675,
+        "auc_score_transitions": 265675000.0,
+        "drawdown": 0.8235897435897436,
+        "drawdown_from": 200000,
+        "drawdown_to": 700000,
+        "final_minus_selected": -330.5,
+        "final_validation_median": 193.0,
+        "late_development_median": 190.0,
+        "maximum_median": 487.5,
+        "retention": 0.36867239732569246,
+        "selected_validation_median": 523.5
+      },
+      "DDQN-C": {
+        "auc_mean_score": 305.6075,
+        "auc_score_transitions": 305607500.0,
+        "drawdown": 0.7743026204564666,
+        "drawdown_from": 400000,
+        "drawdown_to": 800000,
+        "final_minus_selected": -142.5,
+        "final_validation_median": 389.0,
+        "late_development_median": 336.0,
+        "maximum_median": 591.5,
+        "retention": 0.7318908748824082,
+        "selected_validation_median": 531.5
+      },
+      "DQN-A": {
+        "auc_mean_score": 220.58625,
+        "auc_score_transitions": 220586250.0,
+        "drawdown": 0.9012925969447708,
+        "drawdown_from": 400000,
+        "drawdown_to": 900000,
+        "final_minus_selected": -160.5,
+        "final_validation_median": 248.5,
+        "late_development_median": 214.75,
+        "maximum_median": 425.5,
+        "retention": 0.6075794621026895,
+        "selected_validation_median": 409.0
+      },
+      "DQN-B": {
+        "auc_mean_score": 314.29375,
+        "auc_score_transitions": 314293750.0,
+        "drawdown": 0.7936117936117936,
+        "drawdown_from": 50000,
+        "drawdown_to": 100000,
+        "final_minus_selected": 0.0,
+        "final_validation_median": 496.0,
+        "late_development_median": 356.0,
+        "maximum_median": 487.5,
+        "retention": 1.0,
+        "selected_validation_median": 496.0
+      },
+      "DQN-C": {
+        "auc_mean_score": 251.5325,
+        "auc_score_transitions": 251532500.0,
+        "drawdown": 0.9174852652259332,
+        "drawdown_from": 300000,
+        "drawdown_to": 1000000,
+        "final_minus_selected": -502.5,
+        "final_validation_median": 49.0,
+        "late_development_median": 187.25,
+        "maximum_median": 509.0,
+        "retention": 0.08884859474161379,
+        "selected_validation_median": 551.5
+      }
+    },
+    "phase3-1": {
+      "DDQN-D": {
+        "auc_mean_score": 222.7825,
+        "auc_score_transitions": 222782500.0,
+        "drawdown": 0.8894849785407726,
+        "drawdown_from": 700000,
+        "drawdown_to": 900000,
+        "final_minus_selected": -294.0,
+        "final_validation_median": 192.0,
+        "late_development_median": 185.5,
+        "maximum_median": 466.0,
+        "retention": 0.3950617283950617,
+        "selected_validation_median": 486.0
+      },
+      "DDQN-E": {
+        "auc_mean_score": 249.685,
+        "auc_score_transitions": 249685000.0,
+        "drawdown": 0.911578947368421,
+        "drawdown_from": 300000,
+        "drawdown_to": 400000,
+        "final_minus_selected": -211.5,
+        "final_validation_median": 282.0,
+        "late_development_median": 318.25,
+        "maximum_median": 475.0,
+        "retention": 0.5714285714285714,
+        "selected_validation_median": 493.5
+      },
+      "DDQN-F": {
+        "auc_mean_score": 374.845,
+        "auc_score_transitions": 374845000.0,
+        "drawdown": 0.2702169625246548,
+        "drawdown_from": 300000,
+        "drawdown_to": 600000,
+        "final_minus_selected": -132.0,
+        "final_validation_median": 385.0,
+        "late_development_median": 390.75,
+        "maximum_median": 507.0,
+        "retention": 0.7446808510638298,
+        "selected_validation_median": 517.0
+      },
+      "DQN-D": {
+        "auc_mean_score": 221.83875,
+        "auc_score_transitions": 221838750.0,
+        "drawdown": 0.886411889596603,
+        "drawdown_from": 300000,
+        "drawdown_to": 1000000,
+        "final_minus_selected": -408.5,
+        "final_validation_median": 78.5,
+        "late_development_median": 199.5,
+        "maximum_median": 471.0,
+        "retention": 0.16119096509240247,
+        "selected_validation_median": 487.0
+      },
+      "DQN-E": {
+        "auc_mean_score": 330.275,
+        "auc_score_transitions": 330275000.0,
+        "drawdown": 0.5757894736842105,
+        "drawdown_from": 300000,
+        "drawdown_to": 900000,
+        "final_minus_selected": 2.0,
+        "final_validation_median": 497.0,
+        "late_development_median": 399.5,
+        "maximum_median": 475.0,
+        "retention": 1.004040404040404,
+        "selected_validation_median": 495.0
+      },
+      "DQN-F": {
+        "auc_mean_score": 347.17625,
+        "auc_score_transitions": 347176250.0,
+        "drawdown": 0.6319514661274014,
+        "drawdown_from": 100000,
+        "drawdown_to": 800000,
+        "final_minus_selected": -193.5,
+        "final_validation_median": 303.5,
+        "late_development_median": 323.75,
+        "maximum_median": 494.5,
+        "retention": 0.6106639839034205,
+        "selected_validation_median": 497.0
+      },
+      "HDDQN-D": {
+        "auc_mean_score": 370.56375,
+        "auc_score_transitions": 370563750.0,
+        "drawdown": 0.48615384615384616,
+        "drawdown_from": 700000,
+        "drawdown_to": 900000,
+        "final_minus_selected": -76.5,
+        "final_validation_median": 482.0,
+        "late_development_median": 402.0,
+        "maximum_median": 487.5,
+        "retention": 0.8630259623992838,
+        "selected_validation_median": 558.5
+      },
+      "HDDQN-E": {
+        "auc_mean_score": 331.3,
+        "auc_score_transitions": 331300000.0,
+        "drawdown": 0.8223844282238443,
+        "drawdown_from": 300000,
+        "drawdown_to": 900000,
+        "final_minus_selected": -285.5,
+        "final_validation_median": 375.5,
+        "late_development_median": 428.5,
+        "maximum_median": 616.5,
+        "retention": 0.5680786686838124,
+        "selected_validation_median": 661.0
+      },
+      "HDDQN-F": {
+        "auc_mean_score": 327.75,
+        "auc_score_transitions": 327750000.0,
+        "drawdown": 0.8761804826862539,
+        "drawdown_from": 800000,
+        "drawdown_to": 900000,
+        "final_minus_selected": 0.0,
+        "final_validation_median": 576.5,
+        "late_development_median": 474.5,
+        "maximum_median": 509.5,
+        "retention": 1.0,
+        "selected_validation_median": 576.5
+      }
+    }
+  },
+  "runs": {
+    "G995-D": {
+      "attainment": {
+        "100": 200000,
+        "1000": null,
+        "200": 200000,
+        "500": 900000,
+        "first_pass_50_pct": 100000
+      },
+      "decision": {
+        "development_candidates": [
+          0,
+          100000,
+          500000,
+          900000,
+          1000000
+        ],
+        "end_sha256": "05a085ec76a1c1b667256ac819e39e717e30f33fbd44beaea6438a751cb32c3e",
+        "end_step": 1000000,
+        "selected_sha256": "1c9134529136d9de7e82d7ffff99965e602cd1324723aff3d271b07a5a253b68",
+        "selected_step": 900000
+      },
+      "runtime": {
+        "progress": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 775.7839509000041,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "resources": {
+          "available_mib": {
+            "max": 5902.87109375,
+            "median": 4621.01171875,
+            "min": 4181.01953125
+          },
+          "system_cpu_pct": {
+            "max": 43.1,
+            "median": 15.4,
+            "min": 8.4
+          },
+          "tree_rss_mib": {
+            "max": 1905.66015625,
+            "median": 1673.3828125,
+            "min": 909.34375
+          }
+        },
+        "samples": 765
+      },
+      "splits": {
+        "development32": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 24,
+                "cactusSmall": 8,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 9.692612999999255,
+              "episodes": 32,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 32,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0497477500000105,
+              "mean_steps": 270.75,
+              "mean_survival_s": 4.5125,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 893.8766047917796
+            },
+            "weights_sha256": "5d2e314c443e2c20b23b7bd0fd699a8c97693fc6bdea9f697da3db8d2bae8e56"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.5164727093919029,
+                0.3612932306179315,
+                0.12223405999016555
+              ],
+              "bird_band_rate": 0.03125,
+              "collisions": {
+                "cactusLarge": 25,
+                "cactusSmall": 7,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 442,
+              "episode_seconds_sum": 19.86462439998286,
+              "episodes": 32,
+              "first_pass_rate": 0.9375,
+              "iqr": 84.0,
+              "jumps": 367,
+              "limit_rate": 0,
+              "max": 494,
+              "maximum_speed_rate": 0,
+              "mean": 124.90625,
+              "mean_reward": 15.226297156250117,
+              "mean_steps": 762.625,
+              "mean_survival_s": 12.710416666666667,
+              "median": 91.5,
+              "min": 42,
+              "q1": 63.75,
+              "q3": 147.75,
+              "second_pass_rate": 0.84375,
+              "std": 95.95844509726005,
+              "steps_per_episode_second": 1228.515551495706
+            },
+            "weights_sha256": "aae95ec7263536c2186749f03f809f8e43701a99599d52e797c58269b9192e1b"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.10806907633789639,
+                0.2559851921160222,
+                0.6359457315460814
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 32,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 2397,
+              "episode_seconds_sum": 36.181331499996304,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 114.25,
+              "jumps": 2696,
+              "limit_rate": 0,
+              "max": 422,
+              "maximum_speed_rate": 0,
+              "mean": 261.375,
+              "mean_reward": 36.15799196875036,
+              "mean_steps": 1536.34375,
+              "mean_survival_s": 25.605729166666666,
+              "median": 275.0,
+              "min": 165,
+              "q1": 197.25,
+              "q3": 311.5,
+              "second_pass_rate": 1.0,
+              "std": 67.07085805325589,
+              "steps_per_episode_second": 1358.7946590634738
+            },
+            "weights_sha256": "33b38fa14cd2ccc7aa476f50fd60dba7425dc540582f8d0393976bd69759be84"
+          },
+          {
+            "step": 900000,
+            "summary": {
+              "action_ratios": [
+                0.10933771844973238,
+                0.6263730358332796,
+                0.26428924571698803
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 2,
+                "cactusSmall": 1,
+                "pterodactyl": 29,
+                "unknown": 0
+              },
+              "ducks": 3802,
+              "episode_seconds_sum": 66.52541119998205,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 85.0,
+              "jumps": 4177,
+              "limit_rate": 0,
+              "max": 910,
+              "maximum_speed_rate": 0,
+              "mean": 543.6875,
+              "mean_reward": 74.87877568750096,
+              "mean_steps": 2907.5625,
+              "mean_survival_s": 48.459375,
+              "median": 519.5,
+              "min": 458,
+              "q1": 478.75,
+              "q3": 563.75,
+              "second_pass_rate": 1.0,
+              "std": 97.93988857556225,
+              "steps_per_episode_second": 1398.5933844182705
+            },
+            "weights_sha256": "1c9134529136d9de7e82d7ffff99965e602cd1324723aff3d271b07a5a253b68"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.5996451508109054,
+                0.2511182747332384,
+                0.14923657445585625
+              ],
+              "bird_band_rate": 0.75,
+              "collisions": {
+                "cactusLarge": 3,
+                "cactusSmall": 6,
+                "pterodactyl": 23,
+                "unknown": 0
+              },
+              "ducks": 1518,
+              "episode_seconds_sum": 57.89007959995797,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 75.25,
+              "jumps": 1902,
+              "limit_rate": 0,
+              "max": 949,
+              "maximum_speed_rate": 0,
+              "mean": 467.28125,
+              "mean_reward": 63.69208275000077,
+              "mean_steps": 2501.0625,
+              "mean_survival_s": 41.684375,
+              "median": 488.5,
+              "min": 59,
+              "q1": 461.75,
+              "q3": 537.0,
+              "second_pass_rate": 1.0,
+              "std": 221.65626314619553,
+              "steps_per_episode_second": 1382.5166687118895
+            },
+            "weights_sha256": "05a085ec76a1c1b667256ac819e39e717e30f33fbd44beaea6438a751cb32c3e"
+          }
+        ],
+        "development8": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 2.8589828000040143,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 8,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 757.2623381983831
+            },
+            "weights_sha256": "5d2e314c443e2c20b23b7bd0fd699a8c97693fc6bdea9f697da3db8d2bae8e56"
+          },
+          {
+            "step": 10000,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 2.323798399993393,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 8,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 931.6642958382945
+            },
+            "weights_sha256": "a4f8b7a62ee3be0dbb2a94c76ecc76359a20457d7e033b0f078de31d0651f020"
+          },
+          {
+            "step": 25000,
+            "summary": {
+              "action_ratios": [
+                0.24479568234387047,
+                0.42868157286044717,
+                0.32652274479568233
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 4,
+                "cactusSmall": 4,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 95,
+              "episode_seconds_sum": 2.967300200005411,
+              "episodes": 8,
+              "first_pass_rate": 0.375,
+              "iqr": 20.25,
+              "jumps": 110,
+              "limit_rate": 0,
+              "max": 67,
+              "maximum_speed_rate": 0,
+              "mean": 49.75,
+              "mean_reward": 3.459003875000016,
+              "mean_steps": 324.25,
+              "mean_survival_s": 5.404166666666667,
+              "median": 41.5,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 61.25,
+              "second_pass_rate": 0.375,
+              "std": 11.961246948852304,
+              "steps_per_episode_second": 874.1953375648576
+            },
+            "weights_sha256": "09357b7032f5242d0a5bdbe6855f2ba013d7aab644ac600ae2812d13e1aedebd"
+          },
+          {
+            "step": 50000,
+            "summary": {
+              "action_ratios": [
+                0.4077196095829636,
+                0.3646850044365572,
+                0.22759538598047915
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 2,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 59,
+              "episode_seconds_sum": 2.442463699982909,
+              "episodes": 8,
+              "first_pass_rate": 0.125,
+              "iqr": 1.0,
+              "jumps": 41,
+              "limit_rate": 0,
+              "max": 50,
+              "maximum_speed_rate": 0,
+              "mean": 43.25,
+              "mean_reward": 2.338892750000012,
+              "mean_steps": 281.75,
+              "mean_survival_s": 4.695833333333334,
+              "median": 42.0,
+              "min": 42,
+              "q1": 42.0,
+              "q3": 43.0,
+              "second_pass_rate": 0.0,
+              "std": 2.7645717829090897,
+              "steps_per_episode_second": 922.83868948217
+            },
+            "weights_sha256": "ee0c982a4b64e1173e3034fcf87fbbee8a2c29095b870c4c3610f3234c2d3e3b"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.5921612541993281,
+                0.29608062709966404,
+                0.11175811870100784
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 61,
+              "episode_seconds_sum": 4.04838789999485,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 32.75,
+              "jumps": 60,
+              "limit_rate": 0,
+              "max": 153,
+              "maximum_speed_rate": 0,
+              "mean": 88.125,
+              "mean_reward": 9.664115250000052,
+              "mean_steps": 558.125,
+              "mean_survival_s": 9.302083333333334,
+              "median": 74.5,
+              "min": 52,
+              "q1": 63.75,
+              "q3": 96.5,
+              "second_pass_rate": 0.875,
+              "std": 38.96312359141654,
+              "steps_per_episode_second": 1102.9081477112604
+            },
+            "weights_sha256": "aae95ec7263536c2186749f03f809f8e43701a99599d52e797c58269b9192e1b"
+          },
+          {
+            "step": 200000,
+            "summary": {
+              "action_ratios": [
+                0.3077214231642695,
+                0.4229750189250568,
+                0.26930355791067373
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 8,
+                "unknown": 0
+              },
+              "ducks": 1098,
+              "episode_seconds_sum": 22.436414299998432,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 14.75,
+              "jumps": 973,
+              "limit_rate": 0,
+              "max": 520,
+              "maximum_speed_rate": 0,
+              "mean": 483.5,
+              "mean_reward": 67.1565523750009,
+              "mean_steps": 2642.0,
+              "mean_survival_s": 44.03333333333333,
+              "median": 473.0,
+              "min": 467,
+              "q1": 471.5,
+              "q3": 486.25,
+              "second_pass_rate": 1.0,
+              "std": 21.77154105707724,
+              "steps_per_episode_second": 942.0400121601194
+            },
+            "weights_sha256": "b2f09d66efdad461deec06ef4f68f4ca0beb1924abb451ba735f87abb1f88589"
+          },
+          {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.39052321916368987,
+                0.2723261189325489,
+                0.3371506619037613
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 310,
+              "episode_seconds_sum": 9.245269300001382,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 27.25,
+              "jumps": 193,
+              "limit_rate": 0,
+              "max": 236,
+              "maximum_speed_rate": 0,
+              "mean": 196.25,
+              "mean_reward": 26.622169000000202,
+              "mean_steps": 1189.75,
+              "mean_survival_s": 19.829166666666666,
+              "median": 185.5,
+              "min": 172,
+              "q1": 180.0,
+              "q3": 207.25,
+              "second_pass_rate": 1.0,
+              "std": 25.44321408268112,
+              "steps_per_episode_second": 1029.4994868346969
+            },
+            "weights_sha256": "01cc6a3a813dcb8baf7c1b8f8d0e7f6ee64b730ee9e9dee4c379f08a31b4b4a9"
+          },
+          {
+            "step": 400000,
+            "summary": {
+              "action_ratios": [
+                0.47965809155913536,
+                0.3692775540396154,
+                0.15106435440124927
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 132,
+              "episode_seconds_sum": 10.55612139999721,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 74.0,
+              "jumps": 315,
+              "limit_rate": 0,
+              "max": 345,
+              "maximum_speed_rate": 0,
+              "mean": 258,
+              "mean_reward": 35.71477100000035,
+              "mean_steps": 1520.875,
+              "mean_survival_s": 25.347916666666666,
+              "median": 279.5,
+              "min": 172,
+              "q1": 214.75,
+              "q3": 288.75,
+              "second_pass_rate": 1.0,
+              "std": 59.165627086775885,
+              "steps_per_episode_second": 1152.6013711819585
+            },
+            "weights_sha256": "41e35ead1d82dbc296fb2630128b0fc65960e1e6c7a92b97674acda0dd7737d0"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.11351351351351352,
+                0.26349060925332113,
+                0.6229958772331654
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 544,
+              "episode_seconds_sum": 8.295751099998597,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 112.0,
+              "jumps": 620,
+              "limit_rate": 0,
+              "max": 317,
+              "maximum_speed_rate": 0,
+              "mean": 229.125,
+              "mean_reward": 31.42733200000028,
+              "mean_steps": 1364.375,
+              "mean_survival_s": 22.739583333333332,
+              "median": 197.0,
+              "min": 172,
+              "q1": 179.25,
+              "q3": 291.25,
+              "second_pass_rate": 1.0,
+              "std": 63.46526046361336,
+              "steps_per_episode_second": 1315.7337856968545
+            },
+            "weights_sha256": "33b38fa14cd2ccc7aa476f50fd60dba7425dc540582f8d0393976bd69759be84"
+          },
+          {
+            "step": 600000,
+            "summary": {
+              "action_ratios": [
+                0.11812032387004202,
+                0.2414676642410577,
+                0.6404120118889003
+              ],
+              "bird_band_rate": 0.625,
+              "collisions": {
+                "cactusLarge": 3,
+                "cactusSmall": 0,
+                "pterodactyl": 5,
+                "unknown": 0
+              },
+              "ducks": 1212,
+              "episode_seconds_sum": 13.925887399986095,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 64.5,
+              "jumps": 524,
+              "limit_rate": 0,
+              "max": 517,
+              "maximum_speed_rate": 0,
+              "mean": 441.125,
+              "mean_reward": 61.40669487500081,
+              "mean_steps": 2439.25,
+              "mean_survival_s": 40.65416666666667,
+              "median": 468.5,
+              "min": 317,
+              "q1": 410.25,
+              "q3": 474.75,
+              "second_pass_rate": 1.0,
+              "std": 63.5057646427247,
+              "steps_per_episode_second": 1401.275153209948
+            },
+            "weights_sha256": "6681369c4d844cd2dd278eebee311e368885d30c32509239af26bc8fadca5461"
+          },
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.4034709439915856,
+                0.15971601367341573,
+                0.4368130423349987
+              ],
+              "bird_band_rate": 0.125,
+              "collisions": {
+                "cactusLarge": 4,
+                "cactusSmall": 3,
+                "pterodactyl": 1,
+                "unknown": 0
+              },
+              "ducks": 547,
+              "episode_seconds_sum": 14.351295700005721,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 41.75,
+              "jumps": 501,
+              "limit_rate": 0,
+              "max": 470,
+              "maximum_speed_rate": 0,
+              "mean": 427.125,
+              "mean_reward": 59.601253750000794,
+              "mean_steps": 2376.875,
+              "mean_survival_s": 39.614583333333336,
+              "median": 423.0,
+              "min": 390,
+              "q1": 406.75,
+              "q3": 448.5,
+              "second_pass_rate": 1.0,
+              "std": 27.078919054180453,
+              "steps_per_episode_second": 1324.967473145468
+            },
+            "weights_sha256": "0c3d0772e86c48800505a9736f24c75af20c64025106732d184666a7171c25bb"
+          },
+          {
+            "step": 800000,
+            "summary": {
+              "action_ratios": [
+                0.19452564443263354,
+                0.22012578616352202,
+                0.5853485694038445
+              ],
+              "bird_band_rate": 0.375,
+              "collisions": {
+                "cactusLarge": 4,
+                "cactusSmall": 1,
+                "pterodactyl": 3,
+                "unknown": 0
+              },
+              "ducks": 260,
+              "episode_seconds_sum": 8.34283900000446,
+              "episodes": 8,
+              "first_pass_rate": 0.625,
+              "iqr": 428.75,
+              "jumps": 319,
+              "limit_rate": 0,
+              "max": 517,
+              "maximum_speed_rate": 0,
+              "mean": 251.375,
+              "mean_reward": 33.253248875000416,
+              "mean_steps": 1411.125,
+              "mean_survival_s": 23.51875,
+              "median": 212.5,
+              "min": 42,
+              "q1": 42.0,
+              "q3": 470.75,
+              "second_pass_rate": 0.625,
+              "std": 218.111332973389,
+              "steps_per_episode_second": 1353.136504251606
+            },
+            "weights_sha256": "aab7d9e8fce051b91d49944775268a7f9ace33d1f316baa44e2d1ef57f81ab8d"
+          },
+          {
+            "step": 900000,
+            "summary": {
+              "action_ratios": [
+                0.10938305550781921,
+                0.6075786217563155,
+                0.28303832273586527
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 0,
+                "pterodactyl": 7,
+                "unknown": 0
+              },
+              "ducks": 979,
+              "episode_seconds_sum": 16.72645919999195,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 89.25,
+              "jumps": 1060,
+              "limit_rate": 0,
+              "max": 760,
+              "maximum_speed_rate": 0,
+              "mean": 544.25,
+              "mean_reward": 74.93787875000098,
+              "mean_steps": 2909.5,
+              "mean_survival_s": 48.49166666666667,
+              "median": 501.5,
+              "min": 472,
+              "q1": 472.75,
+              "q3": 562.0,
+              "second_pass_rate": 1.0,
+              "std": 103.36861916738285,
+              "steps_per_episode_second": 1391.5676785922033
+            },
+            "weights_sha256": "1c9134529136d9de7e82d7ffff99965e602cd1324723aff3d271b07a5a253b68"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.5894102129263237,
+                0.2671942717166007,
+                0.14339551535707556
+              ],
+              "bird_band_rate": 0.625,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 3,
+                "pterodactyl": 5,
+                "unknown": 0
+              },
+              "ducks": 283,
+              "episode_seconds_sum": 11.230754900010652,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 414.5,
+              "jumps": 389,
+              "limit_rate": 0,
+              "max": 648,
+              "maximum_speed_rate": 0,
+              "mean": 364.375,
+              "mean_reward": 49.35349100000062,
+              "mean_steps": 1990.125,
+              "mean_survival_s": 33.16875,
+              "median": 479.5,
+              "min": 62,
+              "q1": 106.75,
+              "q3": 521.25,
+              "second_pass_rate": 1.0,
+              "std": 237.73871461874154,
+              "steps_per_episode_second": 1417.6250965983506
+            },
+            "weights_sha256": "05a085ec76a1c1b667256ac819e39e717e30f33fbd44beaea6438a751cb32c3e"
+          }
+        ],
+        "validation64": [
+          {
+            "step": 900000,
+            "summary": {
+              "action_ratios": [
+                0.10305700240983333,
+                0.6300223806324171,
+                0.2669206169577496
+              ],
+              "bird_band_rate": 0.984375,
+              "collisions": {
+                "cactusLarge": 11,
+                "cactusSmall": 2,
+                "pterodactyl": 51,
+                "unknown": 0
+              },
+              "ducks": 8422,
+              "episode_seconds_sum": 161.86813079997955,
+              "episodes": 64,
+              "first_pass_rate": 1.0,
+              "iqr": 184.75,
+              "jumps": 9211,
+              "limit_rate": 0,
+              "max": 903,
+              "maximum_speed_rate": 0,
+              "mean": 587.15625,
+              "mean_reward": 80.319782781251,
+              "mean_steps": 3092.796875,
+              "mean_survival_s": 51.54661458333333,
+              "median": 556.0,
+              "min": 182,
+              "q1": 493.75,
+              "q3": 678.5,
+              "second_pass_rate": 1.0,
+              "std": 127.55455959942465,
+              "steps_per_episode_second": 1222.8410807102803
+            },
+            "weights_sha256": "1c9134529136d9de7e82d7ffff99965e602cd1324723aff3d271b07a5a253b68"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.5982030214343809,
+                0.2474527860852636,
+                0.15434419248035555
+              ],
+              "bird_band_rate": 0.734375,
+              "collisions": {
+                "cactusLarge": 4,
+                "cactusSmall": 17,
+                "pterodactyl": 43,
+                "unknown": 0
+              },
+              "ducks": 2897,
+              "episode_seconds_sum": 146.61949830003869,
+              "episodes": 64,
+              "first_pass_rate": 0.921875,
+              "iqr": 283.75,
+              "jumps": 3556,
+              "limit_rate": 0,
+              "max": 923,
+              "maximum_speed_rate": 0,
+              "mean": 458.125,
+              "mean_reward": 62.10160582812576,
+              "mean_steps": 2439.859375,
+              "mean_survival_s": 40.66432291666667,
+              "median": 499.0,
+              "min": 43,
+              "q1": 340.25,
+              "q3": 624.0,
+              "second_pass_rate": 0.90625,
+              "std": 242.61979531638607,
+              "steps_per_episode_second": 1065.0084184605262
+            },
+            "weights_sha256": "05a085ec76a1c1b667256ac819e39e717e30f33fbd44beaea6438a751cb32c3e"
+          }
+        ]
+      },
+      "stability": {
+        "auc_mean_score": 306.735,
+        "auc_score_transitions": 306735000.0,
+        "drawdown": 0.6078224101479915,
+        "drawdown_from": 200000,
+        "drawdown_to": 300000,
+        "final_minus_selected": -57.0,
+        "final_validation_median": 499.0,
+        "late_development_median": 445.75,
+        "maximum_median": 501.5,
+        "retention": 0.8974820143884892,
+        "selected_validation_median": 556.0
+      }
+    },
+    "G995-E": {
+      "attainment": {
+        "100": 200000,
+        "1000": null,
+        "200": 200000,
+        "500": null,
+        "first_pass_50_pct": 100000
+      },
+      "decision": {
+        "development_candidates": [
+          0,
+          100000,
+          500000,
+          700000,
+          1000000
+        ],
+        "end_sha256": "fcafb91e57ee794edd983bcc1ec0f91919e47ff22577292e58297bd52f909891",
+        "end_step": 1000000,
+        "selected_sha256": "fca6a683bb4174dfd69f16b957176cd2d01b978115934ccc71ad22bdd21210ef",
+        "selected_step": 700000
+      },
+      "runtime": {
+        "progress": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 787.0233977000025,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "resources": {
+          "available_mib": {
+            "max": 4800.1484375,
+            "median": 4640.23828125,
+            "min": 4283.6328125
+          },
+          "system_cpu_pct": {
+            "max": 45.9,
+            "median": 16.1,
+            "min": 11.1
+          },
+          "tree_rss_mib": {
+            "max": 1900.8671875,
+            "median": 1654.3125,
+            "min": 1473.33984375
+          }
+        },
+        "samples": 775
+      },
+      "splits": {
+        "development32": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 24,
+                "cactusSmall": 8,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 10.052194900003087,
+              "episodes": 32,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0497477500000105,
+              "mean_steps": 270.75,
+              "mean_survival_s": 4.5125,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 861.9013147066357
+            },
+            "weights_sha256": "c7edc993176a72e147a53da142d41acb909a3d936e7af01508b6e5a47855232f"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.25395113257984336,
+                0.1921868405008676,
+                0.553862026919289
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 19,
+                "cactusSmall": 13,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 1200,
+              "episode_seconds_sum": 21.24780349998764,
+              "episodes": 32,
+              "first_pass_rate": 0.875,
+              "iqr": 88.25,
+              "jumps": 566,
+              "limit_rate": 0,
+              "max": 216,
+              "maximum_speed_rate": 0,
+              "mean": 106.53125,
+              "mean_reward": 12.572018687500078,
+              "mean_steps": 666.34375,
+              "mean_survival_s": 11.105729166666666,
+              "median": 89.5,
+              "min": 42,
+              "q1": 58.5,
+              "q3": 146.75,
+              "second_pass_rate": 0.75,
+              "std": 55.30909297872306,
+              "steps_per_episode_second": 1003.5390246343536
+            },
+            "weights_sha256": "fa30f7c9e42d56a648495edb580c797d77971ab768022c0363f9d326f1d659ee"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.2473239161249328,
+                0.5264675692849113,
+                0.22620851459015592
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 32,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 1352,
+              "episode_seconds_sum": 36.552197000026354,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 40.0,
+              "jumps": 2049,
+              "limit_rate": 0,
+              "max": 391,
+              "maximum_speed_rate": 0,
+              "mean": 213.34375,
+              "mean_reward": 29.086956593750248,
+              "mean_steps": 1278.6875,
+              "mean_survival_s": 21.311458333333334,
+              "median": 192.5,
+              "min": 104,
+              "q1": 182.0,
+              "q3": 222.0,
+              "second_pass_rate": 1.0,
+              "std": 61.433735281563024,
+              "steps_per_episode_second": 1119.4402350143412
+            },
+            "weights_sha256": "84aca226c0c4a05305ed348b960e97f6644c1063213e01fcf49a2bbd42852349"
+          },
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.46074819407188095,
+                0.17030820431196644,
+                0.36894360161615264
+              ],
+              "bird_band_rate": 0.96875,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 7,
+                "pterodactyl": 24,
+                "unknown": 0
+              },
+              "ducks": 2957,
+              "episode_seconds_sum": 84.40597839999828,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 58.75,
+              "jumps": 5444,
+              "limit_rate": 0,
+              "max": 878,
+              "maximum_speed_rate": 0,
+              "mean": 521.0625,
+              "mean_reward": 71.97438293750093,
+              "mean_steps": 2807.59375,
+              "mean_survival_s": 46.79322916666667,
+              "median": 497.0,
+              "min": 426,
+              "q1": 476.75,
+              "q3": 535.5,
+              "second_pass_rate": 1.0,
+              "std": 85.68394192160983,
+              "steps_per_episode_second": 1064.415124414953
+            },
+            "weights_sha256": "fca6a683bb4174dfd69f16b957176cd2d01b978115934ccc71ad22bdd21210ef"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.1099700816689577,
+                0.745613325786367,
+                0.14441659254467534
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 31,
+                "cactusSmall": 1,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 221,
+              "episode_seconds_sum": 16.43716529999074,
+              "episodes": 32,
+              "first_pass_rate": 0.53125,
+              "iqr": 31.5,
+              "jumps": 366,
+              "limit_rate": 0,
+              "max": 121,
+              "maximum_speed_rate": 0,
+              "mean": 60.125,
+              "mean_reward": 5.105763406250025,
+              "mean_steps": 386.46875,
+              "mean_survival_s": 6.441145833333334,
+              "median": 51.0,
+              "min": 42,
+              "q1": 42.0,
+              "q3": 73.5,
+              "second_pass_rate": 0.46875,
+              "std": 22.539928728742115,
+              "steps_per_episode_second": 752.3803389631282
+            },
+            "weights_sha256": "fcafb91e57ee794edd983bcc1ec0f91919e47ff22577292e58297bd52f909891"
+          }
+        ],
+        "development8": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 2.435930100007681,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 888.7775556421644
+            },
+            "weights_sha256": "c7edc993176a72e147a53da142d41acb909a3d936e7af01508b6e5a47855232f"
+          },
+          {
+            "step": 10000,
+            "summary": {
+              "action_ratios": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 2.4831903999947826,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 871.8622623559389
+            },
+            "weights_sha256": "189acff41c81b868a1edfa54fd372b51543611816930f749cf0f0457f5e2bf5d"
+          },
+          {
+            "step": 25000,
+            "summary": {
+              "action_ratios": [
+                0.9187066974595843,
+                0.0,
+                0.08129330254041571
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 159,
+              "episode_seconds_sum": 3.0111875999864424,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 718.9854262184621
+            },
+            "weights_sha256": "08f8f103a52251069eb96e68dd8936387ab0496c418fd180c8567ed9ff4e9dd3"
+          },
+          {
+            "step": 50000,
+            "summary": {
+              "action_ratios": [
+                0.13501238645747315,
+                0.054500412881915775,
+                0.8104872006606111
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 3,
+                "cactusSmall": 5,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 130,
+              "episode_seconds_sum": 2.9572388000015053,
+              "episodes": 8,
+              "first_pass_rate": 0.25,
+              "iqr": 5.25,
+              "jumps": 31,
+              "limit_rate": 0,
+              "max": 61,
+              "maximum_speed_rate": 0,
+              "mean": 46.625,
+              "mean_reward": 2.892164375000014,
+              "mean_steps": 302.75,
+              "mean_survival_s": 5.045833333333333,
+              "median": 42.0,
+              "min": 41,
+              "q1": 42.0,
+              "q3": 47.25,
+              "second_pass_rate": 0.25,
+              "std": 8.584662402880417,
+              "steps_per_episode_second": 819.0072441896701
+            },
+            "weights_sha256": "61b523dc20e7993a99b948b2c8eb274e4ed8545241a8a7af34ccf54a924e9c06"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.25384758019655107,
+                0.21657704431670685,
+                0.529575375486742
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 326,
+              "episode_seconds_sum": 6.171735699987039,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 51.25,
+              "jumps": 147,
+              "limit_rate": 0,
+              "max": 190,
+              "maximum_speed_rate": 0,
+              "mean": 107.5,
+              "mean_reward": 12.76920550000008,
+              "mean_steps": 674.125,
+              "mean_survival_s": 11.235416666666667,
+              "median": 88.5,
+              "min": 54,
+              "q1": 73.75,
+              "q3": 125.0,
+              "second_pass_rate": 0.875,
+              "std": 52.56288750494157,
+              "steps_per_episode_second": 873.8222539262862
+            },
+            "weights_sha256": "fa30f7c9e42d56a648495edb580c797d77971ab768022c0363f9d326f1d659ee"
+          },
+          {
+            "step": 200000,
+            "summary": {
+              "action_ratios": [
+                0.15191327446334985,
+                0.4213511379137052,
+                0.42673558762294495
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 707,
+              "episode_seconds_sum": 13.922461900008784,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 75.5,
+              "jumps": 482,
+              "limit_rate": 0,
+              "max": 349,
+              "maximum_speed_rate": 0,
+              "mean": 299.25,
+              "mean_reward": 41.77836525000045,
+              "mean_steps": 1741.125,
+              "mean_survival_s": 29.01875,
+              "median": 300.0,
+              "min": 243,
+              "q1": 262.25,
+              "q3": 337.75,
+              "second_pass_rate": 1.0,
+              "std": 43.407537199365336,
+              "steps_per_episode_second": 1000.4696080361485
+            },
+            "weights_sha256": "9a6a2ef0ec2aceb50ee1d71aca420a1eb2af4329c0bb6013a00643081dd317df"
+          },
+          {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.29478114478114475,
+                0.29099326599326597,
+                0.4142255892255892
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 619,
+              "episode_seconds_sum": 11.084478299992043,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 75.25,
+              "jumps": 562,
+              "limit_rate": 0,
+              "max": 296,
+              "maximum_speed_rate": 0,
+              "mean": 250.625,
+              "mean_reward": 34.713226125000325,
+              "mean_steps": 1485.0,
+              "mean_survival_s": 24.75,
+              "median": 273.0,
+              "min": 172,
+              "q1": 211.25,
+              "q3": 286.5,
+              "second_pass_rate": 1.0,
+              "std": 47.64133109571382,
+              "steps_per_episode_second": 1071.7689798723795
+            },
+            "weights_sha256": "e26f8d05979c1946a6d901c6bd26948e025adaf9675fde95b2ea9cafd5dfe6ae"
+          },
+          {
+            "step": 400000,
+            "summary": {
+              "action_ratios": [
+                0.24634029277657787,
+                0.5652747780177586,
+                0.18838492920566355
+              ],
+              "bird_band_rate": 0.25,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 0,
+                "pterodactyl": 2,
+                "unknown": 0
+              },
+              "ducks": 370,
+              "episode_seconds_sum": 14.962529900003574,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 107.5,
+              "jumps": 760,
+              "limit_rate": 0,
+              "max": 521,
+              "maximum_speed_rate": 0,
+              "mean": 369.25,
+              "mean_reward": 51.423067875000626,
+              "mean_steps": 2083.5,
+              "mean_survival_s": 34.725,
+              "median": 361.5,
+              "min": 192,
+              "q1": 319.0,
+              "q3": 426.5,
+              "second_pass_rate": 1.0,
+              "std": 100.92819229531459,
+              "steps_per_episode_second": 1113.9827363015675
+            },
+            "weights_sha256": "5ae218f84a087db7c9a7b17cd9401957a3e3e5b063dd08d74d1bf3ab0e230219"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.2588001983143282,
+                0.5147248388696083,
+                0.22647496281606347
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 298,
+              "episode_seconds_sum": 8.94695650000358,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 17.75,
+              "jumps": 509,
+              "limit_rate": 0,
+              "max": 372,
+              "maximum_speed_rate": 0,
+              "mean": 210.125,
+              "mean_reward": 28.595787125000243,
+              "mean_steps": 1260.625,
+              "mean_survival_s": 21.010416666666668,
+              "median": 190.0,
+              "min": 172,
+              "q1": 180.75,
+              "q3": 198.5,
+              "second_pass_rate": 1.0,
+              "std": 66.12420671951925,
+              "steps_per_episode_second": 1127.1989530737033
+            },
+            "weights_sha256": "84aca226c0c4a05305ed348b960e97f6644c1063213e01fcf49a2bbd42852349"
+          },
+          {
+            "step": 600000,
+            "summary": {
+              "action_ratios": [
+                0.14883000688231246,
+                0.4104725854553797,
+                0.44069740766230786
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 413,
+              "episode_seconds_sum": 14.31518209999922,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 36.0,
+              "jumps": 423,
+              "limit_rate": 0,
+              "max": 427,
+              "maximum_speed_rate": 0,
+              "mean": 386.625,
+              "mean_reward": 54.033253875000696,
+              "mean_steps": 2179.5,
+              "mean_survival_s": 36.325,
+              "median": 397.5,
+              "min": 293,
+              "q1": 378.0,
+              "q3": 414.0,
+              "second_pass_rate": 1.0,
+              "std": 43.38840365153541,
+              "steps_per_episode_second": 1218.0075585626641
+            },
+            "weights_sha256": "15eb5781412e2f1115485db9323fb0132b0c65810a5ec9520b67e639ed5bd91a"
+          },
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.4635869046482772,
+                0.15581750501097644,
+                0.3805955903407464
+              ],
+              "bird_band_rate": 0.875,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 2,
+                "pterodactyl": 6,
+                "unknown": 0
+              },
+              "ducks": 665,
+              "episode_seconds_sum": 17.604230099983397,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 19.25,
+              "jumps": 1232,
+              "limit_rate": 0,
+              "max": 512,
+              "maximum_speed_rate": 0,
+              "mean": 478.5,
+              "mean_reward": 66.50716212500089,
+              "mean_steps": 2619.25,
+              "mean_survival_s": 43.65416666666667,
+              "median": 479.5,
+              "min": 426,
+              "q1": 471.5,
+              "q3": 490.75,
+              "second_pass_rate": 1.0,
+              "std": 25.92296279363144,
+              "steps_per_episode_second": 1190.2821015739712
+            },
+            "weights_sha256": "fca6a683bb4174dfd69f16b957176cd2d01b978115934ccc71ad22bdd21210ef"
+          },
+          {
+            "step": 800000,
+            "summary": {
+              "action_ratios": [
+                0.6797085679140843,
+                0.1768462884988409,
+                0.1434451435870748
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 8,
+                "unknown": 0
+              },
+              "ducks": 490,
+              "episode_seconds_sum": 18.918092700012494,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 15.5,
+              "jumps": 522,
+              "limit_rate": 0,
+              "max": 520,
+              "maximum_speed_rate": 0,
+              "mean": 483.625,
+              "mean_reward": 67.1601285000009,
+              "mean_steps": 2642.125,
+              "mean_survival_s": 44.03541666666667,
+              "median": 473.0,
+              "min": 467,
+              "q1": 471.5,
+              "q3": 487.0,
+              "second_pass_rate": 1.0,
+              "std": 21.72515000770174,
+              "steps_per_episode_second": 1117.2902223904443
+            },
+            "weights_sha256": "1cd94735e8a97175b9162c81c2011cc64919b712df1a79141dd801393de664b2"
+          },
+          {
+            "step": 900000,
+            "summary": {
+              "action_ratios": [
+                0.24176789111663985,
+                0.46985218791160543,
+                0.28837992097175474
+              ],
+              "bird_band_rate": 0.375,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 5,
+                "pterodactyl": 3,
+                "unknown": 0
+              },
+              "ducks": 440,
+              "episode_seconds_sum": 12.100029199995333,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 363.0,
+              "jumps": 591,
+              "limit_rate": 0,
+              "max": 760,
+              "maximum_speed_rate": 0,
+              "mean": 309.125,
+              "mean_reward": 41.51138850000046,
+              "mean_steps": 1708.25,
+              "mean_survival_s": 28.470833333333335,
+              "median": 175.0,
+              "min": 61,
+              "q1": 142.5,
+              "q3": 505.5,
+              "second_pass_rate": 1.0,
+              "std": 249.79788258281363,
+              "steps_per_episode_second": 1129.4187620642494
+            },
+            "weights_sha256": "da1c1c69a814ae584da22764c3fd533e45cfcc98974ef5761a951a20f595dfb1"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.11029656781072976,
+                0.7420859713428857,
+                0.14761746084638455
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 55,
+              "episode_seconds_sum": 3.26554190000752,
+              "episodes": 8,
+              "first_pass_rate": 0.375,
+              "iqr": 30.0,
+              "jumps": 89,
+              "limit_rate": 0,
+              "max": 103,
+              "maximum_speed_rate": 0,
+              "mean": 58.375,
+              "mean_reward": 4.807314000000024,
+              "mean_steps": 375.125,
+              "mean_survival_s": 6.252083333333333,
+              "median": 42.0,
+              "min": 42,
+              "q1": 42.0,
+              "q3": 72.0,
+              "second_pass_rate": 0.375,
+              "std": 24.570234605543117,
+              "steps_per_episode_second": 918.9898926095817
+            },
+            "weights_sha256": "fcafb91e57ee794edd983bcc1ec0f91919e47ff22577292e58297bd52f909891"
+          }
+        ],
+        "validation64": [
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.4591681267616363,
+                0.17448769711282092,
+                0.36634417612554276
+              ],
+              "bird_band_rate": 0.90625,
+              "collisions": {
+                "cactusLarge": 17,
+                "cactusSmall": 13,
+                "pterodactyl": 34,
+                "unknown": 0
+              },
+              "ducks": 5985,
+              "episode_seconds_sum": 167.06244339999103,
+              "episodes": 64,
+              "first_pass_rate": 1.0,
+              "iqr": 108.0,
+              "jumps": 11101,
+              "limit_rate": 0,
+              "max": 903,
+              "maximum_speed_rate": 0,
+              "mean": 536.96875,
+              "mean_reward": 73.88879681250094,
+              "mean_steps": 2871.53125,
+              "mean_survival_s": 47.85885416666667,
+              "median": 500.0,
+              "min": 308,
+              "q1": 478.0,
+              "q3": 586.0,
+              "second_pass_rate": 1.0,
+              "std": 119.43424421193525,
+              "steps_per_episode_second": 1100.055741193654
+            },
+            "weights_sha256": "fca6a683bb4174dfd69f16b957176cd2d01b978115934ccc71ad22bdd21210ef"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.11510592569849555,
+                0.7424009824992325,
+                0.14249309180227204
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 61,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 556,
+              "episode_seconds_sum": 33.114405300002545,
+              "episodes": 64,
+              "first_pass_rate": 0.765625,
+              "iqr": 45.0,
+              "jumps": 923,
+              "limit_rate": 0,
+              "max": 367,
+              "maximum_speed_rate": 0,
+              "mean": 80.328125,
+              "mean_reward": 8.370396906250049,
+              "mean_steps": 508.90625,
+              "mean_survival_s": 8.481770833333334,
+              "median": 71.0,
+              "min": 42,
+              "q1": 52.0,
+              "q3": 97.0,
+              "second_pass_rate": 0.6875,
+              "std": 47.03360996425685,
+              "steps_per_episode_second": 983.5598648059519
+            },
+            "weights_sha256": "fcafb91e57ee794edd983bcc1ec0f91919e47ff22577292e58297bd52f909891"
+          }
+        ]
+      },
+      "stability": {
+        "auc_mean_score": 276.8,
+        "auc_score_transitions": 276800000.0,
+        "drawdown": 0.9124087591240876,
+        "drawdown_from": 700000,
+        "drawdown_to": 1000000,
+        "final_minus_selected": -429.0,
+        "final_validation_median": 71.0,
+        "late_development_median": 293.75,
+        "maximum_median": 479.5,
+        "retention": 0.142,
+        "selected_validation_median": 500.0
+      }
+    },
+    "G995-F": {
+      "attainment": {
+        "100": 100000,
+        "1000": null,
+        "200": 100000,
+        "500": 400000,
+        "first_pass_50_pct": 100000
+      },
+      "decision": {
+        "development_candidates": [
+          0,
+          100000,
+          400000,
+          500000,
+          1000000
+        ],
+        "end_sha256": "e87803e2695b7976f0040995f4bfe951aee889bb26046e0c3ad574962a479103",
+        "end_step": 1000000,
+        "selected_sha256": "da630f2d328f146156e51c2c0e1e077fbd62b0a34abf88f653c104eedbdb2c40",
+        "selected_step": 400000
+      },
+      "runtime": {
+        "progress": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 814.7216652999996,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "resources": {
+          "available_mib": {
+            "max": 4824.76953125,
+            "median": 4085.92578125,
+            "min": 3845.265625
+          },
+          "system_cpu_pct": {
+            "max": 73.1,
+            "median": 17.3,
+            "min": 10.9
+          },
+          "tree_rss_mib": {
+            "max": 2041.578125,
+            "median": 1619.90234375,
+            "min": 1464.3125
+          }
+        },
+        "samples": 802
+      },
+      "splits": {
+        "development32": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 24,
+                "cactusSmall": 8,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 32,
+              "episode_seconds_sum": 10.2319811999987,
+              "episodes": 32,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0234790000000102,
+              "mean_steps": 269.75,
+              "mean_survival_s": 4.495833333333334,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 843.6293843074201
+            },
+            "weights_sha256": "a5daf14ba4467e50f23b5d7334cb962ede17f6092d1cf5bc0a8abd541cab6183"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.5117931733041786,
+                0.12479701593324437,
+                0.36340981076257695
+              ],
+              "bird_band_rate": 0.59375,
+              "collisions": {
+                "cactusLarge": 13,
+                "cactusSmall": 0,
+                "pterodactyl": 19,
+                "unknown": 0
+              },
+              "ducks": 4302,
+              "episode_seconds_sum": 55.772355300039635,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 334.25,
+              "jumps": 1258,
+              "limit_rate": 0,
+              "max": 571,
+              "maximum_speed_rate": 0,
+              "mean": 350.53125,
+              "mean_reward": 47.8726855625006,
+              "mean_steps": 1943.65625,
+              "mean_survival_s": 32.39427083333333,
+              "median": 468.5,
+              "min": 56,
+              "q1": 151.0,
+              "q3": 485.25,
+              "second_pass_rate": 1.0,
+              "std": 190.37992310369216,
+              "steps_per_episode_second": 1115.1940717833697
+            },
+            "weights_sha256": "6fd1a179af659d27ac3df7708c9b4d9f645e95cdf8c591eee190de4c0a86a367"
+          },
+          {
+            "step": 400000,
+            "summary": {
+              "action_ratios": [
+                0.13253893476694564,
+                0.6588372221914316,
+                0.2086238430416228
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 2,
+                "cactusSmall": 1,
+                "pterodactyl": 29,
+                "unknown": 0
+              },
+              "ducks": 1493,
+              "episode_seconds_sum": 94.96171899999172,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 56.0,
+              "jumps": 2213,
+              "limit_rate": 0,
+              "max": 817,
+              "maximum_speed_rate": 0,
+              "mean": 523.0625,
+              "mean_reward": 72.28577403125095,
+              "mean_steps": 2819.21875,
+              "mean_survival_s": 46.986979166666664,
+              "median": 503.0,
+              "min": 468,
+              "q1": 481.0,
+              "q3": 537.0,
+              "second_pass_rate": 1.0,
+              "std": 67.96675539342507,
+              "steps_per_episode_second": 950.0143947479286
+            },
+            "weights_sha256": "da630f2d328f146156e51c2c0e1e077fbd62b0a34abf88f653c104eedbdb2c40"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.19397915299948976,
+                0.4325242364603834,
+                0.37349661054012684
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 32,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 2075,
+              "episode_seconds_sum": 59.279593099985505,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 20.5,
+              "jumps": 2062,
+              "limit_rate": 0,
+              "max": 412,
+              "maximum_speed_rate": 0,
+              "mean": 378.78125,
+              "mean_reward": 53.00447828125067,
+              "mean_steps": 2143.59375,
+              "mean_survival_s": 35.7265625,
+              "median": 378.5,
+              "min": 351,
+              "q1": 367.75,
+              "q3": 388.25,
+              "second_pass_rate": 1.0,
+              "std": 15.414141757783087,
+              "steps_per_episode_second": 1157.1435702047147
+            },
+            "weights_sha256": "3824f249bdfb473766626f1a8a0e7fba94c925f97de74d214a3d5aa5fbb5c9b6"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.34139560116639167,
+                0.08603268609145777,
+                0.5725717127421506
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 32,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 1004,
+              "episode_seconds_sum": 39.56966659997852,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 58.75,
+              "jumps": 577,
+              "limit_rate": 0,
+              "max": 407,
+              "maximum_speed_rate": 0,
+              "mean": 232.21875,
+              "mean_reward": 31.914810812500285,
+              "mean_steps": 1382.46875,
+              "mean_survival_s": 23.041145833333335,
+              "median": 212.0,
+              "min": 170,
+              "q1": 193.5,
+              "q3": 252.25,
+              "second_pass_rate": 1.0,
+              "std": 56.383899769577894,
+              "steps_per_episode_second": 1118.0028491830662
+            },
+            "weights_sha256": "e87803e2695b7976f0040995f4bfe951aee889bb26046e0c3ad574962a479103"
+          }
+        ],
+        "development8": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 8,
+              "episode_seconds_sum": 2.478333199993358,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0201955000000105,
+              "mean_steps": 269.625,
+              "mean_survival_s": 4.49375,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 870.3430192541426
+            },
+            "weights_sha256": "a5daf14ba4467e50f23b5d7334cb962ede17f6092d1cf5bc0a8abd541cab6183"
+          },
+          {
+            "step": 10000,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 8,
+              "episode_seconds_sum": 2.323016699992877,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0201955000000105,
+              "mean_steps": 269.625,
+              "mean_survival_s": 4.49375,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 928.5340049456441
+            },
+            "weights_sha256": "47d7509449bf44a5f64f279bd87b3a1675c4fc00e4cb535e57e6b524e591f00a"
+          },
+          {
+            "step": 25000,
+            "summary": {
+              "action_ratios": [
+                0.503613369467028,
+                0.11698283649503162,
+                0.3794037940379404
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 2,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 18,
+              "episode_seconds_sum": 2.513228899988462,
+              "episodes": 8,
+              "first_pass_rate": 0.125,
+              "iqr": 0.0,
+              "jumps": 250,
+              "limit_rate": 0,
+              "max": 49,
+              "maximum_speed_rate": 0,
+              "mean": 42,
+              "mean_reward": 2.2075087500000112,
+              "mean_steps": 276.75,
+              "mean_survival_s": 4.6125,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 2.8284271247461903,
+              "steps_per_episode_second": 880.9384612798954
+            },
+            "weights_sha256": "9c84dc9ac9f37054f34abe7b406ebbbb0626efaa723243c3f225fa5a69d46121"
+          },
+          {
+            "step": 50000,
+            "summary": {
+              "action_ratios": [
+                0.38181818181818183,
+                0.04080808080808081,
+                0.5773737373737374
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 2,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 755,
+              "episode_seconds_sum": 2.6286167000071146,
+              "episodes": 8,
+              "first_pass_rate": 0.125,
+              "iqr": 0.25,
+              "jumps": 14,
+              "limit_rate": 0,
+              "max": 87,
+              "maximum_speed_rate": 0,
+              "mean": 47.75,
+              "mean_reward": 3.0694543750000154,
+              "mean_steps": 309.375,
+              "mean_survival_s": 5.15625,
+              "median": 42.0,
+              "min": 42,
+              "q1": 42.0,
+              "q3": 42.25,
+              "second_pass_rate": 0.125,
+              "std": 15.863254935316936,
+              "steps_per_episode_second": 941.5598706320709
+            },
+            "weights_sha256": "fe07f24f1f2d4a67569c003fe3d2515ae43b650031cb15e2318148c84c62ec12"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.500765864332604,
+                0.11548140043763676,
+                0.3837527352297593
+              ],
+              "bird_band_rate": 0.75,
+              "collisions": {
+                "cactusLarge": 2,
+                "cactusSmall": 0,
+                "pterodactyl": 6,
+                "unknown": 0
+              },
+              "ducks": 1367,
+              "episode_seconds_sum": 14.461664300004486,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 54.0,
+              "jumps": 362,
+              "limit_rate": 0,
+              "max": 521,
+              "maximum_speed_rate": 0,
+              "mean": 414.125,
+              "mean_reward": 57.244138500000744,
+              "mean_steps": 2285.0,
+              "mean_survival_s": 38.083333333333336,
+              "median": 471.5,
+              "min": 87,
+              "q1": 429.25,
+              "q3": 483.25,
+              "second_pass_rate": 1.0,
+              "std": 145.9554114887733,
+              "steps_per_episode_second": 1264.031554099505
+            },
+            "weights_sha256": "6fd1a179af659d27ac3df7708c9b4d9f645e95cdf8c591eee190de4c0a86a367"
+          },
+          {
+            "step": 200000,
+            "summary": {
+              "action_ratios": [
+                0.09910371318822023,
+                0.5537345283824157,
+                0.3471617584293641
+              ],
+              "bird_band_rate": 0.125,
+              "collisions": {
+                "cactusLarge": 2,
+                "cactusSmall": 6,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 255,
+              "episode_seconds_sum": 10.293120800000906,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 209.25,
+              "jumps": 205,
+              "limit_rate": 0,
+              "max": 476,
+              "maximum_speed_rate": 0,
+              "mean": 253.875,
+              "mean_reward": 34.420672500000386,
+              "mean_steps": 1464.375,
+              "mean_survival_s": 24.40625,
+              "median": 262.5,
+              "min": 51,
+              "q1": 155.5,
+              "q3": 364.75,
+              "second_pass_rate": 0.75,
+              "std": 153.52564932284116,
+              "steps_per_episode_second": 1138.1387848862096
+            },
+            "weights_sha256": "2ad64c02429ef791463212db4e5ac19a28f98196e39bd77c5b71f62f538e97cb"
+          },
+          {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.4100109409190372,
+                0.33438183807439825,
+                0.2556072210065646
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 325,
+              "episode_seconds_sum": 13.494946699989669,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 100.25,
+              "jumps": 385,
+              "limit_rate": 0,
+              "max": 417,
+              "maximum_speed_rate": 0,
+              "mean": 318.125,
+              "mean_reward": 44.2574866250005,
+              "mean_steps": 1828.0,
+              "mean_survival_s": 30.466666666666665,
+              "median": 328.5,
+              "min": 172,
+              "q1": 277.5,
+              "q3": 377.75,
+              "second_pass_rate": 1.0,
+              "std": 86.27934283477128,
+              "steps_per_episode_second": 1083.6648950981923
+            },
+            "weights_sha256": "c68adcf8fbedd3f5eb30c3a9a0bb8c0231ca219f76bd5197a3d2beec33291e6d"
+          },
+          {
+            "step": 400000,
+            "summary": {
+              "action_ratios": [
+                0.13490997043805428,
+                0.6553793783033235,
+                0.20971065125862223
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 8,
+                "unknown": 0
+              },
+              "ducks": 378,
+              "episode_seconds_sum": 18.0979576000027,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 34.25,
+              "jumps": 537,
+              "limit_rate": 0,
+              "max": 647,
+              "maximum_speed_rate": 0,
+              "mean": 516.25,
+              "mean_reward": 71.45069212500096,
+              "mean_steps": 2790.75,
+              "mean_survival_s": 46.5125,
+              "median": 506.5,
+              "min": 473,
+              "q1": 483.5,
+              "q3": 517.75,
+              "second_pass_rate": 1.0,
+              "std": 55.98150204691342,
+              "steps_per_episode_second": 1233.6198643761143
+            },
+            "weights_sha256": "da630f2d328f146156e51c2c0e1e077fbd62b0a34abf88f653c104eedbdb2c40"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.20116318850496065,
+                0.44286691755046187,
+                0.3559698939445775
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 521,
+              "episode_seconds_sum": 15.820787900025607,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 10.0,
+              "jumps": 528,
+              "limit_rate": 0,
+              "max": 412,
+              "maximum_speed_rate": 0,
+              "mean": 388.875,
+              "mean_reward": 54.3737228750007,
+              "mean_steps": 2192.25,
+              "mean_survival_s": 36.5375,
+              "median": 385.5,
+              "min": 374,
+              "q1": 382.0,
+              "q3": 392.0,
+              "second_pass_rate": 1.0,
+              "std": 12.14716310208155,
+              "steps_per_episode_second": 1108.5415031682217
+            },
+            "weights_sha256": "3824f249bdfb473766626f1a8a0e7fba94c925f97de74d214a3d5aa5fbb5c9b6"
+          },
+          {
+            "step": 600000,
+            "summary": {
+              "action_ratios": [
+                0.1723330523555306,
+                0.2469326589866067,
+                0.5807342886578627
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 8,
+                "unknown": 0
+              },
+              "ducks": 2319,
+              "episode_seconds_sum": 18.264009200007422,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 32.75,
+              "jumps": 1037,
+              "limit_rate": 0,
+              "max": 521,
+              "maximum_speed_rate": 0,
+              "mean": 489.375,
+              "mean_reward": 67.9370627500009,
+              "mean_steps": 2669.25,
+              "mean_survival_s": 44.4875,
+              "median": 485.0,
+              "min": 467,
+              "q1": 471.5,
+              "q3": 504.25,
+              "second_pass_rate": 1.0,
+              "std": 21.111523596638605,
+              "steps_per_episode_second": 1169.1846935770993
+            },
+            "weights_sha256": "2ee13970f8be6eaf4739b0f6c94a1febebec459db54d92d67999e32544ecfc2f"
+          },
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.3425155925155925,
+                0.18056133056133056,
+                0.47692307692307695
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 2,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 301,
+              "episode_seconds_sum": 8.363102400006028,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 82.0,
+              "jumps": 190,
+              "limit_rate": 0,
+              "max": 256,
+              "maximum_speed_rate": 0,
+              "mean": 199.875,
+              "mean_reward": 27.022288000000223,
+              "mean_steps": 1202.5,
+              "mean_survival_s": 20.041666666666668,
+              "median": 229.5,
+              "min": 84,
+              "q1": 167.0,
+              "q3": 249.0,
+              "second_pass_rate": 1.0,
+              "std": 66.4582307059963,
+              "steps_per_episode_second": 1150.2908298711093
+            },
+            "weights_sha256": "f55fad046fb7adb7c15f0f9dd1028c158cabb646e8a1da3b3d978d9747888d60"
+          },
+          {
+            "step": 800000,
+            "summary": {
+              "action_ratios": [
+                0.050556782408495045,
+                0.3818540619273599,
+                0.5675891556641451
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 8,
+                "unknown": 0
+              },
+              "ducks": 470,
+              "episode_seconds_sum": 17.203584799994132,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 33.5,
+              "jumps": 490,
+              "limit_rate": 0,
+              "max": 521,
+              "maximum_speed_rate": 0,
+              "mean": 487.375,
+              "mean_reward": 67.68313112500091,
+              "mean_steps": 2660.375,
+              "mean_survival_s": 44.33958333333333,
+              "median": 474.5,
+              "min": 467,
+              "q1": 472.25,
+              "q3": 505.75,
+              "second_pass_rate": 1.0,
+              "std": 22.30270643410154,
+              "steps_per_episode_second": 1237.1258808807836
+            },
+            "weights_sha256": "fd676f5fad1e69e6129d5404327b2f943740bb232890aeeb248c6ea9c60a43d3"
+          },
+          {
+            "step": 900000,
+            "summary": {
+              "action_ratios": [
+                0.1193058568329718,
+                0.5209967183936816,
+                0.3596974247733467
+              ],
+              "bird_band_rate": 0.5,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 3,
+                "pterodactyl": 4,
+                "unknown": 0
+              },
+              "ducks": 498,
+              "episode_seconds_sum": 14.871177600005467,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 373.25,
+              "jumps": 612,
+              "limit_rate": 0,
+              "max": 682,
+              "maximum_speed_rate": 0,
+              "mean": 414.375,
+              "mean_reward": 56.5023507500007,
+              "mean_steps": 2247.375,
+              "mean_survival_s": 37.45625,
+              "median": 479.5,
+              "min": 67,
+              "q1": 217.25,
+              "q3": 590.5,
+              "second_pass_rate": 1.0,
+              "std": 229.32692664777568,
+              "steps_per_episode_second": 1208.9829389162423
+            },
+            "weights_sha256": "d0d03f0568561a1ed1c405b499fd93579c7a429374c33e0275680bee04cd1526"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.3548541826554106,
+                0.08211818879508825,
+                0.5630276285495012
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 8,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 248,
+              "episode_seconds_sum": 8.987067299989576,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 31.25,
+              "jumps": 139,
+              "limit_rate": 0,
+              "max": 269,
+              "maximum_speed_rate": 0,
+              "mean": 217,
+              "mean_reward": 29.710608125000245,
+              "mean_steps": 1303.0,
+              "mean_survival_s": 21.716666666666665,
+              "median": 209.0,
+              "min": 182,
+              "q1": 199.0,
+              "q3": 230.25,
+              "second_pass_rate": 1.0,
+              "std": 30.00952229828773,
+              "steps_per_episode_second": 1159.8889439730901
+            },
+            "weights_sha256": "e87803e2695b7976f0040995f4bfe951aee889bb26046e0c3ad574962a479103"
+          }
+        ],
+        "validation64": [
+          {
+            "step": 400000,
+            "summary": {
+              "action_ratios": [
+                0.12366784615062498,
+                0.6547339879818261,
+                0.22159816586754882
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 0,
+                "pterodactyl": 58,
+                "unknown": 0
+              },
+              "ducks": 3345,
+              "episode_seconds_sum": 158.10223699997732,
+              "episodes": 64,
+              "first_pass_rate": 1.0,
+              "iqr": 92.5,
+              "jumps": 4810,
+              "limit_rate": 0,
+              "max": 887,
+              "maximum_speed_rate": 0,
+              "mean": 561.15625,
+              "mean_reward": 77.126161593751,
+              "mean_steps": 2985.0625,
+              "mean_survival_s": 49.751041666666666,
+              "median": 525.0,
+              "min": 462,
+              "q1": 490.5,
+              "q3": 583.0,
+              "second_pass_rate": 1.0,
+              "std": 99.09899151377687,
+              "steps_per_episode_second": 1208.3573491754414
+            },
+            "weights_sha256": "da630f2d328f146156e51c2c0e1e077fbd62b0a34abf88f653c104eedbdb2c40"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.3391653859794302,
+                0.0818300035465185,
+                0.5790046104740513
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 3,
+                "cactusSmall": 61,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 1880,
+              "episode_seconds_sum": 74.585468900048,
+              "episodes": 64,
+              "first_pass_rate": 1.0,
+              "iqr": 67.75,
+              "jumps": 1095,
+              "limit_rate": 0,
+              "max": 436,
+              "maximum_speed_rate": 0,
+              "mean": 221.4375,
+              "mean_reward": 30.269169625000263,
+              "mean_steps": 1321.71875,
+              "mean_survival_s": 22.028645833333332,
+              "median": 198.5,
+              "min": 164,
+              "q1": 173.0,
+              "q3": 240.75,
+              "second_pass_rate": 1.0,
+              "std": 65.57411292357897,
+              "steps_per_episode_second": 1134.1351237378299
+            },
+            "weights_sha256": "e87803e2695b7976f0040995f4bfe951aee889bb26046e0c3ad574962a479103"
+          }
+        ]
+      },
+      "stability": {
+        "auc_mean_score": 364.075,
+        "auc_score_transitions": 364075000.0,
+        "drawdown": 0.5873642645607108,
+        "drawdown_from": 400000,
+        "drawdown_to": 1000000,
+        "final_minus_selected": -326.5,
+        "final_validation_median": 198.5,
+        "late_development_median": 430.0,
+        "maximum_median": 506.5,
+        "retention": 0.3780952380952381,
+        "selected_validation_median": 525.0
+      }
+    },
+    "HDDQN-D": {
+      "attainment": {
+        "100": 100000,
+        "1000": null,
+        "200": 100000,
+        "500": null,
+        "first_pass_50_pct": 100000
+      },
+      "decision": {
+        "development_candidates": [
+          0,
+          100000,
+          500000,
+          700000,
+          1000000
+        ],
+        "end_sha256": "485293624269b6f4aca05260b8a8d5c572659b6655a09caa595b5e44872d2937",
+        "end_step": 1000000,
+        "selected_sha256": "b29fc33102c0f33ef3d65253c38ed8443e7200c035c26ba559b1fd5132e258a3",
+        "selected_step": 700000
+      },
+      "runtime": {
+        "progress": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 646.6333266000001,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "resources": {
+          "available_mib": {
+            "max": 5278.96875,
+            "median": 5172.826171875,
+            "min": 4814.28515625
+          },
+          "system_cpu_pct": {
+            "max": 54.4,
+            "median": 10.3,
+            "min": 6.8
+          },
+          "tree_rss_mib": {
+            "max": 1864.63671875,
+            "median": 1636.8203125,
+            "min": 1491.28125
+          }
+        },
+        "samples": 638
+      },
+      "splits": {
+        "development32": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 24,
+                "cactusSmall": 8,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 6.770706999996037,
+              "episodes": 32,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 32,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0497477500000105,
+              "mean_steps": 270.75,
+              "mean_survival_s": 4.5125,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1279.6300297745968
+            },
+            "weights_sha256": "6bc20ed00df531f822c6b1d6cef3f05986bbc8b5d1224fceb28f0117f2c2d7a2"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.07435740514075888,
+                0.8815249478004176,
+                0.04411764705882353
+              ],
+              "bird_band_rate": 0.53125,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 15,
+                "pterodactyl": 17,
+                "unknown": 0
+              },
+              "ducks": 310,
+              "episode_seconds_sum": 35.02810849999514,
+              "episodes": 32,
+              "first_pass_rate": 0.96875,
+              "iqr": 402.25,
+              "jumps": 983,
+              "limit_rate": 0,
+              "max": 677,
+              "maximum_speed_rate": 0,
+              "mean": 313.65625,
+              "mean_reward": 42.24781671875053,
+              "mean_steps": 1736.125,
+              "mean_survival_s": 28.935416666666665,
+              "median": 467.5,
+              "min": 42,
+              "q1": 92.75,
+              "q3": 495.0,
+              "second_pass_rate": 0.90625,
+              "std": 218.92208208445658,
+              "steps_per_episode_second": 1586.0405365595948
+            },
+            "weights_sha256": "e23ce34bd1fe38b87e2a55475163d84520615b931def92f8d12f8bd8c86ca975"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.5145032919960866,
+                0.3456199264919749,
+                0.13987678151193844
+              ],
+              "bird_band_rate": 0.5,
+              "collisions": {
+                "cactusLarge": 17,
+                "cactusSmall": 1,
+                "pterodactyl": 14,
+                "unknown": 0
+              },
+              "ducks": 878,
+              "episode_seconds_sum": 47.801849199968274,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 114.0,
+              "jumps": 1551,
+              "limit_rate": 0,
+              "max": 635,
+              "maximum_speed_rate": 0,
+              "mean": 425.96875,
+              "mean_reward": 59.290848187500764,
+              "mean_steps": 2363.6875,
+              "mean_survival_s": 39.39479166666667,
+              "median": 445.0,
+              "min": 305,
+              "q1": 363.25,
+              "q3": 477.25,
+              "second_pass_rate": 1.0,
+              "std": 80.31047992313252,
+              "steps_per_episode_second": 1582.3237231594421
+            },
+            "weights_sha256": "eac4f0cd083b20e2ce0eb2b16c5682ace339d881e619d915036218780240bcac"
+          },
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.22749251918990415,
+                0.3997896699770155,
+                0.37271781083308037
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 32,
+                "unknown": 0
+              },
+              "ducks": 2928,
+              "episode_seconds_sum": 57.83382229998824,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 85.25,
+              "jumps": 5151,
+              "limit_rate": 0,
+              "max": 944,
+              "maximum_speed_rate": 0,
+              "mean": 538.25,
+              "mean_reward": 74.15806396875095,
+              "mean_steps": 2882.375,
+              "mean_survival_s": 48.03958333333333,
+              "median": 508.0,
+              "min": 467,
+              "q1": 476.0,
+              "q3": 561.25,
+              "second_pass_rate": 1.0,
+              "std": 103.17945531936094,
+              "steps_per_episode_second": 1594.8453055992939
+            },
+            "weights_sha256": "b29fc33102c0f33ef3d65253c38ed8443e7200c035c26ba559b1fd5132e258a3"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.15648082362561497,
+                0.5810421330616513,
+                0.26247704331273375
+              ],
+              "bird_band_rate": 0.375,
+              "collisions": {
+                "cactusLarge": 11,
+                "cactusSmall": 12,
+                "pterodactyl": 9,
+                "unknown": 0
+              },
+              "ducks": 1362,
+              "episode_seconds_sum": 46.68636230000993,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 107.75,
+              "jumps": 3167,
+              "limit_rate": 0,
+              "max": 888,
+              "maximum_speed_rate": 0,
+              "mean": 425.4375,
+              "mean_reward": 58.620006375000735,
+              "mean_steps": 2331.15625,
+              "mean_survival_s": 38.852604166666666,
+              "median": 399.0,
+              "min": 55,
+              "q1": 379.75,
+              "q3": 487.5,
+              "second_pass_rate": 0.96875,
+              "std": 166.81763995453238,
+              "steps_per_episode_second": 1597.8327786738726
+            },
+            "weights_sha256": "485293624269b6f4aca05260b8a8d5c572659b6655a09caa595b5e44872d2937"
+          }
+        ],
+        "development8": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 1.7174795000100858,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 8,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1260.568175624388
+            },
+            "weights_sha256": "6bc20ed00df531f822c6b1d6cef3f05986bbc8b5d1224fceb28f0117f2c2d7a2"
+          },
+          {
+            "step": 10000,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 1.7108548999894992,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 8,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1265.4492207453059
+            },
+            "weights_sha256": "26cbca811cab65315db1855ab2c666ae1901a205e81e1922d256f46aaecb80dd"
+          },
+          {
+            "step": 25000,
+            "summary": {
+              "action_ratios": [
+                0.13183145598664997,
+                0.18523153942428036,
+                0.6829370045890697
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 2,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 24,
+              "episode_seconds_sum": 1.8003313000008347,
+              "episodes": 8,
+              "first_pass_rate": 0.25,
+              "iqr": 2.5,
+              "jumps": 25,
+              "limit_rate": 0,
+              "max": 67,
+              "maximum_speed_rate": 0,
+              "mean": 46,
+              "mean_reward": 2.810113625000014,
+              "mean_steps": 299.625,
+              "mean_survival_s": 4.99375,
+              "median": 42.0,
+              "min": 41,
+              "q1": 41.75,
+              "q3": 44.25,
+              "second_pass_rate": 0.125,
+              "std": 9.102589898327995,
+              "steps_per_episode_second": 1331.4216111217356
+            },
+            "weights_sha256": "e2361083c6af7ea784b992d39080e1f3dc58fdd17f10dede09f78136533795b7"
+          },
+          {
+            "step": 50000,
+            "summary": {
+              "action_ratios": [
+                0.8664021164021164,
+                0.06569664902998236,
+                0.06790123456790123
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 34,
+              "episode_seconds_sum": 1.6697217999972054,
+              "episodes": 8,
+              "first_pass_rate": 0.125,
+              "iqr": 1.25,
+              "jumps": 10,
+              "limit_rate": 0,
+              "max": 55,
+              "maximum_speed_rate": 0,
+              "mean": 43.25,
+              "mean_reward": 2.3851833750000115,
+              "mean_steps": 283.5,
+              "mean_survival_s": 4.725,
+              "median": 41.5,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 42.25,
+              "second_pass_rate": 0.0,
+              "std": 4.803272693844122,
+              "steps_per_episode_second": 1358.3101089078407
+            },
+            "weights_sha256": "770505da01733a01a560fb3e37a1f70715eab010b4c9dc8a4900478482e7bafb"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.07487708551624084,
+                0.8785363101474973,
+                0.046586604336261786
+              ],
+              "bird_band_rate": 0.5,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 4,
+                "pterodactyl": 4,
+                "unknown": 0
+              },
+              "ducks": 72,
+              "episode_seconds_sum": 7.394993900001282,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 389.0,
+              "jumps": 234,
+              "limit_rate": 0,
+              "max": 493,
+              "maximum_speed_rate": 0,
+              "mean": 276.5,
+              "mean_reward": 37.05669362500046,
+              "mean_steps": 1550.875,
+              "mean_survival_s": 25.847916666666666,
+              "median": 285.0,
+              "min": 59,
+              "q1": 81.5,
+              "q3": 470.5,
+              "second_pass_rate": 1.0,
+              "std": 213.37291299506597,
+              "steps_per_episode_second": 1677.7566239774517
+            },
+            "weights_sha256": "e23ce34bd1fe38b87e2a55475163d84520615b931def92f8d12f8bd8c86ca975"
+          },
+          {
+            "step": 200000,
+            "summary": {
+              "action_ratios": [
+                0.07634709255485522,
+                0.8899578219041752,
+                0.03369508554096962
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 1,
+                "pterodactyl": 7,
+                "unknown": 0
+              },
+              "ducks": 19,
+              "episode_seconds_sum": 13.302792400005274,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 17.75,
+              "jumps": 323,
+              "limit_rate": 0,
+              "max": 520,
+              "maximum_speed_rate": 0,
+              "mean": 482.625,
+              "mean_reward": 67.0315680000009,
+              "mean_steps": 2637.625,
+              "mean_survival_s": 43.96041666666667,
+              "median": 472.5,
+              "min": 465,
+              "q1": 469.25,
+              "q3": 487.0,
+              "second_pass_rate": 1.0,
+              "std": 22.45590918094516,
+              "steps_per_episode_second": 1586.2083211936492
+            },
+            "weights_sha256": "8660caf902ac7b9cfe0153ae75c54e6a7906cc6a17ae5a21d5431a5a6f93ca52"
+          },
+          {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.06579826319305278,
+                0.765149346311671,
+                0.16905239049527626
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 2,
+                "pterodactyl": 6,
+                "unknown": 0
+              },
+              "ducks": 308,
+              "episode_seconds_sum": 13.122185400010494,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 10.0,
+              "jumps": 568,
+              "limit_rate": 0,
+              "max": 520,
+              "maximum_speed_rate": 0,
+              "mean": 478.75,
+              "mean_reward": 66.5181520000009,
+              "mean_steps": 2619.75,
+              "mean_survival_s": 43.6625,
+              "median": 472.5,
+              "min": 465,
+              "q1": 469.25,
+              "q3": 479.25,
+              "second_pass_rate": 1.0,
+              "std": 17.886547219309026,
+              "steps_per_episode_second": 1597.1425003630295
+            },
+            "weights_sha256": "49ca3a206923c372d1ffcc4828f80fc82ff475328cc4348fb05fd21138c4cd4b"
+          },
+          {
+            "step": 400000,
+            "summary": {
+              "action_ratios": [
+                0.15851547284137632,
+                0.5404674312919282,
+                0.3010170958666955
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 3,
+                "cactusSmall": 5,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 340,
+              "episode_seconds_sum": 11.667669800001022,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 50.5,
+              "jumps": 367,
+              "limit_rate": 0,
+              "max": 447,
+              "maximum_speed_rate": 0,
+              "mean": 413.375,
+              "mean_reward": 57.72132375000077,
+              "mean_steps": 2310.5,
+              "mean_survival_s": 38.50833333333333,
+              "median": 420.0,
+              "min": 376,
+              "q1": 387.25,
+              "q3": 437.75,
+              "second_pass_rate": 1.0,
+              "std": 28.977515914436637,
+              "steps_per_episode_second": 1584.206642529289
+            },
+            "weights_sha256": "067e2b939c35e1bb0c8b95902e924e859d33bda0f382c7ec8aa1fa641d60d43a"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.5285530270502361,
+                0.33233147273507946,
+                0.1391155002146844
+              ],
+              "bird_band_rate": 0.5,
+              "collisions": {
+                "cactusLarge": 4,
+                "cactusSmall": 0,
+                "pterodactyl": 4,
+                "unknown": 0
+              },
+              "ducks": 227,
+              "episode_seconds_sum": 11.616300199988473,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 109.75,
+              "jumps": 372,
+              "limit_rate": 0,
+              "max": 520,
+              "maximum_speed_rate": 0,
+              "mean": 418.5,
+              "mean_reward": 58.292434000000746,
+              "mean_steps": 2329.0,
+              "mean_survival_s": 38.81666666666667,
+              "median": 424.5,
+              "min": 310,
+              "q1": 363.5,
+              "q3": 473.25,
+              "second_pass_rate": 1.0,
+              "std": 74.13501197140255,
+              "steps_per_episode_second": 1603.9530383364652
+            },
+            "weights_sha256": "eac4f0cd083b20e2ce0eb2b16c5682ace339d881e619d915036218780240bcac"
+          },
+          {
+            "step": 600000,
+            "summary": {
+              "action_ratios": [
+                0.0890570430733411,
+                0.39057043073341097,
+                0.5203725261932479
+              ],
+              "bird_band_rate": 0.625,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 3,
+                "pterodactyl": 4,
+                "unknown": 0
+              },
+              "ducks": 496,
+              "episode_seconds_sum": 9.576220899987675,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 381.5,
+              "jumps": 483,
+              "limit_rate": 0,
+              "max": 587,
+              "maximum_speed_rate": 0,
+              "mean": 350.5,
+              "mean_reward": 47.655275750000605,
+              "mean_steps": 1932.75,
+              "mean_survival_s": 32.2125,
+              "median": 472.5,
+              "min": 74,
+              "q1": 107.25,
+              "q3": 488.75,
+              "second_pass_rate": 1.0,
+              "std": 218.4235727728515,
+              "steps_per_episode_second": 1614.6244078412917
+            },
+            "weights_sha256": "9eed750da9b70f0c3276df732f63ec90aed300e3ebfbc8fe0c589e581e08e9f0"
+          },
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.22647141124895065,
+                0.399216490998974,
+                0.37431209775207536
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 8,
+                "unknown": 0
+              },
+              "ducks": 678,
+              "episode_seconds_sum": 13.713686999995844,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 41.5,
+              "jumps": 1159,
+              "limit_rate": 0,
+              "max": 521,
+              "maximum_speed_rate": 0,
+              "mean": 491.625,
+              "mean_reward": 68.25332462500091,
+              "mean_steps": 2680.25,
+              "mean_survival_s": 44.670833333333334,
+              "median": 487.5,
+              "min": 467,
+              "q1": 471.5,
+              "q3": 513.0,
+              "second_pass_rate": 1.0,
+              "std": 23.255951619193866,
+              "steps_per_episode_second": 1563.5474252844256
+            },
+            "weights_sha256": "b29fc33102c0f33ef3d65253c38ed8443e7200c035c26ba559b1fd5132e258a3"
+          },
+          {
+            "step": 800000,
+            "summary": {
+              "action_ratios": [
+                0.39023894943477966,
+                0.1353144249644622,
+                0.4744466256007581
+              ],
+              "bird_band_rate": 0.125,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 2,
+                "pterodactyl": 1,
+                "unknown": 0
+              },
+              "ducks": 562,
+              "episode_seconds_sum": 9.536739099981787,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 124.75,
+              "jumps": 249,
+              "limit_rate": 0,
+              "max": 537,
+              "maximum_speed_rate": 0,
+              "mean": 322.625,
+              "mean_reward": 44.8155460000005,
+              "mean_steps": 1846.625,
+              "mean_survival_s": 30.777083333333334,
+              "median": 271.0,
+              "min": 219,
+              "q1": 254.25,
+              "q3": 379.0,
+              "second_pass_rate": 1.0,
+              "std": 108.96649222844346,
+              "steps_per_episode_second": 1549.0619849323773
+            },
+            "weights_sha256": "d2df447bd3fb8a8ddd5095fbfd7508d13cfb3c3a98af5d87f3e410d440fc1542"
+          },
+          {
+            "step": 900000,
+            "summary": {
+              "action_ratios": [
+                0.5289572739879812,
+                0.2113847982566202,
+                0.25965792775539853
+              ],
+              "bird_band_rate": 0.25,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 0,
+                "pterodactyl": 2,
+                "unknown": 0
+              },
+              "ducks": 539,
+              "episode_seconds_sum": 9.401891500012425,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 128.75,
+              "jumps": 317,
+              "limit_rate": 0,
+              "max": 809,
+              "maximum_speed_rate": 0,
+              "mean": 340.125,
+              "mean_reward": 46.441529500000456,
+              "mean_steps": 1892.875,
+              "mean_survival_s": 31.547916666666666,
+              "median": 250.5,
+              "min": 186,
+              "q1": 213.25,
+              "q3": 342.0,
+              "second_pass_rate": 1.0,
+              "std": 220.1456903961556,
+              "steps_per_episode_second": 1610.6333496807517
+            },
+            "weights_sha256": "084f60dd527aa08c37ecd7823956357aaaa1a7a45ccecff7527bbe05872c07c0"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.14777715946330303,
+                0.5794224942805911,
+                0.27280034625610583
+              ],
+              "bird_band_rate": 0.125,
+              "collisions": {
+                "cactusLarge": 2,
+                "cactusSmall": 6,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 296,
+              "episode_seconds_sum": 10.081232900018222,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 42.5,
+              "jumps": 693,
+              "limit_rate": 0,
+              "max": 535,
+              "maximum_speed_rate": 0,
+              "mean": 359.875,
+              "mean_reward": 49.807098250000635,
+              "mean_steps": 2021.625,
+              "mean_survival_s": 33.69375,
+              "median": 379.5,
+              "min": 55,
+              "q1": 358.25,
+              "q3": 400.75,
+              "second_pass_rate": 0.875,
+              "std": 136.3026438272043,
+              "steps_per_episode_second": 1604.2680652651886
+            },
+            "weights_sha256": "485293624269b6f4aca05260b8a8d5c572659b6655a09caa595b5e44872d2937"
+          }
+        ],
+        "validation64": [
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.22689572561447136,
+                0.4057507341308952,
+                0.3673535402546335
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 64,
+                "unknown": 0
+              },
+              "ducks": 6487,
+              "episode_seconds_sum": 122.50311459998193,
+              "episodes": 64,
+              "first_pass_rate": 1.0,
+              "iqr": 135.75,
+              "jumps": 11004,
+              "limit_rate": 0,
+              "max": 946,
+              "maximum_speed_rate": 0,
+              "mean": 586.046875,
+              "mean_reward": 80.252357546876,
+              "mean_steps": 3091.453125,
+              "mean_survival_s": 51.52421875,
+              "median": 558.5,
+              "min": 471,
+              "q1": 493.75,
+              "q3": 629.5,
+              "second_pass_rate": 1.0,
+              "std": 119.23758192139053,
+              "steps_per_episode_second": 1615.0854665700817
+            },
+            "weights_sha256": "b29fc33102c0f33ef3d65253c38ed8443e7200c035c26ba559b1fd5132e258a3"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.1566778476504715,
+                0.5854249484071664,
+                0.25789720394236215
+              ],
+              "bird_band_rate": 0.59375,
+              "collisions": {
+                "cactusLarge": 16,
+                "cactusSmall": 14,
+                "pterodactyl": 34,
+                "unknown": 0
+              },
+              "ducks": 2996,
+              "episode_seconds_sum": 101.13303609998547,
+              "episodes": 64,
+              "first_pass_rate": 1.0,
+              "iqr": 143.5,
+              "jumps": 6946,
+              "limit_rate": 0,
+              "max": 724,
+              "maximum_speed_rate": 0,
+              "mean": 471.375,
+              "mean_reward": 65.16812732812585,
+              "mean_steps": 2566.671875,
+              "mean_survival_s": 42.77786458333333,
+              "median": 482.0,
+              "min": 49,
+              "q1": 386.5,
+              "q3": 530.0,
+              "second_pass_rate": 0.984375,
+              "std": 121.2569749262036,
+              "steps_per_episode_second": 1624.2664744841334
+            },
+            "weights_sha256": "485293624269b6f4aca05260b8a8d5c572659b6655a09caa595b5e44872d2937"
+          }
+        ]
+      },
+      "stability": {
+        "auc_mean_score": 370.56375,
+        "auc_score_transitions": 370563750.0,
+        "drawdown": 0.48615384615384616,
+        "drawdown_from": 700000,
+        "drawdown_to": 900000,
+        "final_minus_selected": -76.5,
+        "final_validation_median": 482.0,
+        "late_development_median": 402.0,
+        "maximum_median": 487.5,
+        "retention": 0.8630259623992838,
+        "selected_validation_median": 558.5
+      }
+    },
+    "HDDQN-E": {
+      "attainment": {
+        "100": 200000,
+        "1000": null,
+        "200": 300000,
+        "500": 300000,
+        "first_pass_50_pct": 100000
+      },
+      "decision": {
+        "development_candidates": [
+          0,
+          100000,
+          300000,
+          500000,
+          1000000
+        ],
+        "end_sha256": "23abb5ba3455b40fe86d655db9f03bc5b77308c6b681f14e2149eae678be7a82",
+        "end_step": 1000000,
+        "selected_sha256": "0f05be0e8b0a946d294e0cfb451774c4e9f2ad5d81bcba966780ade7913e4dca",
+        "selected_step": 300000
+      },
+      "runtime": {
+        "progress": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 643.9301483000017,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "resources": {
+          "available_mib": {
+            "max": 5311.625,
+            "median": 5157.40625,
+            "min": 4848.6640625
+          },
+          "system_cpu_pct": {
+            "max": 54.1,
+            "median": 10.149999999999999,
+            "min": 6.4
+          },
+          "tree_rss_mib": {
+            "max": 1888.6640625,
+            "median": 1643.912109375,
+            "min": 1156.22265625
+          }
+        },
+        "samples": 636
+      },
+      "splits": {
+        "development32": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 24,
+                "cactusSmall": 8,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 6.645821699989028,
+              "episodes": 32,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0497477500000105,
+              "mean_steps": 270.75,
+              "mean_survival_s": 4.5125,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1303.6762632398495
+            },
+            "weights_sha256": "68fe8134c58c0684c1df7ca15649ebd210c2f8bddfe8e6f3c05b568a56cbd2e0"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.35168393782383417,
+                0.43837897853441893,
+                0.20993708364174685
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 20,
+                "cactusSmall": 12,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 1004,
+              "episode_seconds_sum": 8.26166490000469,
+              "episodes": 32,
+              "first_pass_rate": 0.46875,
+              "iqr": 11.0,
+              "jumps": 564,
+              "limit_rate": 0,
+              "max": 105,
+              "maximum_speed_rate": 0,
+              "mean": 52,
+              "mean_reward": 3.8167382500000184,
+              "mean_steps": 337.75,
+              "mean_survival_s": 5.629166666666666,
+              "median": 42.0,
+              "min": 41,
+              "q1": 42.0,
+              "q3": 53.0,
+              "second_pass_rate": 0.25,
+              "std": 15.825663111011362,
+              "steps_per_episode_second": 1308.2108910025952
+            },
+            "weights_sha256": "3ea9ae804e73936f76070a770bd3d539bf5372ef208ce014e45d4dee35a9abf6"
+          },
+          {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.12040848499710978,
+                0.24438157963880958,
+                0.6352099353640807
+              ],
+              "bird_band_rate": 0.96875,
+              "collisions": {
+                "cactusLarge": 20,
+                "cactusSmall": 5,
+                "pterodactyl": 7,
+                "unknown": 0
+              },
+              "ducks": 7174,
+              "episode_seconds_sum": 69.48031210000772,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 281.25,
+              "jumps": 3787,
+              "limit_rate": 0,
+              "max": 1265,
+              "maximum_speed_rate": 0,
+              "mean": 701.125,
+              "mean_reward": 94.38963028125097,
+              "mean_steps": 3568.0625,
+              "mean_survival_s": 59.467708333333334,
+              "median": 677.0,
+              "min": 370,
+              "q1": 554.0,
+              "q3": 835.25,
+              "second_pass_rate": 1.0,
+              "std": 187.25345080587883,
+              "steps_per_episode_second": 1643.3144375583095
+            },
+            "weights_sha256": "0f05be0e8b0a946d294e0cfb451774c4e9f2ad5d81bcba966780ade7913e4dca"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.1659658008456856,
+                0.6735165652153711,
+                0.16051763393894336
+              ],
+              "bird_band_rate": 0.5625,
+              "collisions": {
+                "cactusLarge": 22,
+                "cactusSmall": 0,
+                "pterodactyl": 10,
+                "unknown": 0
+              },
+              "ducks": 1880,
+              "episode_seconds_sum": 52.77387199996883,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 180.25,
+              "jumps": 2887,
+              "limit_rate": 0,
+              "max": 641,
+              "maximum_speed_rate": 0,
+              "mean": 496.09375,
+              "mean_reward": 68.6233739687509,
+              "mean_steps": 2690.125,
+              "mean_survival_s": 44.83541666666667,
+              "median": 477.0,
+              "min": 358,
+              "q1": 407.75,
+              "q3": 588.0,
+              "second_pass_rate": 1.0,
+              "std": 94.76945178661468,
+              "steps_per_episode_second": 1631.185977789366
+            },
+            "weights_sha256": "0913dc5504c0685f3074278e877ffe3b0000501bdb0d7e7c2ce01c8200d339bd"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.2527086185622771,
+                0.5045214069604314,
+                0.24276997447729154
+              ],
+              "bird_band_rate": 0.21875,
+              "collisions": {
+                "cactusLarge": 17,
+                "cactusSmall": 10,
+                "pterodactyl": 5,
+                "unknown": 0
+              },
+              "ducks": 2121,
+              "episode_seconds_sum": 37.12178400000266,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 277.0,
+              "jumps": 2353,
+              "limit_rate": 0,
+              "max": 537,
+              "maximum_speed_rate": 0,
+              "mean": 328.21875,
+              "mean_reward": 45.08417103125056,
+              "mean_steps": 1848.84375,
+              "mean_survival_s": 30.8140625,
+              "median": 385.0,
+              "min": 53,
+              "q1": 164.75,
+              "q3": 441.75,
+              "second_pass_rate": 0.9375,
+              "std": 156.6093834734544,
+              "steps_per_episode_second": 1593.754222587895
+            },
+            "weights_sha256": "23abb5ba3455b40fe86d655db9f03bc5b77308c6b681f14e2149eae678be7a82"
+          }
+        ],
+        "development8": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 1.68960280000465,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1281.3662477323319
+            },
+            "weights_sha256": "68fe8134c58c0684c1df7ca15649ebd210c2f8bddfe8e6f3c05b568a56cbd2e0"
+          },
+          {
+            "step": 10000,
+            "summary": {
+              "action_ratios": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 0,
+              "episode_seconds_sum": 1.6422563000087393,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04646412500001,
+              "mean_steps": 270.625,
+              "mean_survival_s": 4.510416666666667,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1318.3082323925194
+            },
+            "weights_sha256": "826eeb8975d28c4649ba55b6ef0296813692d24dca723bae10eaec7b77cc7ffa"
+          },
+          {
+            "step": 25000,
+            "summary": {
+              "action_ratios": [
+                0.15996301433194637,
+                0.0,
+                0.8400369856680536
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 28,
+              "episode_seconds_sum": 1.6477948000174365,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.03989712500001,
+              "mean_steps": 270.375,
+              "mean_survival_s": 4.50625,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1312.6634457015593
+            },
+            "weights_sha256": "d02ae6d04890f68282ab5da6471d6b4134a236c71be127585b935c61700974c8"
+          },
+          {
+            "step": 50000,
+            "summary": {
+              "action_ratios": [
+                0.7080350039777248,
+                0.12052505966587113,
+                0.17143993635640414
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 2,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 99,
+              "episode_seconds_sum": 1.8546025000032387,
+              "episodes": 8,
+              "first_pass_rate": 0.375,
+              "iqr": 11.5,
+              "jumps": 33,
+              "limit_rate": 0,
+              "max": 74,
+              "maximum_speed_rate": 0,
+              "mean": 48.125,
+              "mean_reward": 3.195689250000015,
+              "mean_steps": 314.25,
+              "mean_survival_s": 5.2375,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 52.5,
+              "second_pass_rate": 0.125,
+              "std": 11.789068786682977,
+              "steps_per_episode_second": 1355.546538946006
+            },
+            "weights_sha256": "d9d837d9f926c1ef0a41809ef9a9998feae6e27f717f1a3aa3acaf4043035d8c"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.3756443298969072,
+                0.40914948453608246,
+                0.21520618556701032
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 261,
+              "episode_seconds_sum": 2.2286284000001615,
+              "episodes": 8,
+              "first_pass_rate": 0.5,
+              "iqr": 29.75,
+              "jumps": 149,
+              "limit_rate": 0,
+              "max": 105,
+              "maximum_speed_rate": 0,
+              "mean": 60.125,
+              "mean_reward": 5.145736750000026,
+              "mean_steps": 388.0,
+              "mean_survival_s": 6.466666666666667,
+              "median": 54.0,
+              "min": 41,
+              "q1": 41.75,
+              "q3": 71.5,
+              "second_pass_rate": 0.5,
+              "std": 23.055445591629137,
+              "steps_per_episode_second": 1392.784907524186
+            },
+            "weights_sha256": "3ea9ae804e73936f76070a770bd3d539bf5372ef208ce014e45d4dee35a9abf6"
+          },
+          {
+            "step": 200000,
+            "summary": {
+              "action_ratios": [
+                0.23536895674300254,
+                0.623303647158609,
+                0.14132739609838846
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 183,
+              "episode_seconds_sum": 6.211093900012202,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 9.25,
+              "jumps": 379,
+              "limit_rate": 0,
+              "max": 237,
+              "maximum_speed_rate": 0,
+              "mean": 194.125,
+              "mean_reward": 26.3257090000002,
+              "mean_steps": 1179.0,
+              "mean_survival_s": 19.65,
+              "median": 189.5,
+              "min": 178,
+              "q1": 184.5,
+              "q3": 193.75,
+              "second_pass_rate": 1.0,
+              "std": 18.42697944397213,
+              "steps_per_episode_second": 1518.5730809803842
+            },
+            "weights_sha256": "855922e3581a47ebb7d7e767cc7c8ff41ec654b144f7df16dd64c5cd494c9434"
+          },
+          {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.12272511761916918,
+                0.25325504212407457,
+                0.6240198402567563
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 2,
+                "pterodactyl": 1,
+                "unknown": 0
+              },
+              "ducks": 1781,
+              "episode_seconds_sum": 16.37704439999652,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 133.0,
+              "jumps": 935,
+              "limit_rate": 0,
+              "max": 1265,
+              "maximum_speed_rate": 0,
+              "mean": 671.375,
+              "mean_reward": 90.3867677500009,
+              "mean_steps": 3427.375,
+              "mean_survival_s": 57.12291666666667,
+              "median": 616.5,
+              "min": 465,
+              "q1": 537.75,
+              "q3": 670.75,
+              "second_pass_rate": 1.0,
+              "std": 253.92515067014756,
+              "steps_per_episode_second": 1674.2337219288374
+            },
+            "weights_sha256": "0f05be0e8b0a946d294e0cfb451774c4e9f2ad5d81bcba966780ade7913e4dca"
+          },
+          {
+            "step": 400000,
+            "summary": {
+              "action_ratios": [
+                0.2222077865835174,
+                0.6859382443376207,
+                0.0918539690788619
+              ],
+              "bird_band_rate": 0.75,
+              "collisions": {
+                "cactusLarge": 3,
+                "cactusSmall": 4,
+                "pterodactyl": 1,
+                "unknown": 0
+              },
+              "ducks": 447,
+              "episode_seconds_sum": 14.327804299995478,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 147.25,
+              "jumps": 743,
+              "limit_rate": 0,
+              "max": 796,
+              "maximum_speed_rate": 0,
+              "mean": 540.875,
+              "mean_reward": 74.34126912500093,
+              "mean_steps": 2886.375,
+              "mean_survival_s": 48.10625,
+              "median": 536.5,
+              "min": 365,
+              "q1": 453.25,
+              "q3": 600.5,
+              "second_pass_rate": 1.0,
+              "std": 136.48698263413777,
+              "steps_per_episode_second": 1611.621677440645
+            },
+            "weights_sha256": "91d0b2efff5bc160f820b9113de8667d3b60becb0648d5918e9cb522f7592d78"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.17055514795793592,
+                0.680166299828809,
+                0.14927855221325506
+              ],
+              "bird_band_rate": 0.5,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 0,
+                "pterodactyl": 3,
+                "unknown": 0
+              },
+              "ducks": 432,
+              "episode_seconds_sum": 12.717483000014909,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 115.75,
+              "jumps": 710,
+              "limit_rate": 0,
+              "max": 631,
+              "maximum_speed_rate": 0,
+              "mean": 466.625,
+              "mean_reward": 64.75194400000085,
+              "mean_steps": 2555.625,
+              "mean_survival_s": 42.59375,
+              "median": 444.5,
+              "min": 388,
+              "q1": 395.0,
+              "q3": 510.75,
+              "second_pass_rate": 1.0,
+              "std": 86.9169348943494,
+              "steps_per_episode_second": 1607.6294342187077
+            },
+            "weights_sha256": "0913dc5504c0685f3074278e877ffe3b0000501bdb0d7e7c2ce01c8200d339bd"
+          },
+          {
+            "step": 600000,
+            "summary": {
+              "action_ratios": [
+                0.6179384092510466,
+                0.2733037675633108,
+                0.10875782318564264
+              ],
+              "bird_band_rate": 0.875,
+              "collisions": {
+                "cactusLarge": 2,
+                "cactusSmall": 1,
+                "pterodactyl": 5,
+                "unknown": 0
+              },
+              "ducks": 369,
+              "episode_seconds_sum": 14.184821299997566,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 304.0,
+              "jumps": 543,
+              "limit_rate": 0,
+              "max": 923,
+              "maximum_speed_rate": 0,
+              "mean": 578.375,
+              "mean_reward": 78.43136687500086,
+              "mean_steps": 3015.875,
+              "mean_survival_s": 50.264583333333334,
+              "median": 512.0,
+              "min": 184,
+              "q1": 468.25,
+              "q3": 772.25,
+              "second_pass_rate": 1.0,
+              "std": 237.8198222544598,
+              "steps_per_episode_second": 1700.9026402048605
+            },
+            "weights_sha256": "54f466cdb18d99c80d97d7e2116b3e71fe6dfbe27eade044096cf906e7944c7a"
+          },
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.4364190251572327,
+                0.1899567610062893,
+                0.373624213836478
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 1265,
+              "episode_seconds_sum": 6.433268299995689,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 9.25,
+              "jumps": 367,
+              "limit_rate": 0,
+              "max": 389,
+              "maximum_speed_rate": 0,
+              "mean": 212.375,
+              "mean_reward": 28.91409000000025,
+              "mean_steps": 1272.0,
+              "mean_survival_s": 21.2,
+              "median": 189.0,
+              "min": 177,
+              "q1": 183.5,
+              "q3": 192.75,
+              "second_pass_rate": 1.0,
+              "std": 71.64583030435197,
+              "steps_per_episode_second": 1581.7776479191486
+            },
+            "weights_sha256": "0bc6033785ca10082a4c979e0a8781286fe3df91dd457a32056121fa12c4f06a"
+          },
+          {
+            "step": 800000,
+            "summary": {
+              "action_ratios": [
+                0.30497365377200875,
+                0.25806451612903225,
+                0.436961830098959
+              ],
+              "bird_band_rate": 0.5,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 3,
+                "pterodactyl": 4,
+                "unknown": 0
+              },
+              "ducks": 426,
+              "episode_seconds_sum": 9.277728599998227,
+              "episodes": 8,
+              "first_pass_rate": 0.875,
+              "iqr": 406.75,
+              "jumps": 361,
+              "limit_rate": 0,
+              "max": 809,
+              "maximum_speed_rate": 0,
+              "mean": 359.5,
+              "mean_reward": 48.266112250000575,
+              "mean_steps": 1945.25,
+              "mean_survival_s": 32.420833333333334,
+              "median": 431.5,
+              "min": 41,
+              "q1": 82.25,
+              "q3": 489.0,
+              "second_pass_rate": 0.875,
+              "std": 273.11326797293674,
+              "steps_per_episode_second": 1677.3502083260955
+            },
+            "weights_sha256": "3bb4382c7d08f47628098490a3b9a5547f061afc7a0474d172840eb2fc5e7b31"
+          },
+          {
+            "step": 900000,
+            "summary": {
+              "action_ratios": [
+                0.17092337917485265,
+                0.4760465467734623,
+                0.35303007405168507
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 4,
+                "cactusSmall": 4,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 188,
+              "episode_seconds_sum": 4.301114000001689,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 89.25,
+              "jumps": 169,
+              "limit_rate": 0,
+              "max": 285,
+              "maximum_speed_rate": 0,
+              "mean": 134.5,
+              "mean_reward": 16.89629212500012,
+              "mean_steps": 827.125,
+              "mean_survival_s": 13.785416666666666,
+              "median": 109.5,
+              "min": 61,
+              "q1": 83.0,
+              "q3": 172.25,
+              "second_pass_rate": 1.0,
+              "std": 73.22762944603433,
+              "steps_per_episode_second": 1538.4386463593853
+            },
+            "weights_sha256": "cf0c4a92b5017f591d79d63199aeab6ce433bcc54268ac54553be1c36933182c"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.23540271111345534,
+                0.5143203755472335,
+                0.2502769133393111
+              ],
+              "bird_band_rate": 0.25,
+              "collisions": {
+                "cactusLarge": 7,
+                "cactusSmall": 0,
+                "pterodactyl": 1,
+                "unknown": 0
+              },
+              "ducks": 702,
+              "episode_seconds_sum": 11.773000899993349,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 58.25,
+              "jumps": 781,
+              "limit_rate": 0,
+              "max": 473,
+              "maximum_speed_rate": 0,
+              "mean": 425.875,
+              "mean_reward": 59.408781250000786,
+              "mean_steps": 2369.875,
+              "mean_survival_s": 39.49791666666667,
+              "median": 425.5,
+              "min": 382,
+              "q1": 396.25,
+              "q3": 454.5,
+              "second_pass_rate": 1.0,
+              "std": 36.666206707071765,
+              "steps_per_episode_second": 1610.3795592176257
+            },
+            "weights_sha256": "23abb5ba3455b40fe86d655db9f03bc5b77308c6b681f14e2149eae678be7a82"
+          }
+        ],
+        "validation64": [
+          {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.12125420745111395,
+                0.24241553030470572,
+                0.6363302622441803
+              ],
+              "bird_band_rate": 0.984375,
+              "collisions": {
+                "cactusLarge": 31,
+                "cactusSmall": 14,
+                "pterodactyl": 19,
+                "unknown": 0
+              },
+              "ducks": 14232,
+              "episode_seconds_sum": 141.27662910000072,
+              "episodes": 64,
+              "first_pass_rate": 1.0,
+              "iqr": 343.75,
+              "jumps": 7484,
+              "limit_rate": 0,
+              "max": 1259,
+              "maximum_speed_rate": 0,
+              "mean": 694.25,
+              "mean_reward": 93.40015198437594,
+              "mean_steps": 3532.609375,
+              "mean_survival_s": 58.87682291666667,
+              "median": 661.0,
+              "min": 417,
+              "q1": 513.5,
+              "q3": 857.25,
+              "second_pass_rate": 1.0,
+              "std": 204.96829023046467,
+              "steps_per_episode_second": 1600.314230600501
+            },
+            "weights_sha256": "0f05be0e8b0a946d294e0cfb451774c4e9f2ad5d81bcba966780ade7913e4dca"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.25338779154850394,
+                0.5172180009756179,
+                0.22939420747587827
+              ],
+              "bird_band_rate": 0.15625,
+              "collisions": {
+                "cactusLarge": 37,
+                "cactusSmall": 21,
+                "pterodactyl": 6,
+                "unknown": 0
+              },
+              "ducks": 4233,
+              "episode_seconds_sum": 77.24208729998645,
+              "episodes": 64,
+              "first_pass_rate": 0.96875,
+              "iqr": 167.25,
+              "jumps": 4766,
+              "limit_rate": 0,
+              "max": 716,
+              "maximum_speed_rate": 0,
+              "mean": 335.515625,
+              "mean_reward": 46.19817350000057,
+              "mean_steps": 1889.828125,
+              "mean_survival_s": 31.497135416666666,
+              "median": 375.5,
+              "min": 43,
+              "q1": 252.25,
+              "q3": 419.5,
+              "second_pass_rate": 0.953125,
+              "std": 150.21994374255328,
+              "steps_per_episode_second": 1565.843236864745
+            },
+            "weights_sha256": "23abb5ba3455b40fe86d655db9f03bc5b77308c6b681f14e2149eae678be7a82"
+          }
+        ]
+      },
+      "stability": {
+        "auc_mean_score": 331.3,
+        "auc_score_transitions": 331300000.0,
+        "drawdown": 0.8223844282238443,
+        "drawdown_from": 300000,
+        "drawdown_to": 900000,
+        "final_minus_selected": -285.5,
+        "final_validation_median": 375.5,
+        "late_development_median": 428.5,
+        "maximum_median": 616.5,
+        "retention": 0.5680786686838124,
+        "selected_validation_median": 661.0
+      }
+    },
+    "HDDQN-F": {
+      "attainment": {
+        "100": 100000,
+        "1000": null,
+        "200": 100000,
+        "500": 1000000,
+        "first_pass_50_pct": 50000
+      },
+      "decision": {
+        "development_candidates": [
+          0,
+          100000,
+          500000,
+          1000000
+        ],
+        "end_sha256": "9126741a4d4ab52361dead454876dc4ddc0e9c198a0dedb3f17315aea67b507c",
+        "end_step": 1000000,
+        "selected_sha256": "9126741a4d4ab52361dead454876dc4ddc0e9c198a0dedb3f17315aea67b507c",
+        "selected_step": 1000000
+      },
+      "runtime": {
+        "progress": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 647.7126747000002,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "resources": {
+          "available_mib": {
+            "max": 5217.05078125,
+            "median": 5098.80078125,
+            "min": 4800.21875
+          },
+          "system_cpu_pct": {
+            "max": 47.5,
+            "median": 10.3,
+            "min": 4.8
+          },
+          "tree_rss_mib": {
+            "max": 1859.41796875,
+            "median": 1640.19140625,
+            "min": 1489.69140625
+          }
+        },
+        "samples": 639
+      },
+      "splits": {
+        "development32": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 24,
+                "cactusSmall": 8,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 32,
+              "episode_seconds_sum": 6.7303011000403785,
+              "episodes": 32,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0234790000000102,
+              "mean_steps": 269.75,
+              "mean_survival_s": 4.495833333333334,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1282.557774413423
+            },
+            "weights_sha256": "bff1fd7e730d0a8e6e0906eacbf00ee04328aabcad14aedf24ee374aec7b1fd4"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.17454959956181257,
+                0.5276013678553981,
+                0.2978490325827893
+              ],
+              "bird_band_rate": 0.375,
+              "collisions": {
+                "cactusLarge": 22,
+                "cactusSmall": 0,
+                "pterodactyl": 10,
+                "unknown": 0
+              },
+              "ducks": 1056,
+              "episode_seconds_sum": 41.79304820001562,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 225.5,
+              "jumps": 985,
+              "limit_rate": 0,
+              "max": 537,
+              "maximum_speed_rate": 0,
+              "mean": 375.78125,
+              "mean_reward": 52.23293962500064,
+              "mean_steps": 2110.96875,
+              "mean_survival_s": 35.1828125,
+              "median": 405.5,
+              "min": 194,
+              "q1": 245.5,
+              "q3": 471.0,
+              "second_pass_rate": 1.0,
+              "std": 110.95850266886323,
+              "steps_per_episode_second": 1616.3214436216872
+            },
+            "weights_sha256": "736000641e65b9cf7014674f0dd1318daef1ae49bc80358c3bfce12d27bb313e"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.4837770140385624,
+                0.3278266441428322,
+                0.18839634181860546
+              ],
+              "bird_band_rate": 0.9375,
+              "collisions": {
+                "cactusLarge": 3,
+                "cactusSmall": 2,
+                "pterodactyl": 27,
+                "unknown": 0
+              },
+              "ducks": 2067,
+              "episode_seconds_sum": 53.31025949999457,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 48.5,
+              "jumps": 2877,
+              "limit_rate": 0,
+              "max": 563,
+              "maximum_speed_rate": 0,
+              "mean": 492.46875,
+              "mean_reward": 68.32443368750091,
+              "mean_steps": 2682.34375,
+              "mean_survival_s": 44.705729166666664,
+              "median": 484.0,
+              "min": 389,
+              "q1": 470.0,
+              "q3": 518.5,
+              "second_pass_rate": 1.0,
+              "std": 39.34461833511013,
+              "steps_per_episode_second": 1610.1028358342307
+            },
+            "weights_sha256": "7190c5e949c9701cf43a25f51444fd2ba0f5fd5dd743148fb1d7cd24047b84ec"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.1622650024102317,
+                0.5156972748997446,
+                0.3220377226900237
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 32,
+                "unknown": 0
+              },
+              "ducks": 4068,
+              "episode_seconds_sum": 61.39595920001011,
+              "episodes": 32,
+              "first_pass_rate": 1.0,
+              "iqr": 78.25,
+              "jumps": 3987,
+              "limit_rate": 0,
+              "max": 1199,
+              "maximum_speed_rate": 0,
+              "mean": 578.59375,
+              "mean_reward": 79.05925418750093,
+              "mean_steps": 3046.90625,
+              "mean_survival_s": 50.78177083333333,
+              "median": 522.0,
+              "min": 469,
+              "q1": 485.5,
+              "q3": 563.75,
+              "second_pass_rate": 1.0,
+              "std": 167.88088315058195,
+              "steps_per_episode_second": 1588.0686818878455
+            },
+            "weights_sha256": "9126741a4d4ab52361dead454876dc4ddc0e9c198a0dedb3f17315aea67b507c"
+          }
+        ],
+        "development8": [
+          {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 8,
+              "episode_seconds_sum": 1.6542881000059424,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0201955000000105,
+              "mean_steps": 269.625,
+              "mean_survival_s": 4.49375,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1303.8841299724345
+            },
+            "weights_sha256": "bff1fd7e730d0a8e6e0906eacbf00ee04328aabcad14aedf24ee374aec7b1fd4"
+          },
+          {
+            "step": 10000,
+            "summary": {
+              "action_ratios": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 5,
+                "cactusSmall": 3,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 8,
+              "episode_seconds_sum": 1.6800688000148511,
+              "episodes": 8,
+              "first_pass_rate": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.0201955000000105,
+              "mean_steps": 269.625,
+              "mean_survival_s": 4.49375,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 1283.875993638435
+            },
+            "weights_sha256": "6f7a00a8ff9579d7b7c5e736902acea41702ee06972597bf24ac4b01d89d085b"
+          },
+          {
+            "step": 25000,
+            "summary": {
+              "action_ratios": [
+                0.6558787382220401,
+                0.06923392052437526,
+                0.2748873412535846
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 13,
+              "episode_seconds_sum": 1.8335704000055557,
+              "episodes": 8,
+              "first_pass_rate": 0.375,
+              "iqr": 9.25,
+              "jumps": 6,
+              "limit_rate": 0,
+              "max": 66,
+              "maximum_speed_rate": 0,
+              "mean": 46.5,
+              "mean_reward": 2.9547130000000137,
+              "mean_steps": 305.125,
+              "mean_survival_s": 5.085416666666666,
+              "median": 41.0,
+              "min": 41,
+              "q1": 41.0,
+              "q3": 50.25,
+              "second_pass_rate": 0.125,
+              "std": 8.976158898517147,
+              "steps_per_episode_second": 1331.2823985338134
+            },
+            "weights_sha256": "9cfefad63bb6dee7b48ce3bfd0fac74746d07149204850bac3568a98ed31a923"
+          },
+          {
+            "step": 50000,
+            "summary": {
+              "action_ratios": [
+                0.6337736337736338,
+                0.05957005957005957,
+                0.30665630665630667
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 4,
+                "cactusSmall": 4,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 33,
+              "episode_seconds_sum": 2.712609499998507,
+              "episodes": 8,
+              "first_pass_rate": 0.625,
+              "iqr": 51.0,
+              "jumps": 35,
+              "limit_rate": 0,
+              "max": 145,
+              "maximum_speed_rate": 0,
+              "mean": 75.75,
+              "mean_reward": 7.6650631250000405,
+              "mean_steps": 482.625,
+              "mean_survival_s": 8.04375,
+              "median": 63.0,
+              "min": 41,
+              "q1": 41.75,
+              "q3": 92.75,
+              "second_pass_rate": 0.625,
+              "std": 40.99390198553927,
+              "steps_per_episode_second": 1423.3526794041402
+            },
+            "weights_sha256": "c35eb5848c77ba86b94a9fc0f4ea8bdcc5643894259d1293d2c36ebca2a7fa6f"
+          },
+          {
+            "step": 100000,
+            "summary": {
+              "action_ratios": [
+                0.18862073614669003,
+                0.562154509909667,
+                0.249224753943643
+              ],
+              "bird_band_rate": 0.25,
+              "collisions": {
+                "cactusLarge": 6,
+                "cactusSmall": 0,
+                "pterodactyl": 2,
+                "unknown": 0
+              },
+              "ducks": 251,
+              "episode_seconds_sum": 9.161981200013543,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 165.5,
+              "jumps": 215,
+              "limit_rate": 0,
+              "max": 474,
+              "maximum_speed_rate": 0,
+              "mean": 324.25,
+              "mean_reward": 45.03327912500051,
+              "mean_steps": 1854.25,
+              "mean_survival_s": 30.904166666666665,
+              "median": 299.0,
+              "min": 198,
+              "q1": 237.75,
+              "q3": 403.25,
+              "second_pass_rate": 1.0,
+              "std": 109.28697478264671,
+              "steps_per_episode_second": 1619.08212603384
+            },
+            "weights_sha256": "736000641e65b9cf7014674f0dd1318daef1ae49bc80358c3bfce12d27bb313e"
+          },
+          {
+            "step": 200000,
+            "summary": {
+              "action_ratios": [
+                0.08810644166801883,
+                0.47509329871815675,
+                0.43680025961382446
+              ],
+              "bird_band_rate": 0.25,
+              "collisions": {
+                "cactusLarge": 2,
+                "cactusSmall": 6,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 568,
+              "episode_seconds_sum": 7.87851860000228,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 122.5,
+              "jumps": 587,
+              "limit_rate": 0,
+              "max": 468,
+              "maximum_speed_rate": 0,
+              "mean": 265.125,
+              "mean_reward": 36.404541875000376,
+              "mean_steps": 1540.75,
+              "mean_survival_s": 25.679166666666667,
+              "median": 233.5,
+              "min": 146,
+              "q1": 176.0,
+              "q3": 298.5,
+              "second_pass_rate": 1.0,
+              "std": 127.14720096913543,
+              "steps_per_episode_second": 1564.5073174031006
+            },
+            "weights_sha256": "3b6d0139ca965d8b661658cf38ccabbe35630dee6a161310f09f31dd602d2685"
+          },
+          {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.3438022051453391,
+                0.21372090433233099,
+                0.44247689052232986
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 8,
+                "cactusSmall": 0,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 928,
+              "episode_seconds_sum": 5.93582339999557,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 20.25,
+              "jumps": 714,
+              "limit_rate": 0,
+              "max": 220,
+              "maximum_speed_rate": 0,
+              "mean": 184.375,
+              "mean_reward": 24.79103312500018,
+              "mean_steps": 1122.375,
+              "mean_survival_s": 18.70625,
+              "median": 187.5,
+              "min": 147,
+              "q1": 174.0,
+              "q3": 194.25,
+              "second_pass_rate": 1.0,
+              "std": 22.595432534664422,
+              "steps_per_episode_second": 1512.6797741332232
+            },
+            "weights_sha256": "4e9388d6339f5bc53d1d047380bfc65a69a9709301650317287e09e3dc035a0c"
+          },
+          {
+            "step": 400000,
+            "summary": {
+              "action_ratios": [
+                0.20475154153064926,
+                0.2870874138556402,
+                0.5081610446137106
+              ],
+              "bird_band_rate": 0.5,
+              "collisions": {
+                "cactusLarge": 4,
+                "cactusSmall": 0,
+                "pterodactyl": 4,
+                "unknown": 0
+              },
+              "ducks": 1035,
+              "episode_seconds_sum": 10.112996599993494,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 273.25,
+              "jumps": 1069,
+              "limit_rate": 0,
+              "max": 520,
+              "maximum_speed_rate": 0,
+              "mean": 369.375,
+              "mean_reward": 51.10770487500061,
+              "mean_steps": 2067.75,
+              "mean_survival_s": 34.4625,
+              "median": 392.0,
+              "min": 172,
+              "q1": 232.5,
+              "q3": 505.75,
+              "second_pass_rate": 1.0,
+              "std": 147.4555017623961,
+              "steps_per_episode_second": 1635.7169545583197
+            },
+            "weights_sha256": "d1b47c530fb78e231f96dedca7ba07357ef70a4d3d8c23b5410f0a0386ab129c"
+          },
+          {
+            "step": 500000,
+            "summary": {
+              "action_ratios": [
+                0.4837555325360203,
+                0.3247010076278369,
+                0.19154345983614277
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 1,
+                "pterodactyl": 7,
+                "unknown": 0
+              },
+              "ducks": 542,
+              "episode_seconds_sum": 13.39242160001595,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 36.5,
+              "jumps": 693,
+              "limit_rate": 0,
+              "max": 520,
+              "maximum_speed_rate": 0,
+              "mean": 486.25,
+              "mean_reward": 67.5223075000009,
+              "mean_steps": 2654.75,
+              "mean_survival_s": 44.24583333333333,
+              "median": 474.5,
+              "min": 465,
+              "q1": 469.25,
+              "q3": 505.75,
+              "second_pass_rate": 1.0,
+              "std": 22.9891278651453,
+              "steps_per_episode_second": 1585.8222384497442
+            },
+            "weights_sha256": "7190c5e949c9701cf43a25f51444fd2ba0f5fd5dd743148fb1d7cd24047b84ec"
+          },
+          {
+            "step": 600000,
+            "summary": {
+              "action_ratios": [
+                0.12256026091831014,
+                0.8307088620496357,
+                0.046730877032054224
+              ],
+              "bird_band_rate": 0.625,
+              "collisions": {
+                "cactusLarge": 3,
+                "cactusSmall": 2,
+                "pterodactyl": 3,
+                "unknown": 0
+              },
+              "ducks": 228,
+              "episode_seconds_sum": 12.093898699997226,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 51.5,
+              "jumps": 325,
+              "limit_rate": 0,
+              "max": 502,
+              "maximum_speed_rate": 0,
+              "mean": 443.5,
+              "mean_reward": 61.77801662500082,
+              "mean_steps": 2452.875,
+              "mean_survival_s": 40.88125,
+              "median": 462.0,
+              "min": 368,
+              "q1": 421.5,
+              "q3": 473.0,
+              "second_pass_rate": 1.0,
+              "std": 49.555164067070606,
+              "steps_per_episode_second": 1622.5536931282963
+            },
+            "weights_sha256": "b4122e83f6b43c207fc1299083bdc7a29d09cb31f63465a0b04bf11d4e636534"
+          },
+          {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.4631509682271104,
+                0.17470389170896786,
+                0.3621451400639218
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 8,
+                "unknown": 0
+              },
+              "ducks": 936,
+              "episode_seconds_sum": 13.255259300014586,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 33.5,
+              "jumps": 795,
+              "limit_rate": 0,
+              "max": 520,
+              "maximum_speed_rate": 0,
+              "mean": 487.25,
+              "mean_reward": 67.6580411250009,
+              "mean_steps": 2659.5,
+              "mean_survival_s": 44.325,
+              "median": 474.5,
+              "min": 467,
+              "q1": 472.25,
+              "q3": 505.75,
+              "second_pass_rate": 1.0,
+              "std": 22.08910526545997,
+              "steps_per_episode_second": 1605.0987399376327
+            },
+            "weights_sha256": "a1b70e109009bd4297ef6be54e7e8ac1e133a360076258f7aa233b64e1a7256d"
+          },
+          {
+            "step": 800000,
+            "summary": {
+              "action_ratios": [
+                0.32129530345271284,
+                0.387390092215312,
+                0.29131460433197515
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 1,
+                "pterodactyl": 6,
+                "unknown": 0
+              },
+              "ducks": 960,
+              "episode_seconds_sum": 14.222368599999754,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 54.0,
+              "jumps": 756,
+              "limit_rate": 0,
+              "max": 923,
+              "maximum_speed_rate": 0,
+              "mean": 548,
+              "mean_reward": 75.18406012500091,
+              "mean_steps": 2914.375,
+              "mean_survival_s": 48.572916666666664,
+              "median": 476.5,
+              "min": 458,
+              "q1": 473.0,
+              "q3": 527.0,
+              "second_pass_rate": 1.0,
+              "std": 158.21865521215523,
+              "steps_per_episode_second": 1639.3190653208358
+            },
+            "weights_sha256": "14081976964da93bfe0e52cb3974f7b92fb3df530684b4a9d910e40248b01227"
+          },
+          {
+            "step": 900000,
+            "summary": {
+              "action_ratios": [
+                0.10700132100396301,
+                0.30944517833553503,
+                0.5835535006605019
+              ],
+              "bird_band_rate": 0.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 8,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "ducks": 114,
+              "episode_seconds_sum": 2.1612458000017796,
+              "episodes": 8,
+              "first_pass_rate": 0.75,
+              "iqr": 5.5,
+              "jumps": 137,
+              "limit_rate": 0,
+              "max": 84,
+              "maximum_speed_rate": 0,
+              "mean": 58.5,
+              "mean_reward": 4.8889110000000215,
+              "mean_steps": 378.5,
+              "mean_survival_s": 6.308333333333334,
+              "median": 59.0,
+              "min": 42,
+              "q1": 55.0,
+              "q3": 60.5,
+              "second_pass_rate": 0.75,
+              "std": 12.972498382567418,
+              "steps_per_episode_second": 1401.0437868739903
+            },
+            "weights_sha256": "13debce2d5e542bcb92edaf8ff09633a5efdea550e1ff287dbfdaa38b1b40f99"
+          },
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.16158561842432276,
+                0.5020296578576754,
+                0.3363847237180018
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 8,
+                "unknown": 0
+              },
+              "ducks": 1032,
+              "episode_seconds_sum": 15.181111199999577,
+              "episodes": 8,
+              "first_pass_rate": 1.0,
+              "iqr": 109.25,
+              "jumps": 998,
+              "limit_rate": 0,
+              "max": 809,
+              "maximum_speed_rate": 0,
+              "mean": 569.75,
+              "mean_reward": 78.13162525000098,
+              "mean_steps": 3017.75,
+              "mean_survival_s": 50.295833333333334,
+              "median": 509.5,
+              "min": 473,
+              "q1": 483.5,
+              "q3": 592.75,
+              "second_pass_rate": 1.0,
+              "std": 134.93358154503804,
+              "steps_per_episode_second": 1590.2656717250495
+            },
+            "weights_sha256": "9126741a4d4ab52361dead454876dc4ddc0e9c198a0dedb3f17315aea67b507c"
+          }
+        ],
+        "validation64": [
+          {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.17003758983394224,
+                0.5116874138866352,
+                0.3182749962794226
+              ],
+              "bird_band_rate": 1.0,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 1,
+                "pterodactyl": 62,
+                "unknown": 0
+              },
+              "ducks": 8568,
+              "episode_seconds_sum": 130.70610930004477,
+              "episodes": 64,
+              "first_pass_rate": 1.0,
+              "iqr": 241.75,
+              "jumps": 8402,
+              "limit_rate": 0,
+              "max": 969,
+              "maximum_speed_rate": 0,
+              "mean": 624.78125,
+              "mean_reward": 85.06215312500102,
+              "mean_steps": 3254.703125,
+              "mean_survival_s": 54.245052083333334,
+              "median": 576.5,
+              "min": 475,
+              "q1": 497.0,
+              "q3": 738.75,
+              "second_pass_rate": 1.0,
+              "std": 140.47204644815756,
+              "steps_per_episode_second": 1593.6592491008273
+            },
+            "weights_sha256": "9126741a4d4ab52361dead454876dc4ddc0e9c198a0dedb3f17315aea67b507c"
+          }
+        ]
+      },
+      "stability": {
+        "auc_mean_score": 327.75,
+        "auc_score_transitions": 327750000.0,
+        "drawdown": 0.8761804826862539,
+        "drawdown_from": 800000,
+        "drawdown_to": 900000,
+        "final_minus_selected": 0.0,
+        "final_validation_median": 576.5,
+        "late_development_median": 474.5,
+        "maximum_median": 509.5,
+        "retention": 1.0,
+        "selected_validation_median": 576.5
+      }
+    }
+  },
+  "training_seed_comparison": {
+    "auc_mean_score": {
+      "control_sd": 23.760126799342505,
+      "deltas": {
+        "D": -63.828750000000014,
+        "E": -54.5,
+        "F": 36.32499999999999
+      },
+      "experiment_sd": 44.34881706426902,
+      "improved": 1,
+      "median_delta": -54.5
+    },
+    "drawdown": {
+      "control_sd": 0.21137084196566122,
+      "deltas": {
+        "D": 0.12166856399414538,
+        "E": 0.09002433090024331,
+        "F": -0.28881621812554314
+      },
+      "experiment_sd": 0.1820463783167262,
+      "improved": 1,
+      "median_delta": 0.09002433090024331
+    },
+    "final_validation_median": {
+      "control_sd": 100.55968377038583,
+      "deltas": {
+        "D": 17.0,
+        "E": -304.5,
+        "F": -378.0
+      },
+      "experiment_sd": 219.75004740234604,
+      "improved": 1,
+      "median_delta": -304.5
+    },
+    "late_development_median": {
+      "control_sd": 36.68446537705027,
+      "deltas": {
+        "D": 43.75,
+        "E": -134.75,
+        "F": -44.5
+      },
+      "experiment_sd": 83.58241940344473,
+      "improved": 1,
+      "median_delta": -44.5
+    },
+    "retention": {
+      "control_sd": 0.2207229898510313,
+      "deltas": {
+        "D": 0.03445605198920543,
+        "E": -0.4260786686838124,
+        "F": -0.621904761904762
+      },
+      "experiment_sd": 0.386492056603158,
+      "improved": 1,
+      "median_delta": -0.4260786686838124
+    },
+    "selected_validation_median": {
+      "control_sd": 54.72735452525851,
+      "deltas": {
+        "D": -2.5,
+        "E": -161.0,
+        "F": -51.5
+      },
+      "experiment_sd": 28.053520278211074,
+      "improved": 0,
+      "median_delta": -51.5
+    }
+  }
+}

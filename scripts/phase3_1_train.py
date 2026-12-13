@@ -28,7 +28,7 @@ def settings(config, name):
     )
 
 
-def execute(root, config, plan, name, budget, resume=None):
+def execute(root, config, plan, name, budget, resume=None, **diagnostics):
     metadata = root / name / "manifest.json"
     completed = root / name / f"complete-{budget:07d}.json"
     if completed.is_file():
@@ -65,7 +65,7 @@ def execute(root, config, plan, name, budget, resume=None):
         try:
             if disk_usage(root).free < 2 * 1024**3:
                 raise RuntimeError("insufficient disk space for a run and its checkpoints")
-            run(root, config, plan, name, budget, resume, telemetry=True)
+            run(root, config, plan, name, budget, resume, telemetry=True, **diagnostics)
         except BaseException as exc:
             report("interrupted", error_type=type(exc).__name__, failure=str(exc))
             raise
