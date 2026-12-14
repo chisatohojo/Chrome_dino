@@ -5,6 +5,7 @@ import io
 import json
 import sqlite3
 from collections import defaultdict
+from shutil import copyfile
 from statistics import mean, median, stdev
 
 import torch
@@ -326,7 +327,8 @@ def collect(root, docs, frozen):
     save_json(docs / "paired.json", paired_data)
     save_json(docs / "learning.json", {"development": curves, "evolution": evolution})
     save_json(docs / "video-assets.json", assets)
-    for name in ("frozen", "freeze-receipt", "benchmark"):
+    copyfile(root / "frozen.json", docs / "frozen.json")
+    for name in ("freeze-receipt", "benchmark"):
         save_json(docs / f"{name}.json", read(root / f"{name}.json"))
     csv_rows = [
         {

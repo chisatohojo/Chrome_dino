@@ -16,6 +16,7 @@ from chrome_dino.evaluation import save_json
 from chrome_dino.genetic_training import read
 
 FILES = (
+    ".gitattributes",
     "README.md",
     "AGENTS.md",
     "docs/ROADMAP.md",
@@ -106,7 +107,8 @@ def main():
                 phase_files=FILES,
                 message="Freeze and evaluate all Chrome Dino research policies",
             )
-            inventory(root)
+    if args.publish:
+        inventory(root)
 
 
 if __name__ == "__main__":
