@@ -1,0 +1,49 @@
+{
+  "after": {
+    "archive_snapshot_sha256": "dcf0f21938bc2d8c228069a11f2b6358df1a78a972635ec0b56cb6c2fff16cab",
+    "archived_bytes": 69691427939,
+    "archived_files": 28889,
+    "checkpoint_bytes": 68851605580,
+    "checkpoint_count": 2726,
+    "phases": {
+      "phase2": 84,
+      "phase3": 78,
+      "phase3-1": 222,
+      "phase3-2": 78,
+      "phase3-3": 84,
+      "phase4-0": 1059,
+      "phase4-1": 996,
+      "phase5": 125
+    }
+  },
+  "before": {
+    "archive_snapshot_sha256": "dcf0f21938bc2d8c228069a11f2b6358df1a78a972635ec0b56cb6c2fff16cab",
+    "archived_bytes": 69691427939,
+    "archived_files": 28889,
+    "checkpoint_bytes": 68851605580,
+    "checkpoint_count": 2726,
+    "phases": {
+      "phase2": 84,
+      "phase3": 78,
+      "phase3-1": 222,
+      "phase3-2": 78,
+      "phase3-3": 84,
+      "phase4-0": 1059,
+      "phase4-1": 996,
+      "phase5": 125
+    }
+  },
+  "verification": {
+    "dependencies": "No broken requirements found.",
+    "format": "137 files already formatted",
+    "machine": {
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "logical_cpus": 24,
+      "os": "Windows",
+      "physical_cpus": 16,
+      "ram_gib": 15.65
+    },
+    "pytest": "202 passed, 1 warning in 66.55s (0:01:06)",
+    "ruff": "All checks passed!"
+  }
+}

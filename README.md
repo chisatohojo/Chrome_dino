@@ -1,5 +1,11 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 6 の最終性能比較
+
+全30学習系統と5ベースラインの開発選択・予算終了モデルを凍結し、公式Chromeの共通128コースで評価しました。主比較は100万遷移枠です。GA・NEATの200万枠、対応ブートストラップ、学習コスト、映像候補を参照できます。 [実測報告](docs/PHASE_6_REPORT.md) · [研究要約](docs/RESEARCH_SUMMARY.md) · [映像素材索引](docs/results/phase6/video-assets.json)
+
+評価台帳は `outputs/phase6/episodes.sqlite3` に保存します。中断した場合は同じ保存先で `python scripts/phase6_run.py evaluate` を使い、台帳で未確定の試行を再開します。最終セットは使用済みホールドアウトです。 [凍結・実行条件](docs/FINAL_EVALUATION_PROTOCOL.md)
+
 ## Phase 5 の画像認識型Double DQN
 
 公式Chromeのゲーム画面を200×50グレースケールに縮小し、過去12・8・4 tickと現在の4枚をCNNへ入力します。数値観測HDDQN-D/E/Fと同じ学習条件で、画像方策CNN-D/E/Fを比較します。 [実験仕様・実行手順](docs/CNN_ARCHITECTURE.md) · [実測報告](docs/PHASE_5_REPORT.md)
