@@ -234,14 +234,27 @@ def weighted_huber(q, expected, weights):
 
 
 class DQN:
-    def __init__(self, config: DQNConfig, initialization: int, device="cpu"):
+    def __init__(
+        self,
+        config: DQNConfig,
+        initialization: int,
+        device="cpu",
+        *,
+        network=QNetwork,
+        actor_device="cpu",
+    ):
         self.config = config
         self.device = torch.device(device)
+        self.actor_device = torch.device(actor_device)
         with torch.random.fork_rng(devices=[]):
             torch.manual_seed(initialization)
-            self.online = QNetwork().to(self.device)
-            self.target = QNetwork().to(self.device)
-            self.actor = self.online if self.device.type == "cpu" else QNetwork().eval()
+            self.online = network().to(self.device)
+            self.target = network().to(self.device)
+            self.actor = (
+                self.online
+                if self.device == self.actor_device
+                else network().to(self.actor_device).eval()
+            )
         self.target.eval().requires_grad_(False)
         self.optimizer = torch.optim.Adam(
             self.online.parameters(), lr=config.learning_rate, foreach=True
@@ -314,12 +327,20 @@ class DQN:
         return None
 
 
-def choose(actor: QNetwork, observations: np.ndarray, epsilon: float, rng: np.random.Generator):
+def choose(
+    actor: nn.Module,
+    observations: np.ndarray,
+    epsilon: float,
+    rng: np.random.Generator,
+    *,
+    device: torch.device | str = "cpu",
+):
     explored = rng.random(len(observations)) < epsilon
     actions = np.empty(len(explored), dtype=np.int64)
     if explored.any():
         actions[explored] = rng.integers(ACTIONS, size=int(explored.sum()))
     if not explored.all():
         with torch.inference_mode():
-            actions[~explored] = actor(torch.from_numpy(observations[~explored])).argmax(1).numpy()
+            batch = torch.from_numpy(observations[~explored]).to(device)
+            actions[~explored] = actor(batch).argmax(1).cpu().numpy()
     return actions, explored

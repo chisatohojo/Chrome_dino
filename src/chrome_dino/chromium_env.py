@@ -55,7 +55,13 @@ class ChromiumEnv(gym.Env):
         self._needs_reset = False
         if self.render_mode == "human":
             self.render()
-        return observe(self.state), self._info(None)
+        return self._observation(), self._info(None)
+
+    def _observation(self):
+        return observe(self.state)
+
+    def _advance(self, keys):
+        return self.backend.step(keys)
 
     def step(self, action: int):
         if self._needs_reset:
@@ -72,7 +78,7 @@ class ChromiumEnv(gym.Env):
             raise ValueError("held keys must be booleans")
         previous_distance = self.state["distance"]
         self._needs_reset = True
-        self.state = state = self.backend.step(keys)
+        self.state = state = self._advance(keys)
         terminated = state["crashed"]
         truncated = not terminated and state["tick"] >= self.config.episode.max_steps
         self._needs_reset = terminated or truncated
@@ -88,7 +94,7 @@ class ChromiumEnv(gym.Env):
         )
         if self.render_mode == "human":
             self.render()
-        return observe(state), float(reward), terminated, truncated, self._info(reason)
+        return self._observation(), float(reward), terminated, truncated, self._info(reason)
 
     def _info(self, reason: str | None) -> dict:
         return {

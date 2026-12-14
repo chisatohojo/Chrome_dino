@@ -1,5 +1,9 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 5 の画像認識型Double DQN
+
+公式Chromeのゲーム画面を200×50グレースケールに縮小し、過去12・8・4 tickと現在の4枚をCNNへ入力します。数値観測HDDQN-D/E/Fと同じ学習条件で、画像方策CNN-D/E/Fを比較します。 [実験仕様・実行手順](docs/CNN_ARCHITECTURE.md) · [実測報告](docs/PHASE_5_REPORT.md)
+
 ## Phase 4.1 のNEAT
 
 27入力・3出力の直接接続から始め、NEAT-Python 2.0.0で構造と重みを進化させます。NEAT-A/B/Cの各200万遷移を、固定構造GAの対応する学習コースと同じ開発・検証シードで比較します。 [実験仕様・実行手順](docs/NEAT_ARCHITECTURE.md) · [実測報告](docs/PHASE_4_1_REPORT.md)

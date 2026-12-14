@@ -1,0 +1,14 @@
+{
+  "conditions": [
+    "cactusLarge",
+    "cactusSmall",
+    "collision",
+    "day",
+    "duck",
+    "jump",
+    "night",
+    "pterodactyl"
+  ],
+  "matched_ticks": 324,
+  "maximum_abs_pixel_difference": 0
+}

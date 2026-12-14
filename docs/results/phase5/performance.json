@@ -1,0 +1,462 @@
+{
+  "capture": {
+    "gray_rle": {
+      "steps_per_second": 871.6944255130292,
+      "ticks": 500
+    },
+    "png": {
+      "steps_per_second": 391.2920919304967,
+      "ticks": 500
+    }
+  },
+  "network": {
+    "cpu": {
+      "inference_ms": {
+        "1": 0.3402025002287701,
+        "2": 0.5590300002950244,
+        "64": 13.94469124970783
+      },
+      "max_output_difference": 0.0
+    },
+    "cuda": {
+      "inference_ms": {
+        "1": 0.32217874977504835,
+        "2": 0.2769762500975048,
+        "64": 0.6410399997548666
+      },
+      "max_output_difference": 1.4901161193847656e-08
+    }
+  },
+  "runs": {
+    "cpu-cpu-1": {
+      "actor": "cpu",
+      "cuda_peak_mib": 32.0,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1513,
+        "utilization_pct": 1
+      },
+      "learner": "cpu",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 1612.3984375,
+          "median": 1531.50390625,
+          "min": 894.12109375
+        },
+        "system_available_mib": {
+          "max": 4234.8125,
+          "median": 4010.9140625,
+          "min": 3936.64453125
+        },
+        "system_cpu_pct": {
+          "max": 17.8,
+          "median": 10.5,
+          "min": 4.7
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 54.96600696008576,
+      "timings_ms": {
+        "actor_sync_ms": 0.0053000112529844046,
+        "canvas_ms": 0.5,
+        "cdp_ms": 1.1125000019092113,
+        "decode_ms": 0.034500000765547156,
+        "native_step_ms": 0.09999999403953552,
+        "replay_sample": 1.3784500042675063,
+        "transfer": 0.017650003428570926,
+        "update_including_sync_ms": 62.878400000045076
+      },
+      "updates": 268,
+      "workers": 1
+    },
+    "cpu-cpu-2": {
+      "actor": "cpu",
+      "cuda_peak_mib": 32.0,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1481,
+        "utilization_pct": 1
+      },
+      "learner": "cpu",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 2327.078125,
+          "median": 2175.998046875,
+          "min": 2072.26953125
+        },
+        "system_available_mib": {
+          "max": 3896.01953125,
+          "median": 3791.994140625,
+          "min": 2578.79296875
+        },
+        "system_cpu_pct": {
+          "max": 35.2,
+          "median": 11.4,
+          "min": 8.2
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 52.75748491647358,
+      "timings_ms": {
+        "actor_sync_ms": 0.005399982910603285,
+        "canvas_ms": 0.5999999940395355,
+        "cdp_ms": 1.8635000160429627,
+        "decode_ms": 0.03840000135824084,
+        "native_step_ms": 0.09999999403953552,
+        "replay_sample": 1.5703999961260706,
+        "transfer": 0.019400002202019095,
+        "update_including_sync_ms": 64.706400007708
+      },
+      "updates": 268,
+      "workers": 2
+    },
+    "cpu-cpu-4": {
+      "actor": "cpu",
+      "cuda_peak_mib": 32.0,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1501,
+        "utilization_pct": 1
+      },
+      "learner": "cpu",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 3645.21484375,
+          "median": 3399.0859375,
+          "min": 2532.87109375
+        },
+        "system_available_mib": {
+          "max": 3671.79296875,
+          "median": 3407.478515625,
+          "min": 3223.58203125
+        },
+        "system_cpu_pct": {
+          "max": 52.0,
+          "median": 16.05,
+          "min": 7.3
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 48.09000506115359,
+      "timings_ms": {
+        "actor_sync_ms": 0.005700014298781753,
+        "canvas_ms": 0.7999999821186066,
+        "cdp_ms": 3.0851000046823174,
+        "decode_ms": 0.06089999806135893,
+        "native_step_ms": 0.19999998807907104,
+        "replay_sample": 2.144350000889972,
+        "transfer": 0.024599998141638935,
+        "update_including_sync_ms": 67.93604999256786
+      },
+      "updates": 268,
+      "workers": 4
+    },
+    "cpu-cuda-1": {
+      "actor": "cpu",
+      "cuda_peak_mib": 118.427734375,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1559,
+        "utilization_pct": 2
+      },
+      "learner": "cuda",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 1940.6640625,
+          "median": 1891.74609375,
+          "min": 1530.1640625
+        },
+        "system_available_mib": {
+          "max": 3906.4375,
+          "median": 3507.91796875,
+          "min": 3355.640625
+        },
+        "system_cpu_pct": {
+          "max": 31.6,
+          "median": 12.0,
+          "min": 7.4
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 162.01183269604095,
+      "timings_ms": {
+        "actor_sync_ms": 0.5862000107299536,
+        "canvas_ms": 0.4000000059604645,
+        "cdp_ms": 1.0872499842662364,
+        "decode_ms": 0.035200006095692515,
+        "native_step_ms": 0.09999999403953552,
+        "replay_sample": 1.415400009136647,
+        "transfer": 1.5804499998921528,
+        "update_including_sync_ms": 6.9906999851809815
+      },
+      "updates": 268,
+      "workers": 1
+    },
+    "cpu-cuda-2": {
+      "actor": "cpu",
+      "cuda_peak_mib": 122.271484375,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1534,
+        "utilization_pct": 40
+      },
+      "learner": "cuda",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 2556.0078125,
+          "median": 2492.87890625,
+          "min": 2458.14453125
+        },
+        "system_available_mib": {
+          "max": 3251.26171875,
+          "median": 3224.95703125,
+          "min": 3206.1015625
+        },
+        "system_cpu_pct": {
+          "max": 33.7,
+          "median": 13.6,
+          "min": 11.4
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 206.47286229148852,
+      "timings_ms": {
+        "actor_sync_ms": 0.5559000128414482,
+        "canvas_ms": 0.5,
+        "cdp_ms": 1.5042000013636425,
+        "decode_ms": 0.03500000457279384,
+        "native_step_ms": 0.09999999403953552,
+        "replay_sample": 1.4571999927284196,
+        "transfer": 1.6465499938931316,
+        "update_including_sync_ms": 6.594799997401424
+      },
+      "updates": 268,
+      "workers": 2
+    },
+    "cpu-cuda-4": {
+      "actor": "cpu",
+      "cuda_peak_mib": 126.115234375,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1518,
+        "utilization_pct": 2
+      },
+      "learner": "cuda",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 3873.66796875,
+          "median": 3671.046875,
+          "min": 2786.828125
+        },
+        "system_available_mib": {
+          "max": 3289.3125,
+          "median": 3029.296875,
+          "min": 2867.7109375
+        },
+        "system_cpu_pct": {
+          "max": 62.7,
+          "median": 22.9,
+          "min": 15.7
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 155.9736402988337,
+      "timings_ms": {
+        "actor_sync_ms": 0.613199983490631,
+        "canvas_ms": 0.699999988079071,
+        "cdp_ms": 2.707649997319095,
+        "decode_ms": 0.048000001697801054,
+        "native_step_ms": 0.19999998807907104,
+        "replay_sample": 1.8478500132914633,
+        "transfer": 1.8568000086816028,
+        "update_including_sync_ms": 7.230299990624189
+      },
+      "updates": 268,
+      "workers": 4
+    },
+    "cuda-cuda-1": {
+      "actor": "cuda",
+      "cuda_peak_mib": 118.427734375,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1513,
+        "utilization_pct": 42
+      },
+      "learner": "cuda",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 1905.4375,
+          "median": 1876.001953125,
+          "min": 1858.1328125
+        },
+        "system_available_mib": {
+          "max": 3635.0078125,
+          "median": 3618.88671875,
+          "min": 3597.90234375
+        },
+        "system_cpu_pct": {
+          "max": 19.3,
+          "median": 10.6,
+          "min": 9.9
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 237.75401391217594,
+      "timings_ms": {
+        "actor_sync_ms": 0.02340000355616212,
+        "canvas_ms": 0.4000000059604645,
+        "cdp_ms": 1.0059499909402803,
+        "decode_ms": 0.032100011594593525,
+        "native_step_ms": 0.09999999403953552,
+        "replay_sample": 1.2957500002812594,
+        "transfer": 1.4713999989908189,
+        "update_including_sync_ms": 5.723800000851043
+      },
+      "updates": 268,
+      "workers": 1
+    },
+    "cuda-cuda-2": {
+      "actor": "cuda",
+      "cuda_peak_mib": 118.427734375,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1516,
+        "utilization_pct": 30
+      },
+      "learner": "cuda",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 2524.3828125,
+          "median": 2473.15625,
+          "min": 2444.546875
+        },
+        "system_available_mib": {
+          "max": 3467.40234375,
+          "median": 3433.796875,
+          "min": 3384.58984375
+        },
+        "system_cpu_pct": {
+          "max": 35.6,
+          "median": 19.1,
+          "min": 9.0
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 218.61675024392616,
+      "timings_ms": {
+        "actor_sync_ms": 0.025399989681318402,
+        "canvas_ms": 0.5,
+        "cdp_ms": 1.491550006903708,
+        "decode_ms": 0.03429999924264848,
+        "native_step_ms": 0.09999999403953552,
+        "replay_sample": 1.419649983290583,
+        "transfer": 1.6055000014603138,
+        "update_including_sync_ms": 5.543999999645166
+      },
+      "updates": 268,
+      "workers": 2
+    },
+    "cuda-cuda-4": {
+      "actor": "cuda",
+      "cuda_peak_mib": 120.349609375,
+      "gpu": {
+        "driver": "610.88",
+        "name": "NVIDIA GeForce RTX 4060",
+        "total_mib": 8188,
+        "used_mib": 1509,
+        "utilization_pct": 1
+      },
+      "learner": "cuda",
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 3836.6171875,
+          "median": 3662.04296875,
+          "min": 1538.015625
+        },
+        "system_available_mib": {
+          "max": 3762.41015625,
+          "median": 3069.0234375,
+          "min": 2898.08984375
+        },
+        "system_cpu_pct": {
+          "max": 62.7,
+          "median": 27.0,
+          "min": 13.8
+        }
+      },
+      "steps": 1200,
+      "steps_per_second": 165.1712429375255,
+      "timings_ms": {
+        "actor_sync_ms": 0.029300019377842546,
+        "canvas_ms": 0.699999988079071,
+        "cdp_ms": 2.705750011955388,
+        "decode_ms": 0.048999994760379195,
+        "native_step_ms": 0.19999998807907104,
+        "replay_sample": 1.8950499943457544,
+        "transfer": 1.9670499896164984,
+        "update_including_sync_ms": 6.598650012165308
+      },
+      "updates": 268,
+      "workers": 4
+    }
+  },
+  "selected": {
+    "actor": "cuda",
+    "cuda_peak_mib": 118.427734375,
+    "gpu": {
+      "driver": "610.88",
+      "name": "NVIDIA GeForce RTX 4060",
+      "total_mib": 8188,
+      "used_mib": 1516,
+      "utilization_pct": 30
+    },
+    "learner": "cuda",
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 2524.3828125,
+        "median": 2473.15625,
+        "min": 2444.546875
+      },
+      "system_available_mib": {
+        "max": 3467.40234375,
+        "median": 3433.796875,
+        "min": 3384.58984375
+      },
+      "system_cpu_pct": {
+        "max": 35.6,
+        "median": 19.1,
+        "min": 9.0
+      }
+    },
+    "steps": 1200,
+    "steps_per_second": 218.61675024392616,
+    "timings_ms": {
+      "actor_sync_ms": 0.025399989681318402,
+      "canvas_ms": 0.5,
+      "cdp_ms": 1.491550006903708,
+      "decode_ms": 0.03429999924264848,
+      "native_step_ms": 0.09999999403953552,
+      "replay_sample": 1.419649983290583,
+      "transfer": 1.6055000014603138,
+      "update_including_sync_ms": 5.543999999645166
+    },
+    "updates": 268,
+    "workers": 2
+  }
+}

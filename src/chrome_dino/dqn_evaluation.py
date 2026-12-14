@@ -28,6 +28,10 @@ VIDEO_INDEX = 0
 def load_weights(path: Path):
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
     manifest = checkpoint["manifest"] = normalized_manifest(checkpoint["manifest"])
+    if manifest.get("observation", "").startswith("chromium-gray-"):
+        from .cnn_replay import model_from_checkpoint
+
+        return model_from_checkpoint(checkpoint), checkpoint
     if manifest.get("dqn", {}).get("algorithm", "dqn") not in ALGORITHMS:
         raise ValueError("unrecognized checkpoint algorithm")
     if (manifest["browser"], manifest["environment_version"], manifest["observation"]) != (
@@ -74,13 +78,15 @@ def evaluate_model(
     else:
         model, checkpoint = load_weights(weights)
     evolved = checkpoint["manifest"].get("policy") in ("fixed_ga", "neat")
-    track_dynamics = track_dynamics or topology_evolution
+    pixels = checkpoint["manifest"].get("observation", "").startswith("chromium-gray-")
+    track_dynamics = track_dynamics or topology_evolution or pixels
     track_obstacles = track_obstacles or evolved or track_dynamics
     result = []
     pending = iter(enumerate(seeds))
     slots = {}
     trackers = {}
     high_speed_ticks = {}
+    night_ticks = {}
     started = perf_counter()
 
     def reserve(index):
@@ -98,6 +104,7 @@ def evaluate_model(
                 trackers[index].advance(env.state)
             if track_dynamics:
                 high_speed_ticks[index] = 0
+                night_ticks[index] = 0
 
     for slot in range(browser.n):
         reserve(slot)
@@ -120,6 +127,7 @@ def evaluate_model(
                 episode.step(action, False, reward, before, env.state)
                 if track_dynamics:
                     high_speed_ticks[i] += env.state["speed"] >= 8.5
+                    night_ticks[i] += env.state["night"]
                 if track_obstacles:
                     tracker = trackers[i]
                     tracker.observe(before)
@@ -151,6 +159,8 @@ def evaluate_model(
                         row["distance"] = env.state["distance"]
                     if track_dynamics:
                         row["high_speed_ticks"] = high_speed_ticks.pop(i)
+                        row["night_ticks"] = night_ticks.pop(i)
+                        row["night_collision"] = bool(term and env.state["night"])
                     result.append(row)
                     reserve(i)
                 else:
@@ -179,12 +189,23 @@ def evaluate_model(
             outcomes = Counter(event["outcome"] for event in birds if event["altitude"] == height)
             counts = {("pterodactyl", outcome): n for outcome, n in outcomes.items()}
             altitudes[str(height)] = resolved_pass_rates(counts)["pterodactyl"]
+        nighttime = sum(row["night_ticks"] for row in result)
+        daytime = sum(row["steps"] for row in result) - nighttime
+        night_collisions = sum(row["night_collision"] for row in result)
+        day_collisions = sum(row["reason"] == "collision" for row in result) - night_collisions
         summary.update(
             fifth_pass_rate=sum(row["passed"] >= 5 for row in result) / len(result),
             tenth_pass_rate=sum(row["passed"] >= 10 for row in result) / len(result),
             high_speed_seconds=sum(row["high_speed_ticks"] for row in result) / 60,
             bird_encounters=len(birds),
             bird_altitudes=altitudes,
+            day_seconds=daytime / 60,
+            night_seconds=nighttime / 60,
+            night_episodes=sum(row["night_ticks"] > 0 for row in result),
+            night_collisions=night_collisions,
+            day_collisions=day_collisions,
+            day_collisions_per_minute=day_collisions * 3600 / daytime if daytime else None,
+            night_collisions_per_minute=night_collisions * 3600 / nighttime if nighttime else None,
         )
     output_data = {
         "model": checkpoint["manifest"]["experiment"],

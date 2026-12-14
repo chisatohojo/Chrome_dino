@@ -1,0 +1,25 @@
+{
+  "progress": {
+    "epsilon": 0.981,
+    "full": "0020000.pt",
+    "kind": "progress",
+    "seconds": 52.23893279998447,
+    "step": 20000,
+    "updates": 2500,
+    "weights": "0020000.pt"
+  },
+  "replay": {
+    "epsilon": 0.0,
+    "png_frames": 271,
+    "reason": "collision",
+    "record": "end",
+    "reward": 2.0300460000000102,
+    "score": 41,
+    "seed": 11209706917655993464,
+    "tick": 270,
+    "trajectory_sha256": "701809f924dc91c87df91480b957b2ce5038c9076959c79421af3eb9cebc8658",
+    "weights_sha256": "8327431601c4d2bdb6ccc34f0f13c82e8f7384a4684571c42d13c16424cf62f6"
+  },
+  "restored_at": 16000,
+  "weight_max_difference": 0.09626918286085129
+}

@@ -1,0 +1,9 @@
+{
+  "epsilon": 0.924,
+  "full": "0050000.pt",
+  "kind": "progress",
+  "seconds": 155.2022571999987,
+  "step": 50000,
+  "updates": 10000,
+  "weights": "0050000.pt"
+}

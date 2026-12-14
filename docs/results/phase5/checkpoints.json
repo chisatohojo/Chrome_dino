@@ -1,0 +1,1252 @@
+[
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2038345,
+    "file": "benchmark/cpu-cpu-1/full/0000000.pt",
+    "run": "cpu-cpu-1",
+    "saved_frames": 1,
+    "sha256": "5ad259ab4663682ce5aac588045ebc2323cf9e2087bb0c434bb025cb6736ddd7",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 16202787,
+    "file": "benchmark/cpu-cpu-1/full/0001200.pt",
+    "run": "cpu-cpu-1",
+    "saved_frames": 1205,
+    "sha256": "cd108fb2076ec5901886e405a20a627f80cf910bec784fed121f7346d0588f91",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010245,
+    "file": "benchmark/cpu-cpu-1/weights/0000000.pt",
+    "run": "cpu-cpu-1",
+    "saved_frames": null,
+    "sha256": "22f0326504dc1a679edf4fa1c9c5f960b6995498574509ab81ffab21987b92ca",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010245,
+    "file": "benchmark/cpu-cpu-1/weights/0001200.pt",
+    "run": "cpu-cpu-1",
+    "saved_frames": null,
+    "sha256": "6d3e1903e9c098d167e2b0160127040b61d72bb867af2e39d818a607d82ed11b",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2048966,
+    "file": "benchmark/cpu-cpu-2/full/0000000.pt",
+    "run": "cpu-cpu-2",
+    "saved_frames": 2,
+    "sha256": "81a6da1736c6bb3c06e6ed0cff123fbad226346766250f86969f8133725381a6",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 16213216,
+    "file": "benchmark/cpu-cpu-2/full/0001200.pt",
+    "run": "cpu-cpu-2",
+    "saved_frames": 1206,
+    "sha256": "6f374bf7637fdc6b0bf4d70d56d825984c608adcc095cf5768a33cef34ac50f9",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010245,
+    "file": "benchmark/cpu-cpu-2/weights/0000000.pt",
+    "run": "cpu-cpu-2",
+    "saved_frames": null,
+    "sha256": "e241ac159eb3ba01f43e92b7c0c81aaaac1496cc431cb857cdc49f6f3317c8b4",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010245,
+    "file": "benchmark/cpu-cpu-2/weights/0001200.pt",
+    "run": "cpu-cpu-2",
+    "saved_frames": null,
+    "sha256": "565c16ce7d435de85a755dd93d001235b43908920808aea94ac1d0484fb15d17",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2070144,
+    "file": "benchmark/cpu-cpu-4/full/0000000.pt",
+    "run": "cpu-cpu-4",
+    "saved_frames": 4,
+    "sha256": "f2e263cbc07260bcbb5efc39b6289b23a3f053b6d8364cca9961f0d855707928",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 16224733,
+    "file": "benchmark/cpu-cpu-4/full/0001200.pt",
+    "run": "cpu-cpu-4",
+    "saved_frames": 1207,
+    "sha256": "4503137cbc6994b43edb8b827de15713db2baa44fb30065ff6a31a8983d505b2",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010245,
+    "file": "benchmark/cpu-cpu-4/weights/0000000.pt",
+    "run": "cpu-cpu-4",
+    "saved_frames": null,
+    "sha256": "b0b00ce5afb5148bf3165abc996e81dd23a173e5efa0f00c8f46fd652ac68d40",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010245,
+    "file": "benchmark/cpu-cpu-4/weights/0001200.pt",
+    "run": "cpu-cpu-4",
+    "saved_frames": null,
+    "sha256": "41e48c90b3f8252d2fc30f2186bd73af5a62519b1ae001c2e874085a956194a8",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 3046056,
+    "file": "benchmark/cpu-cuda-1/full/0000000.pt",
+    "run": "cpu-cuda-1",
+    "saved_frames": 1,
+    "sha256": "c3759f5160f055673bae631cc9e3bf9023dfd056459693e5f9006af2484a0ac5",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 17210690,
+    "file": "benchmark/cpu-cuda-1/full/0001200.pt",
+    "run": "cpu-cuda-1",
+    "saved_frames": 1205,
+    "sha256": "c7cc05d003553050622225b825853f495762e8be4b531aad2ef61bbf17cfa82d",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cpu-cuda-1/weights/0000000.pt",
+    "run": "cpu-cuda-1",
+    "saved_frames": null,
+    "sha256": "8990499ea2e27776f96a9c41569eb0c10b47846a840b9f86cfc2427e86ecfb94",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cpu-cuda-1/weights/0001200.pt",
+    "run": "cpu-cuda-1",
+    "saved_frames": null,
+    "sha256": "e9d13247a4a1c401126a6c7fe7b500aa6a6951b99c22fb5e000680843f3abfa3",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 3056613,
+    "file": "benchmark/cpu-cuda-2/full/0000000.pt",
+    "run": "cpu-cuda-2",
+    "saved_frames": 2,
+    "sha256": "d00173b817841fab182f2a3fe3478262a256e1ebb9b380576474a559fc46f4c2",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 17211650,
+    "file": "benchmark/cpu-cuda-2/full/0001200.pt",
+    "run": "cpu-cuda-2",
+    "saved_frames": 1205,
+    "sha256": "4b7b71de7ab857b4a8834cc35c98e94d089364b3f4fa2c8c4af6853dcd6146fc",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cpu-cuda-2/weights/0000000.pt",
+    "run": "cpu-cuda-2",
+    "saved_frames": null,
+    "sha256": "edfbaa2d66f91e7f2224d9c4644b455be7366917455271d0904d8533f68a2e00",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cpu-cuda-2/weights/0001200.pt",
+    "run": "cpu-cuda-2",
+    "saved_frames": null,
+    "sha256": "470852a41851636605efb507193c25defdee9b35cf06727aa2268859ba012c14",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 3077791,
+    "file": "benchmark/cpu-cuda-4/full/0000000.pt",
+    "run": "cpu-cuda-4",
+    "saved_frames": 4,
+    "sha256": "4974731f338b1aa3ae038e209ae45bf3b880e4f377140e5edebca7a5a6692bb2",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 17232764,
+    "file": "benchmark/cpu-cuda-4/full/0001200.pt",
+    "run": "cpu-cuda-4",
+    "saved_frames": 1207,
+    "sha256": "647bca8662c90e4959c8f2165b05055aaaabc2e0a165996ff51bb126e0f148a4",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cpu-cuda-4/weights/0000000.pt",
+    "run": "cpu-cuda-4",
+    "saved_frames": null,
+    "sha256": "05d8c597e09628a8ad91b787e6da1c09d08002d6f705c827271b62eff2bdfaa4",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cpu-cuda-4/weights/0001200.pt",
+    "run": "cpu-cuda-4",
+    "saved_frames": null,
+    "sha256": "7ca44344e5288a655bff848a908a528464f290fb6cee72d746a4935b7869c12a",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2039110,
+    "file": "benchmark/cuda-cuda-1/full/0000000.pt",
+    "run": "cuda-cuda-1",
+    "saved_frames": 1,
+    "sha256": "590e09c93d756427f79419cf1c995890210e10e3e1660652a705ca9147e9746e",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 16203808,
+    "file": "benchmark/cuda-cuda-1/full/0001200.pt",
+    "run": "cuda-cuda-1",
+    "saved_frames": 1205,
+    "sha256": "a5d8e37e633244ae1c3dfe15cae9db6cc081c03abcd7c86c12cdc1481faa835e",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cuda-cuda-1/weights/0000000.pt",
+    "run": "cuda-cuda-1",
+    "saved_frames": null,
+    "sha256": "c6a8b8b62897aee780faa152399ee86a60c7130bd29a56bfdeb9d4b80b9156b5",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cuda-cuda-1/weights/0001200.pt",
+    "run": "cuda-cuda-1",
+    "saved_frames": null,
+    "sha256": "7afb6ee2e3a7f2190076b6c90ea745eda818050b0b3716163d7d1996ef27f929",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2049667,
+    "file": "benchmark/cuda-cuda-2/full/0000000.pt",
+    "run": "cuda-cuda-2",
+    "saved_frames": 2,
+    "sha256": "8a5c1cb3ca5736ac233e74792a62ff1d22a087318f0d0554397992888b679a61",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 16204704,
+    "file": "benchmark/cuda-cuda-2/full/0001200.pt",
+    "run": "cuda-cuda-2",
+    "saved_frames": 1205,
+    "sha256": "c8a25fe1d6dcc401929408722e779056b086dae651c00650a9552a3748ceb413",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cuda-cuda-2/weights/0000000.pt",
+    "run": "cuda-cuda-2",
+    "saved_frames": null,
+    "sha256": "4873cb6cf976ca0243773537642b20b804fc10faba79cab688003d940d091172",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cuda-cuda-2/weights/0001200.pt",
+    "run": "cuda-cuda-2",
+    "saved_frames": null,
+    "sha256": "788906622e695130f84fb5b632b5cfc76feea2af7d90bf85cb1d7669d9d36f79",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2070845,
+    "file": "benchmark/cuda-cuda-4/full/0000000.pt",
+    "run": "cuda-cuda-4",
+    "saved_frames": 4,
+    "sha256": "b67dcf0d8c64f811ed7756f35c8e61004112d1d3ed2c3be2f578b0b69bbe9160",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 16225882,
+    "file": "benchmark/cuda-cuda-4/full/0001200.pt",
+    "run": "cuda-cuda-4",
+    "saved_frames": 1207,
+    "sha256": "b99d81f711955e9f92dee578d636f91983e6fbcefe4f290e7f5a1febbe178ae5",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cuda-cuda-4/weights/0000000.pt",
+    "run": "cuda-cuda-4",
+    "saved_frames": null,
+    "sha256": "52f4fc9d9a46ab0f47a76f79a8df17ec26ba8c497ca0ac6fb40874736a183347",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "benchmark/cuda-cuda-4/weights/0001200.pt",
+    "run": "cuda-cuda-4",
+    "saved_frames": null,
+    "sha256": "5d8f33da0cb819d4923ed6fcf23b06a6de4b876f95abd68c231bdf58ce1053c2",
+    "step": 1200,
+    "updates": 268
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2049731,
+    "file": "CNN-D/full/0000000.pt",
+    "run": "CNN-D",
+    "saved_frames": 2,
+    "sha256": "ed05b5a54496abc8aa44d091dd10b934efb11604f15d406ff58f98d3363cf9bb",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1016221347,
+    "file": "CNN-D/full/0100000.pt",
+    "run": "CNN-D",
+    "saved_frames": 100338,
+    "sha256": "60825c8eb4348ea019361c449d8c8a967accb82163f65db39ed0cfcf79aa83f4",
+    "step": 100000,
+    "updates": 22500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028147119,
+    "file": "CNN-D/full/0200000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200652,
+    "sha256": "daae61668e00875f8904fdc8be87f5df60c9ae6187c73c5c0438a72ce46d17aa",
+    "step": 200000,
+    "updates": 47500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2027924059,
+    "file": "CNN-D/full/0300000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200630,
+    "sha256": "39178babc3ae74f7d1ce43a5f396243d8a4e2c18ed6b95e731c29b672dfeb189",
+    "step": 300000,
+    "updates": 72500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2027063939,
+    "file": "CNN-D/full/0400000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200546,
+    "sha256": "20819985f850f38b96e937d16c063f4bfd922ed9277144d8df8bdbc411a9cffc",
+    "step": 400000,
+    "updates": 97500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2025642201,
+    "file": "CNN-D/full/0500000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200407,
+    "sha256": "a5fcf5a2561d10901b7adcafb496531ecaca1e07bd99b183f970e423fb3d14f7",
+    "step": 500000,
+    "updates": 122500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2024164217,
+    "file": "CNN-D/full/0600000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200263,
+    "sha256": "588dafdafee55b2d82b51e1782064db95e7000633c610835d2def6731f7f1f33",
+    "step": 600000,
+    "updates": 147500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2023438087,
+    "file": "CNN-D/full/0700000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200192,
+    "sha256": "681d235b4e66c699c5368268fbf6619f22a8313fdeda49f2e0cd82030d9539c7",
+    "step": 700000,
+    "updates": 172500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2023456899,
+    "file": "CNN-D/full/0800000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200194,
+    "sha256": "89e65e4811d1bf5e8a39ccb521cef263a305bca639a982bdc1cb47025a46ff60",
+    "step": 800000,
+    "updates": 197500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2023469889,
+    "file": "CNN-D/full/0900000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200195,
+    "sha256": "ecc87aeebfc8d99e0d035c66efa30aba594d89e9d9fb4e9a68c0b6f725a3686f",
+    "step": 900000,
+    "updates": 222500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2023376723,
+    "file": "CNN-D/full/1000000.pt",
+    "run": "CNN-D",
+    "saved_frames": 200186,
+    "sha256": "71a28b83cdf4cd8ae37ac01c82a0168f19ac4b73db60cc30f5732fbd3f7fbbcf",
+    "step": 1000000,
+    "updates": 247500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-D/weights/0000000-retry-1797247118088397000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "798044103148315b9ad9f66f6a7de733b077aa1828be17f7d0476400bf8fbe1f",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-D/weights/0000000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "798044103148315b9ad9f66f6a7de733b077aa1828be17f7d0476400bf8fbe1f",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-D/weights/0010000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "6d63ace27ee03a36cf6e9799e4bf86f99d88bb006fff50a3a57218eb501e2c1d",
+    "step": 10000,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-D/weights/0025000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "086905ef5cd4e057700c137d14c15d23f5877b97be6c388434c1365f8decb038",
+    "step": 25000,
+    "updates": 3750
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-D/weights/0050000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "a18f1bb367349412206c4582b1d5575223e22354a75c237d8077580bcfbe386e",
+    "step": 50000,
+    "updates": 10000
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-D/weights/0100000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "acc86a4b720cff5bb591bbf5f6a2211c48dd731214b24a216ed8270d3bf66bb9",
+    "step": 100000,
+    "updates": 22500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-D/weights/0200000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "1729bf8b74b0fa3bdd4f11d1388b277e70a97cb29d2a5c0f9d5cf0908fa76b1c",
+    "step": 200000,
+    "updates": 47500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-D/weights/0300000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "5c7823cdaf1d6087cf80333cd750da33a07a37dacdc4cbb5d2384035677edd8a",
+    "step": 300000,
+    "updates": 72500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-D/weights/0400000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "9c90194266b2a4423e492fbeac6f27ac4d93a29efeddf7ffed0c562de2e4424c",
+    "step": 400000,
+    "updates": 97500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-D/weights/0500000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "62e3aeb3255cba10401f947d0f4f56c7512780388ba96b08262c77ec0c33472f",
+    "step": 500000,
+    "updates": 122500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-D/weights/0600000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "c4d22e2f6e83518e978762b6fece57df771061c95920a11b4f8898cefbae4e32",
+    "step": 600000,
+    "updates": 147500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-D/weights/0700000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "ea3eff51a3b677bbf586271ddbe46976052fed7076fa72c644ddb7cf32071d7a",
+    "step": 700000,
+    "updates": 172500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-D/weights/0800000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "7ad30b49d7c854a4165d55e90a4192ea2f4621363bbaf30c5ab9ba2c3b0291dc",
+    "step": 800000,
+    "updates": 197500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-D/weights/0900000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "2f72a17c7dcf955c3ca4ac22621628fdacdc8c7b9981d17303849c4a5d44dd73",
+    "step": 900000,
+    "updates": 222500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-D/weights/1000000.pt",
+    "run": "CNN-D",
+    "saved_frames": null,
+    "sha256": "a29ce2517b06f4e5c1f275756b11f398c1be59218efbd8b2accb23af1fd9f433",
+    "step": 1000000,
+    "updates": 247500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2049731,
+    "file": "CNN-E/full/0000000.pt",
+    "run": "CNN-E",
+    "saved_frames": 2,
+    "sha256": "cfb6b46ed5ce509a2d3c1c230d56ab2e0f069817e47b96a7ec7edf2e32f6e1cc",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1016251741,
+    "file": "CNN-E/full/0100000.pt",
+    "run": "CNN-E",
+    "saved_frames": 100341,
+    "sha256": "1e674ae35428f862d8154d13d527aaa628750b833bf76e982f3a402c3f4a163a",
+    "step": 100000,
+    "updates": 22500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028372995,
+    "file": "CNN-E/full/0200000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200674,
+    "sha256": "137143884b116cb64b4f1c1b8502fa328e0eeedd79a86bfbe3a1f12b3bd4e7c4",
+    "step": 200000,
+    "updates": 47500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028509481,
+    "file": "CNN-E/full/0300000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200687,
+    "sha256": "b22eba0ca1c4dfc44520b8060dd27ae76ac1a09a9c7f5f4055db1ff67dea2e08",
+    "step": 300000,
+    "updates": 72500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028615317,
+    "file": "CNN-E/full/0400000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200697,
+    "sha256": "549bd3f6a95276af8b386e5f2bb95d8ab736220e511624906084d72dadcf18fd",
+    "step": 400000,
+    "updates": 97500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028721793,
+    "file": "CNN-E/full/0500000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200707,
+    "sha256": "bec3d9f7428de55562c7765764ca2798b2a3a70287f33287c58d9cdb5d96fa6f",
+    "step": 500000,
+    "updates": 122500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028807537,
+    "file": "CNN-E/full/0600000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200715,
+    "sha256": "ceeeb67f0ed536bd06943e749ffd59b572d5dc9f67d49a467ef19a312cbf59b2",
+    "step": 600000,
+    "updates": 147500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028944663,
+    "file": "CNN-E/full/0700000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200728,
+    "sha256": "9691eb620d0cb4b7590f953a8d595311cd109ed7805d123ad50131c953615ad3",
+    "step": 700000,
+    "updates": 172500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028917405,
+    "file": "CNN-E/full/0800000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200725,
+    "sha256": "3bee8a67e737bff45abe9ed103e7e18156d1c753d38e2f7843d5b76a89a69fce",
+    "step": 800000,
+    "updates": 197500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028962453,
+    "file": "CNN-E/full/0900000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200729,
+    "sha256": "e6f3170054de154e90b51790ad9a4e23e7e3cc9f136734e377e5f5676e6972d3",
+    "step": 900000,
+    "updates": 222500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028966421,
+    "file": "CNN-E/full/1000000.pt",
+    "run": "CNN-E",
+    "saved_frames": 200729,
+    "sha256": "ec45b1adf8db271d39ed4d93cb37982b7681bae1dbb3055ebb8087cbc0d44739",
+    "step": 1000000,
+    "updates": 247500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-E/weights/0000000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "9c7766f7f8a5c5d84e6f172250d8a1cbd946972cb8fa15bcdcf247d3a0f36035",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-E/weights/0010000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "40a17abb0dd441ad49d64540d1dee84901eb07f2d8424134d339d915bbc26a00",
+    "step": 10000,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-E/weights/0025000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "d61dc10c399d2027a3406484fc3260ea32e497d736ce0f820e39ae85b37a5eb9",
+    "step": 25000,
+    "updates": 3750
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-E/weights/0050000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "704597e9420a84727a5fd450d13372e2caa426f8a7154a2ae424849a3beee89c",
+    "step": 50000,
+    "updates": 10000
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-E/weights/0100000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "6586841a868b0a380bf40bbf85c1651daf5f3a77ef25ce2dd2e9b831b520b9e9",
+    "step": 100000,
+    "updates": 22500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-E/weights/0200000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "d97465a3d78fd7165ceece229a9a46e0360ff9a6c96dabda0ee1133a0b690dd8",
+    "step": 200000,
+    "updates": 47500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-E/weights/0300000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "7d72b10ba126a4af795d0ff37dc1087b0acb83b6abba62c53b51a2979b66662d",
+    "step": 300000,
+    "updates": 72500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-E/weights/0400000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "b0c7be792d3ac62234988f44dbde93110fb098094097a839a9d20cd63cfb788d",
+    "step": 400000,
+    "updates": 97500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-E/weights/0500000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "53507b46ab9b73424bda7b86138cd079c25dde0e19df1fe7112645042b7ffa65",
+    "step": 500000,
+    "updates": 122500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-E/weights/0600000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "5b7edc007ada8267c3e70761396922825123ad201f005dd96ae10b0eaf329b15",
+    "step": 600000,
+    "updates": 147500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-E/weights/0700000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "35d5e3a8e5568eaa6376a4aad032ff50e757d361bd850141f61c886721430e28",
+    "step": 700000,
+    "updates": 172500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-E/weights/0800000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "19c713df9918a1b4ab92202537390f2f263c7803ef1e5966b992d8fca0ec6f77",
+    "step": 800000,
+    "updates": 197500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-E/weights/0900000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "25eb723ed8b1c9093f8f5dfcad89bcb548a6db6ea5d5667761759b595f85fd0f",
+    "step": 900000,
+    "updates": 222500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-E/weights/1000000.pt",
+    "run": "CNN-E",
+    "saved_frames": null,
+    "sha256": "6c38aef9efc4677dcfea0e173443aa61a062a4487a4ce5471687726c41297fdb",
+    "step": 1000000,
+    "updates": 247500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2049731,
+    "file": "CNN-F/full/0000000.pt",
+    "run": "CNN-F",
+    "saved_frames": 2,
+    "sha256": "662fdaebd304642ed71687d6be04fcd0631ef342afb1ec09f8ea15b2dbae87c5",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1016180075,
+    "file": "CNN-F/full/0100000.pt",
+    "run": "CNN-F",
+    "saved_frames": 100334,
+    "sha256": "d7a930857774522982cf989940b0a4d3da4b69f4e161f38e0a151cb5bcc07ee8",
+    "step": 100000,
+    "updates": 22500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2028074301,
+    "file": "CNN-F/full/0200000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200645,
+    "sha256": "fd0a9cfb116db4305cd027f9503bc734b6e4ae01552be12bd3204b2841ff47be",
+    "step": 200000,
+    "updates": 47500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2027708549,
+    "file": "CNN-F/full/0300000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200609,
+    "sha256": "521932b3d9114a4b29ece561a58a695588cbcbb3ff58c619ce03b7f8abb2f564",
+    "step": 300000,
+    "updates": 72500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2027127031,
+    "file": "CNN-F/full/0400000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200552,
+    "sha256": "1014126fccc2ca78a7ff15736c3d3fc2734ed05e79b0d62fd796891e76d0ccc6",
+    "step": 400000,
+    "updates": 97500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2026143479,
+    "file": "CNN-F/full/0500000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200456,
+    "sha256": "20e000a59b6a1f7f9c06f289c6b95b165a2028b70f119a923666c1d48917039a",
+    "step": 500000,
+    "updates": 122500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2024728075,
+    "file": "CNN-F/full/0600000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200318,
+    "sha256": "31524d5c348dbdf33a81c18a62b06abfa0353d78656fec620b6bf167cb93edd1",
+    "step": 600000,
+    "updates": 147500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2024092615,
+    "file": "CNN-F/full/0700000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200256,
+    "sha256": "6069988a285913672b2c7d3b7890e1808c0134085b1ec6eed708febc44cb874c",
+    "step": 700000,
+    "updates": 172500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2024629151,
+    "file": "CNN-F/full/0800000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200308,
+    "sha256": "074bbefa6f20f5823fb76b4bd841b4058a8489c67766aa9e897f92ae9532166a",
+    "step": 800000,
+    "updates": 197500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2024489979,
+    "file": "CNN-F/full/0900000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200294,
+    "sha256": "d4b708a71e61299f509fbc8f929ece5897ff86c04b9b60c7963d324bfc25534d",
+    "step": 900000,
+    "updates": 222500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2023769735,
+    "file": "CNN-F/full/1000000.pt",
+    "run": "CNN-F",
+    "saved_frames": 200224,
+    "sha256": "f4c53ecf3dda124edea7392328e7869c64027fe5859aef47d48f367dd36ad3fd",
+    "step": 1000000,
+    "updates": 247500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-F/weights/0000000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "415915f29ae38be443e7e1539fda659bdc3ff8fe9ff974b0602b54d2f1dc9e28",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-F/weights/0010000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "3495c7a6a0548fb3abb8500e3eb3c389b6a0e996ce2d9eb5d083b2ec849a9916",
+    "step": 10000,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-F/weights/0025000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "3f604f1e35902adddb3c51f0976af5f662c29637d0ea8fd2f8e08acf0d4f8cfb",
+    "step": 25000,
+    "updates": 3750
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-F/weights/0050000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "e5d11326a0f477e216193a9a4eb155daf0ddf4b7d897d9b08d34c72115d79da0",
+    "step": 50000,
+    "updates": 10000
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-F/weights/0100000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "ae5a5245920c68bb90bcb7614bb6654e325d12f926008ff84c8b2c80f9680e3d",
+    "step": 100000,
+    "updates": 22500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "CNN-F/weights/0200000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "4a74f8f0c3e3723bebc972b2057755fda022c2f172e6fc50886c45eae3819b52",
+    "step": 200000,
+    "updates": 47500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-F/weights/0300000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "02615d9dd47ce210c1dc38598aa4dc62004b6bb2b12594fa0f51862e26fe8cbd",
+    "step": 300000,
+    "updates": 72500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-F/weights/0400000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "4ba94e1113305a60ccb35a57f3e1c0aec35f0e762d44aa6f38681988a77a4e82",
+    "step": 400000,
+    "updates": 97500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-F/weights/0500000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "c4d144dc7b1a1fc60e5858ec47202737984a44745b1e73a082a4e47c256e3179",
+    "step": 500000,
+    "updates": 122500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-F/weights/0600000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "5f05941e563de94d373a6a439e959d511c0d910f861aae5962a9448c8643902a",
+    "step": 600000,
+    "updates": 147500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-F/weights/0700000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "acb279731d76c983765ef856ece5d56a2a01eb28d8335184b430efc90c172001",
+    "step": 700000,
+    "updates": 172500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-F/weights/0800000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "b49d0b8a5898b2e47490ce589b7282ceea7b1e2fd2c156e263b9ffaf81a802c9",
+    "step": 800000,
+    "updates": 197500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-F/weights/0900000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "a172e4369867e1fc6f0488b1958a6174f2a20c78a5aff6fc070017b20e752336",
+    "step": 900000,
+    "updates": 222500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010373,
+    "file": "CNN-F/weights/1000000.pt",
+    "run": "CNN-F",
+    "saved_frames": null,
+    "sha256": "3e165ae1a1749110ef4ec92553759825de46c841765581620617276061bc700d",
+    "step": 1000000,
+    "updates": 247500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2049667,
+    "file": "pilot/full/0000000.pt",
+    "run": "pilot",
+    "saved_frames": 2,
+    "sha256": "8738b6aae917d6fbb0782fe65ff8356656ae39070c9d33b423329702ff5dfe88",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 510124215,
+    "file": "pilot/full/0050000.pt",
+    "run": "pilot",
+    "saved_frames": 50168,
+    "sha256": "58bdfa725a31a16032099faba8549c9f7e841de57c9c4eb03d078fd345f23fca",
+    "step": 50000,
+    "updates": 10000
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "pilot/weights/0000000.pt",
+    "run": "pilot",
+    "saved_frames": null,
+    "sha256": "7c82cb4891f3a2ccbb0f7bb02448fc340e87ec596b3035c1531d58fe5ed2cc2b",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "pilot/weights/0010000.pt",
+    "run": "pilot",
+    "saved_frames": null,
+    "sha256": "37aec76166763c21a92fa4a9ee5c96951bb7982c0aaab126d713710fa3d6f809",
+    "step": 10000,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "pilot/weights/0025000.pt",
+    "run": "pilot",
+    "saved_frames": null,
+    "sha256": "e2b800bd79f569f7183f424aaed2040a135483be9e93580c128cdb404e6bd266",
+    "step": 25000,
+    "updates": 3750
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "pilot/weights/0050000.pt",
+    "run": "pilot",
+    "saved_frames": null,
+    "sha256": "70e4fe977a1ccd764a63f7e8d38bcbbe4a148a1c28967cc821ce06beb96c0f45",
+    "step": 50000,
+    "updates": 10000
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 2049667,
+    "file": "smoke/full/0000000.pt",
+    "run": "smoke",
+    "saved_frames": 2,
+    "sha256": "c8db125bc3d75b2e6704862a88b17eed286df689990355070670a15cdf1070be",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 165996379,
+    "file": "smoke/full/0016000.pt",
+    "run": "smoke",
+    "saved_frames": 16054,
+    "sha256": "90a42eaefbb33a53cf1c8872543c82f2abe107454006e84671e19f6df2b038c6",
+    "step": 16000,
+    "updates": 1500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 206477121,
+    "file": "smoke/full/0020000.pt",
+    "run": "smoke",
+    "saved_frames": 20067,
+    "sha256": "056ccb61d34b3d315edc8cc22c0fa27a8cb2bed264a6c96220bd516ceadea060",
+    "step": 20000,
+    "updates": 2500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "smoke/weights/0000000.pt",
+    "run": "smoke",
+    "saved_frames": null,
+    "sha256": "cedb5cfa6a1ae1e236f2eb7bea3f98a853cdaf8f4cb176d4f9c0f598234d55fb",
+    "step": 0,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "smoke/weights/0010000.pt",
+    "run": "smoke",
+    "saved_frames": null,
+    "sha256": "13ba7b836467dc12dd9add055005e0d41778d11bbf7e6d9a32836631d0909a68",
+    "step": 10000,
+    "updates": 0
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "smoke/weights/0016000.pt",
+    "run": "smoke",
+    "saved_frames": null,
+    "sha256": "86e790d4cffd4e9bd42c72e530c4321d166fceaa8679a859fd515f5e98dacb22",
+    "step": 16000,
+    "updates": 1500
+  },
+  {
+    "architecture": "conv-16x5-32x3-32x3-fc64-ddqn-v1",
+    "bytes": 1010309,
+    "file": "smoke/weights/0020000.pt",
+    "run": "smoke",
+    "saved_frames": null,
+    "sha256": "8327431601c4d2bdb6ccc34f0f13c82e8f7384a4684571c42d13c16424cf62f6",
+    "step": 20000,
+    "updates": 2500
+  }
+]

@@ -62,13 +62,14 @@ def save_immutable(path: Path, data) -> Path:
 class ChromeBatch:
     """No autoreset; the terminal observation remains valid until explicitly reset."""
 
-    def __init__(self, n: int):
+    def __init__(self, n: int, environment=locked_env):
         self.n = n
+        self.environment = environment
         self.stack = ExitStack()
 
     def __enter__(self):
         try:
-            self.envs = [self.stack.enter_context(locked_env()) for _ in range(self.n)]
+            self.envs = [self.stack.enter_context(self.environment()) for _ in range(self.n)]
             self.pool = self.stack.enter_context(ThreadPoolExecutor(self.n))
             return self
         except BaseException:
@@ -211,6 +212,7 @@ def train(
     telemetry=False,
     warmup_check=None,
     detailed_diagnostics=False,
+    variant=None,
 ):
     if budget < 1 or full_every < 1:
         raise ValueError("positive training budget and checkpoint interval required")
@@ -228,6 +230,8 @@ def train(
         "settings": asdict(ExperimentConfig()),
         "seeds_sha256": digest_state(seed_spec),
     }
+    if variant is not None:
+        manifest.update(variant.manifest())
     metadata = path / "manifest.json"
     if metadata.exists():
         recorded = json.loads(metadata.read_text(encoding="utf-8"))
@@ -238,14 +242,25 @@ def train(
             raise ValueError("resume in the original experiment directory")
         save_json(metadata, manifest)
 
-    learner = DQN(config, seed_spec["initialization"], device)
+    learner = (
+        DQN(config, seed_spec["initialization"], device)
+        if variant is None
+        else variant.learner(config, seed_spec["initialization"], device)
+    )
     prioritized = config.replay_mode == "prioritized"
     replay = (
-        PrioritizedReplay(
-            config.capacity, seed_spec["sampling"], config.priority_alpha, config.priority_epsilon
+        variant.replay
+        if variant is not None
+        else (
+            PrioritizedReplay(
+                config.capacity,
+                seed_spec["sampling"],
+                config.priority_alpha,
+                config.priority_epsilon,
+            )
+            if prioritized
+            else Replay(config.capacity, seed_spec["sampling"])
         )
-        if prioritized
-        else Replay(config.capacity, seed_spec["sampling"])
     )
     exploration = np.random.default_rng(seed_spec["exploration"])
     hold = (
@@ -260,7 +275,11 @@ def train(
         else None
     )
     seeds = seed_spec["environment"]
-    state = torch.load(resume, map_location="cpu", weights_only=True) if resume else None
+    state = (
+        torch.load(resume, map_location="cpu", weights_only=True, mmap=variant is not None)
+        if resume
+        else None
+    )
     steps = next_seed = 0
     total_wall = 0.0
     if state is not None:
@@ -296,7 +315,11 @@ def train(
 
     started = perf_counter()
     with (
-        ChromeBatch(config.environments) as browser,
+        (
+            ChromeBatch(config.environments)
+            if variant is None
+            else variant.browser(config.environments)
+        ) as browser,
         (path / f"events-{steps:07d}-{time_ns()}.jsonl").open(
             "x", encoding="utf-8", buffering=1
         ) as events,
@@ -316,6 +339,11 @@ def train(
                     raise ValueError("active Chrome state differs from checkpoint")
             episodes.append(episode)
             observations.append(obs)
+            if variant is not None:
+                if state is None:
+                    variant.reset(i, episode, obs)
+                else:
+                    variant.confirm_restored(i, obs)
 
         def light():
             return save_immutable(
@@ -329,7 +357,7 @@ def train(
             )
 
         def full():
-            return save_immutable(
+            saved = save_immutable(
                 path / "full" / f"{steps:07d}.pt",
                 {
                     "manifest": manifest,
@@ -355,9 +383,14 @@ def train(
                     "seconds": total_wall + perf_counter() - started,
                 },
             )
+            if variant is not None:
+                variant.saved(saved, steps)
+            return saved
 
         if steps == 0:
             light()
+            if variant is not None and state is None:
+                full()
         boundaries = iter(
             sorted(
                 {
@@ -382,7 +415,9 @@ def train(
             eps = config.epsilon(steps)
             batch_obs = np.stack(observations[:count])
             if hold is None:
-                actions, explored = choose(learner.actor, batch_obs, eps, exploration)
+                actions, explored = choose(
+                    learner.actor, batch_obs, eps, exploration, device=learner.actor_device
+                )
                 decisions = (
                     [
                         Decision(int(action), "start" if pick else "greedy", 0, int(pick))
@@ -397,7 +432,11 @@ def train(
                 def greedy(indices, batch_obs=batch_obs):
                     with torch.inference_mode():
                         return (
-                            learner.actor(torch.from_numpy(batch_obs[indices])).argmax(1).tolist()
+                            learner.actor(
+                                torch.from_numpy(batch_obs[indices]).to(learner.actor_device)
+                            )
+                            .argmax(1)
+                            .tolist()
                         )
 
                 decisions = hold.decide(count, eps, greedy)
@@ -406,7 +445,10 @@ def train(
                 p = start_probability(eps, config.hold_min, config.hold_max)
             previous = [env.state for env in browser.envs[:count]]
             replies = browser.step(actions)
-            append_transitions(replay, observations[:count], actions, replies)
+            if variant is None:
+                append_transitions(replay, observations[:count], actions, replies)
+            else:
+                variant.append_batch(steps, previous, browser.envs, actions, replies)
             for i, (reply, action, random_pick) in enumerate(zip(replies, actions, explored)):
                 obs, reward, terminated, truncated, info = reply
                 env = browser.envs[i]
@@ -444,6 +486,8 @@ def train(
                     if hold is not None:
                         hold.reset(i)
                     episodes[i], observations[i] = new_episode(env)
+                    if variant is not None:
+                        variant.reset(i, episodes[i], observations[i])
                 if (
                     steps > config.warmup
                     and steps % config.update_every == 0

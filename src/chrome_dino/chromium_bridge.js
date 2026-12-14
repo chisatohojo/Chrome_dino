@@ -1,6 +1,7 @@
 // Scheduling, input and measurements for the installed Chrome page.
 (seed, runner) => {
   const retina = window.devicePixelRatio;
+  const realNow = performance.now.bind(performance);
   let now = 1000;
   let tick = 0;
   let sequence = 0;
@@ -106,11 +107,7 @@
     return state();
   }
 
-  function pixels(debug) {
-    const canvas = document.createElement("canvas");
-    canvas.width = runner.canvas.width;
-    canvas.height = runner.canvas.height;
-    const ctx = canvas.getContext("2d");
+  function paint(canvas, ctx, debug) {
     const night = runner.isDarkMode !== runner.inverted;
     ctx.fillStyle = night ? "#202124" : "#f7f7f7";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
@@ -131,11 +128,62 @@
       ctx.font = "12px monospace";
       ctx.fillText(`tick ${tick} | speed ${runner.currentSpeed.toFixed(3)} px/tick`, 160, 14);
     }
+  }
+
+  function pixels(debug) {
+    const canvas = document.createElement("canvas");
+    canvas.width = runner.canvas.width;
+    canvas.height = runner.canvas.height;
+    paint(canvas, canvas.getContext("2d"), debug);
     return canvas.toDataURL("image/png").split(",")[1];
   }
 
+  let scratch, gray, readback;
+  function grayPixels() {
+    if (!scratch) {
+      scratch = document.createElement("canvas");
+      scratch.width = 600;
+      scratch.height = 150;
+      readback = scratch.getContext("2d", {willReadFrequently: true});
+      gray = new Uint8Array(10000);
+    }
+    paint(scratch, readback, false);
+    const rgba = readback.getImageData(0, 0, 600, 150).data;
+    let index = 0;
+    for (let y = 0; y < 150; y += 3) {
+      for (let x = 0; x < 600; x += 3) {
+        let sum = 0;
+        for (let dy = 0; dy < 3; dy++) {
+          let i = ((y + dy) * 600 + x) * 4;
+          for (let dx = 0; dx < 3; dx++, i += 4) {
+            sum += 77 * rgba[i] + 150 * rgba[i + 1] + 29 * rgba[i + 2];
+          }
+        }
+        gray[index++] = Math.floor((sum + 1152) / 2304);
+      }
+    }
+    const runs = [];
+    for (let start = 0; start < gray.length;) {
+      let end = start + 1;
+      while (end < gray.length && gray[end] === gray[start]) end++;
+      const count = end - start;
+      runs.push(count & 255, count >>> 8, gray[start]);
+      if (runs.length >= gray.length) return "u" + btoa(String.fromCharCode(...gray));
+      start = end;
+    }
+    return "r" + btoa(String.fromCharCode(...runs));
+  }
+
+  function advanceWithPixels(keys, profile = false) {
+    const start = profile ? realNow() : 0;
+    const state = advance(keys);
+    const stepped = profile ? realNow() : 0;
+    const frame = grayPixels();
+    return {state, frame, times: profile ? [stepped - start, realNow() - stepped] : null};
+  }
+
   window.chromeDinoResearch = {
-    advance, pixels,
+    advance, pixels, grayPixels, advanceWithPixels,
   };
   return begin();
 }

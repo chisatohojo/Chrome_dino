@@ -1,0 +1,13 @@
+{
+  "dependencies": "No broken requirements found.",
+  "format": "126 files already formatted",
+  "machine": {
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "logical_cpus": 24,
+    "os": "Windows",
+    "physical_cpus": 16,
+    "ram_gib": 15.65
+  },
+  "pytest": "189 passed, 1 warning in 59.26s",
+  "ruff": "All checks passed!"
+}

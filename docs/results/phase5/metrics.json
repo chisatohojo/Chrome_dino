@@ -1,0 +1,1477 @@
+{
+  "evaluation": {
+    "final_evaluation_count": 0,
+    "models": {
+      "CNN-D": 1,
+      "CNN-E": 2,
+      "CNN-F": 2
+    },
+    "validation_episodes": 320
+  },
+  "historical": {
+    "DDQN": 531.5,
+    "DQN": 551.5,
+    "G995": 556.0,
+    "GA": 75.0,
+    "HDDQN": 661.0,
+    "NEAT": 66.0,
+    "PER": 863.5,
+    "PER-F": 823.0,
+    "noop": 41.0,
+    "random": 42.0,
+    "random_hold": 41.0,
+    "rule_v1": 2004.5,
+    "rule_v2": 3494.0
+  },
+  "main": {
+    "CNN-D": {
+      "CNN-D": {
+        "optimizer_samples": {
+          "count": 991,
+          "gradient_norm_over_10": 0,
+          "loss_median": 0.004003324545919895,
+          "q_maximum": 3.6386473178863525
+        },
+        "stability": {
+          "auc_mean_score": 275.17375,
+          "auc_score_transitions": 275173750.0,
+          "drawdown": 0.017699115044247787,
+          "drawdown_from": 50000,
+          "drawdown_to": 100000,
+          "final_minus_selected": 0.0,
+          "final_validation_median": 574.0,
+          "late_development_median": 413.5,
+          "maximum_median": 545.5,
+          "retention": 1.0,
+          "selected_validation_median": 574.0
+        },
+        "threshold_first_saved_step": {
+          "100": 200000,
+          "1000": null,
+          "42": 25000,
+          "500": 1000000,
+          "661": null,
+          "75": 200000,
+          "863.5": null
+        },
+        "training": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 3522.679957699991,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "validation": {
+          "end": {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.19234883057615515,
+                0.2448761307146932,
+                0.5627750387091517
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 4,
+                  "pass_rate_resolved": 0.9384615384615385,
+                  "passed": 61,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 2,
+                  "pass_rate_resolved": 0.9655172413793104,
+                  "passed": 56,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 21,
+                  "pass_rate_resolved": 0.65,
+                  "passed": 39,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 0.890625,
+              "bird_encounters": 183,
+              "collisions": {
+                "cactusLarge": 26,
+                "cactusSmall": 11,
+                "pterodactyl": 27,
+                "unknown": 0
+              },
+              "day_collisions": 40,
+              "day_collisions_per_minute": 0.7373083126392054,
+              "day_seconds": 3255.0833333333335,
+              "ducks": 12823,
+              "episode_seconds_sum": 461.9894911000156,
+              "episodes": 64,
+              "fifth_pass_rate": 1.0,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 665.1666666666666,
+              "iqr": 216.0,
+              "jumps": 11879,
+              "limit_rate": 0,
+              "max": 720,
+              "maximum_speed_rate": 0,
+              "mean": 581.359375,
+              "mean_reward": 79.58882589062601,
+              "mean_steps": 3067.75,
+              "mean_survival_s": 51.12916666666667,
+              "median": 574.0,
+              "min": 263,
+              "night_collisions": 24,
+              "night_collisions_per_minute": 83.80213385063045,
+              "night_episodes": 24,
+              "night_seconds": 17.183333333333334,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 26,
+                  "pass_rate_resolved": 0.9794790844514601,
+                  "passed": 1241,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 11,
+                  "pass_rate_resolved": 0.9913112164296999,
+                  "passed": 1255,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 27,
+                  "pass_rate_resolved": 0.8524590163934426,
+                  "passed": 156,
+                  "unresolved": 0
+                }
+              },
+              "q1": 491.0,
+              "q3": 707.0,
+              "second_pass_rate": 1.0,
+              "std": 123.77583003636242,
+              "steps_per_episode_second": 424.9793637784186,
+              "tenth_pass_rate": 1.0,
+              "third_pass_rate": 1.0,
+              "wall_seconds": 233.2082425999979
+            },
+            "weights_sha256": "a29ce2517b06f4e5c1f275756b11f398c1be59218efbd8b2accb23af1fd9f433"
+          },
+          "selected": {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.19234883057615515,
+                0.2448761307146932,
+                0.5627750387091517
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 4,
+                  "pass_rate_resolved": 0.9384615384615385,
+                  "passed": 61,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 2,
+                  "pass_rate_resolved": 0.9655172413793104,
+                  "passed": 56,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 21,
+                  "pass_rate_resolved": 0.65,
+                  "passed": 39,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 0.890625,
+              "bird_encounters": 183,
+              "collisions": {
+                "cactusLarge": 26,
+                "cactusSmall": 11,
+                "pterodactyl": 27,
+                "unknown": 0
+              },
+              "day_collisions": 40,
+              "day_collisions_per_minute": 0.7373083126392054,
+              "day_seconds": 3255.0833333333335,
+              "ducks": 12823,
+              "episode_seconds_sum": 461.9894911000156,
+              "episodes": 64,
+              "fifth_pass_rate": 1.0,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 665.1666666666666,
+              "iqr": 216.0,
+              "jumps": 11879,
+              "limit_rate": 0,
+              "max": 720,
+              "maximum_speed_rate": 0,
+              "mean": 581.359375,
+              "mean_reward": 79.58882589062601,
+              "mean_steps": 3067.75,
+              "mean_survival_s": 51.12916666666667,
+              "median": 574.0,
+              "min": 263,
+              "night_collisions": 24,
+              "night_collisions_per_minute": 83.80213385063045,
+              "night_episodes": 24,
+              "night_seconds": 17.183333333333334,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 26,
+                  "pass_rate_resolved": 0.9794790844514601,
+                  "passed": 1241,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 11,
+                  "pass_rate_resolved": 0.9913112164296999,
+                  "passed": 1255,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 27,
+                  "pass_rate_resolved": 0.8524590163934426,
+                  "passed": 156,
+                  "unresolved": 0
+                }
+              },
+              "q1": 491.0,
+              "q3": 707.0,
+              "second_pass_rate": 1.0,
+              "std": 123.77583003636242,
+              "steps_per_episode_second": 424.9793637784186,
+              "tenth_pass_rate": 1.0,
+              "third_pass_rate": 1.0,
+              "wall_seconds": 233.2082425999979
+            },
+            "weights_sha256": "a29ce2517b06f4e5c1f275756b11f398c1be59218efbd8b2accb23af1fd9f433"
+          }
+        }
+      },
+      "HDDQN-D": {
+        "optimizer_samples": {
+          "count": 991,
+          "gradient_norm_over_10": 0,
+          "loss_median": 0.0006888448260724545,
+          "q_maximum": 3.050074815750122
+        },
+        "stability": {
+          "auc_mean_score": 370.56375,
+          "auc_score_transitions": 370563750.0,
+          "drawdown": 0.48615384615384616,
+          "drawdown_from": 700000,
+          "drawdown_to": 900000,
+          "final_minus_selected": -76.5,
+          "final_validation_median": 482.0,
+          "late_development_median": 402.0,
+          "maximum_median": 487.5,
+          "retention": 0.8630259623992838,
+          "selected_validation_median": 558.5
+        },
+        "threshold_first_saved_step": {
+          "100": 100000,
+          "1000": null,
+          "42": 25000,
+          "500": null,
+          "661": null,
+          "75": 100000,
+          "863.5": null
+        },
+        "training": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 646.6333266000001,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "validation": {
+          "end": {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.1566778476504715,
+                0.5854249484071664,
+                0.25789720394236215
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 25,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 16,
+                  "pass_rate_resolved": 0.4838709677419355,
+                  "passed": 15,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 18,
+                  "pass_rate_resolved": 0.3333333333333333,
+                  "passed": 9,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 0.59375,
+              "bird_encounters": 83,
+              "collisions": {
+                "cactusLarge": 16,
+                "cactusSmall": 14,
+                "pterodactyl": 34,
+                "unknown": 0
+              },
+              "day_collisions": 61,
+              "day_collisions_per_minute": 1.3384694151205598,
+              "day_seconds": 2734.4666666666667,
+              "ducks": 2996,
+              "episode_seconds_sum": 107.45281000001705,
+              "episodes": 64,
+              "fifth_pass_rate": 0.96875,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 266.6333333333333,
+              "iqr": 143.5,
+              "jumps": 6946,
+              "limit_rate": 0,
+              "max": 724,
+              "maximum_speed_rate": 0,
+              "mean": 471.375,
+              "mean_reward": 65.16812732812585,
+              "mean_steps": 2566.671875,
+              "mean_survival_s": 42.77786458333333,
+              "median": 482.0,
+              "min": 49,
+              "night_collisions": 3,
+              "night_collisions_per_minute": 54.2713567839196,
+              "night_episodes": 3,
+              "night_seconds": 3.316666666666667,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 16,
+                  "pass_rate_resolved": 0.9851024208566108,
+                  "passed": 1058,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 14,
+                  "pass_rate_resolved": 0.9870490286771508,
+                  "passed": 1067,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 34,
+                  "pass_rate_resolved": 0.5903614457831325,
+                  "passed": 49,
+                  "unresolved": 0
+                }
+              },
+              "q1": 386.5,
+              "q3": 530.0,
+              "second_pass_rate": 0.984375,
+              "std": 121.2569749262036,
+              "steps_per_episode_second": 1528.7361959168302,
+              "tenth_pass_rate": 0.96875,
+              "third_pass_rate": 0.984375,
+              "wall_seconds": 54.13376240001526
+            },
+            "weights_sha256": "485293624269b6f4aca05260b8a8d5c572659b6655a09caa595b5e44872d2937"
+          },
+          "selected": {
+            "step": 700000,
+            "summary": {
+              "action_ratios": [
+                0.22689572561447136,
+                0.4057507341308952,
+                0.3673535402546335
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 61,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 20,
+                  "pass_rate_resolved": 0.6825396825396826,
+                  "passed": 43,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 44,
+                  "pass_rate_resolved": 0.10204081632653061,
+                  "passed": 5,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 1.0,
+              "bird_encounters": 173,
+              "collisions": {
+                "cactusLarge": 0,
+                "cactusSmall": 0,
+                "pterodactyl": 64,
+                "unknown": 0
+              },
+              "day_collisions": 55,
+              "day_collisions_per_minute": 1.0240973202786785,
+              "day_seconds": 3222.35,
+              "ducks": 6487,
+              "episode_seconds_sum": 128.38226850001956,
+              "episodes": 64,
+              "fifth_pass_rate": 1.0,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 631.95,
+              "iqr": 135.75,
+              "jumps": 11004,
+              "limit_rate": 0,
+              "max": 946,
+              "maximum_speed_rate": 0,
+              "mean": 586.046875,
+              "mean_reward": 80.252357546876,
+              "mean_steps": 3091.453125,
+              "mean_survival_s": 51.52421875,
+              "median": 558.5,
+              "min": 471,
+              "night_collisions": 9,
+              "night_collisions_per_minute": 7.180851063829787,
+              "night_episodes": 12,
+              "night_seconds": 75.2,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 1284,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 1286,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 64,
+                  "pass_rate_resolved": 0.630057803468208,
+                  "passed": 109,
+                  "unresolved": 0
+                }
+              },
+              "q1": 493.75,
+              "q3": 629.5,
+              "second_pass_rate": 1.0,
+              "std": 119.23758192139053,
+              "steps_per_episode_second": 1541.12403770128,
+              "tenth_pass_rate": 1.0,
+              "third_pass_rate": 1.0,
+              "wall_seconds": 64.27596820000326
+            },
+            "weights_sha256": "b29fc33102c0f33ef3d65253c38ed8443e7200c035c26ba559b1fd5132e258a3"
+          }
+        }
+      }
+    },
+    "CNN-E": {
+      "CNN-E": {
+        "optimizer_samples": {
+          "count": 991,
+          "gradient_norm_over_10": 0,
+          "loss_median": 1.1870098205690738e-05,
+          "q_maximum": 1.6439040899276733
+        },
+        "stability": {
+          "auc_mean_score": 41.0,
+          "auc_score_transitions": 41000000.0,
+          "drawdown": 0.0,
+          "drawdown_from": 0,
+          "drawdown_to": 0,
+          "final_minus_selected": 0.0,
+          "final_validation_median": 41.0,
+          "late_development_median": 41.0,
+          "maximum_median": 41.0,
+          "retention": 1.0,
+          "selected_validation_median": 41.0
+        },
+        "threshold_first_saved_step": {
+          "100": null,
+          "1000": null,
+          "42": null,
+          "500": null,
+          "661": null,
+          "75": null,
+          "863.5": null
+        },
+        "training": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 3390.4094677999965,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "validation": {
+          "end": {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "bird_altitudes": {},
+              "bird_band_rate": 0.0,
+              "bird_encounters": 0,
+              "collisions": {
+                "cactusLarge": 31,
+                "cactusSmall": 33,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "day_collisions": 64,
+              "day_collisions_per_minute": 13.309456414996244,
+              "day_seconds": 288.51666666666665,
+              "ducks": 0,
+              "episode_seconds_sum": 40.11064300002181,
+              "episodes": 64,
+              "fifth_pass_rate": 0.0,
+              "first_pass_rate": 0.0,
+              "high_speed_seconds": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04277004687501,
+              "mean_steps": 270.484375,
+              "mean_survival_s": 4.508072916666666,
+              "median": 41.0,
+              "min": 41,
+              "night_collisions": 0,
+              "night_collisions_per_minute": null,
+              "night_episodes": 0,
+              "night_seconds": 0.0,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 31,
+                  "pass_rate_resolved": 0.0,
+                  "passed": 0,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 33,
+                  "pass_rate_resolved": 0.0,
+                  "passed": 0,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": null,
+                  "passed": 0,
+                  "unresolved": 0
+                }
+              },
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 431.58121399326825,
+              "tenth_pass_rate": 0.0,
+              "third_pass_rate": 0.0,
+              "wall_seconds": 20.071880300005432
+            },
+            "weights_sha256": "6c38aef9efc4677dcfea0e173443aa61a062a4487a4ce5471687726c41297fdb"
+          },
+          "selected": {
+            "step": 0,
+            "summary": {
+              "action_ratios": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "bird_altitudes": {},
+              "bird_band_rate": 0.0,
+              "bird_encounters": 0,
+              "collisions": {
+                "cactusLarge": 31,
+                "cactusSmall": 33,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "day_collisions": 64,
+              "day_collisions_per_minute": 13.309456414996244,
+              "day_seconds": 288.51666666666665,
+              "ducks": 0,
+              "episode_seconds_sum": 40.91908029993647,
+              "episodes": 64,
+              "fifth_pass_rate": 0.0,
+              "first_pass_rate": 0.0,
+              "high_speed_seconds": 0.0,
+              "iqr": 0.0,
+              "jumps": 0,
+              "limit_rate": 0,
+              "max": 41,
+              "maximum_speed_rate": 0,
+              "mean": 41,
+              "mean_reward": 2.04277004687501,
+              "mean_steps": 270.484375,
+              "mean_survival_s": 4.508072916666666,
+              "median": 41.0,
+              "min": 41,
+              "night_collisions": 0,
+              "night_collisions_per_minute": null,
+              "night_episodes": 0,
+              "night_seconds": 0.0,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 31,
+                  "pass_rate_resolved": 0.0,
+                  "passed": 0,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 33,
+                  "pass_rate_resolved": 0.0,
+                  "passed": 0,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": null,
+                  "passed": 0,
+                  "unresolved": 0
+                }
+              },
+              "q1": 41.0,
+              "q3": 41.0,
+              "second_pass_rate": 0.0,
+              "std": 0.0,
+              "steps_per_episode_second": 423.0544741746524,
+              "tenth_pass_rate": 0.0,
+              "third_pass_rate": 0.0,
+              "wall_seconds": 20.476322700007586
+            },
+            "weights_sha256": "9c7766f7f8a5c5d84e6f172250d8a1cbd946972cb8fa15bcdcf247d3a0f36035"
+          }
+        }
+      },
+      "HDDQN-E": {
+        "optimizer_samples": {
+          "count": 991,
+          "gradient_norm_over_10": 0,
+          "loss_median": 0.0009685948607511818,
+          "q_maximum": 3.0704505443573
+        },
+        "stability": {
+          "auc_mean_score": 331.3,
+          "auc_score_transitions": 331300000.0,
+          "drawdown": 0.8223844282238443,
+          "drawdown_from": 300000,
+          "drawdown_to": 900000,
+          "final_minus_selected": -285.5,
+          "final_validation_median": 375.5,
+          "late_development_median": 428.5,
+          "maximum_median": 616.5,
+          "retention": 0.5680786686838124,
+          "selected_validation_median": 661.0
+        },
+        "threshold_first_saved_step": {
+          "100": 200000,
+          "1000": null,
+          "42": 100000,
+          "500": 300000,
+          "661": null,
+          "75": 200000,
+          "863.5": null
+        },
+        "training": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 643.9301483000017,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "validation": {
+          "end": {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.25338779154850394,
+                0.5172180009756179,
+                0.22939420747587827
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 6,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 1,
+                  "pass_rate_resolved": 0.8571428571428571,
+                  "passed": 6,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 5,
+                  "pass_rate_resolved": 0.0,
+                  "passed": 0,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 0.15625,
+              "bird_encounters": 18,
+              "collisions": {
+                "cactusLarge": 37,
+                "cactusSmall": 21,
+                "pterodactyl": 6,
+                "unknown": 0
+              },
+              "day_collisions": 63,
+              "day_collisions_per_minute": 1.8762874657709903,
+              "day_seconds": 2014.6166666666666,
+              "ducks": 4233,
+              "episode_seconds_sum": 80.08486949987127,
+              "episodes": 64,
+              "fifth_pass_rate": 0.890625,
+              "first_pass_rate": 0.96875,
+              "high_speed_seconds": 53.95,
+              "iqr": 167.25,
+              "jumps": 4766,
+              "limit_rate": 0,
+              "max": 716,
+              "maximum_speed_rate": 0,
+              "mean": 335.515625,
+              "mean_reward": 46.19817350000057,
+              "mean_steps": 1889.828125,
+              "mean_survival_s": 31.497135416666666,
+              "median": 375.5,
+              "min": 43,
+              "night_collisions": 1,
+              "night_collisions_per_minute": 50.0,
+              "night_episodes": 1,
+              "night_seconds": 1.2,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 37,
+                  "pass_rate_resolved": 0.9533417402269861,
+                  "passed": 756,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 21,
+                  "pass_rate_resolved": 0.9737171464330413,
+                  "passed": 778,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 6,
+                  "pass_rate_resolved": 0.6666666666666666,
+                  "passed": 12,
+                  "unresolved": 0
+                }
+              },
+              "q1": 252.25,
+              "q3": 419.5,
+              "second_pass_rate": 0.953125,
+              "std": 150.21994374255328,
+              "steps_per_episode_second": 1510.260312033029,
+              "tenth_pass_rate": 0.796875,
+              "third_pass_rate": 0.9375,
+              "wall_seconds": 40.41570330000832
+            },
+            "weights_sha256": "23abb5ba3455b40fe86d655db9f03bc5b77308c6b681f14e2149eae678be7a82"
+          },
+          "selected": {
+            "step": 300000,
+            "summary": {
+              "action_ratios": [
+                0.12125420745111395,
+                0.24241553030470572,
+                0.6363302622441803
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 103,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 96,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 19,
+                  "pass_rate_resolved": 0.7956989247311828,
+                  "passed": 74,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 0.984375,
+              "bird_encounters": 292,
+              "collisions": {
+                "cactusLarge": 31,
+                "cactusSmall": 14,
+                "pterodactyl": 19,
+                "unknown": 0
+              },
+              "day_collisions": 50,
+              "day_collisions_per_minute": 0.8521315122967311,
+              "day_seconds": 3520.5833333333335,
+              "ducks": 14232,
+              "episode_seconds_sum": 145.11670080004842,
+              "episodes": 64,
+              "fifth_pass_rate": 1.0,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 1105.35,
+              "iqr": 343.75,
+              "jumps": 7484,
+              "limit_rate": 0,
+              "max": 1259,
+              "maximum_speed_rate": 0,
+              "mean": 694.25,
+              "mean_reward": 93.40015198437594,
+              "mean_steps": 3532.609375,
+              "mean_survival_s": 58.87682291666667,
+              "median": 661.0,
+              "min": 417,
+              "night_collisions": 14,
+              "night_collisions_per_minute": 3.3934823592782117,
+              "night_episodes": 28,
+              "night_seconds": 247.53333333333333,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 31,
+                  "pass_rate_resolved": 0.9785318559556787,
+                  "passed": 1413,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 14,
+                  "pass_rate_resolved": 0.9902029391182645,
+                  "passed": 1415,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 19,
+                  "pass_rate_resolved": 0.934931506849315,
+                  "passed": 273,
+                  "unresolved": 0
+                }
+              },
+              "q1": 513.5,
+              "q3": 857.25,
+              "second_pass_rate": 1.0,
+              "std": 204.96829023046467,
+              "steps_per_episode_second": 1557.9667864108758,
+              "tenth_pass_rate": 1.0,
+              "third_pass_rate": 1.0,
+              "wall_seconds": 72.72086420000414
+            },
+            "weights_sha256": "0f05be0e8b0a946d294e0cfb451774c4e9f2ad5d81bcba966780ade7913e4dca"
+          }
+        }
+      }
+    },
+    "CNN-F": {
+      "CNN-F": {
+        "optimizer_samples": {
+          "count": 991,
+          "gradient_norm_over_10": 0,
+          "loss_median": 0.0032663035672158003,
+          "q_maximum": 2.9277212619781494
+        },
+        "stability": {
+          "auc_mean_score": 154.86375,
+          "auc_score_transitions": 154863750.0,
+          "drawdown": 0.7054140127388535,
+          "drawdown_from": 800000,
+          "drawdown_to": 900000,
+          "final_minus_selected": -5.0,
+          "final_validation_median": 213.5,
+          "late_development_median": 174.75,
+          "maximum_median": 314.0,
+          "retention": 0.977116704805492,
+          "selected_validation_median": 218.5
+        },
+        "threshold_first_saved_step": {
+          "100": 300000,
+          "1000": null,
+          "42": 25000,
+          "500": null,
+          "661": null,
+          "75": 25000,
+          "863.5": null
+        },
+        "training": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 3379.7871261999826,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "validation": {
+          "end": {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.0007356782633728183,
+                0.8059941785459159,
+                0.19327014319071126
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 2,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 1,
+                  "pass_rate_resolved": 0.8333333333333334,
+                  "passed": 5,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 1,
+                  "pass_rate_resolved": 0.0,
+                  "passed": 0,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 0.0625,
+              "bird_encounters": 9,
+              "collisions": {
+                "cactusLarge": 33,
+                "cactusSmall": 29,
+                "pterodactyl": 2,
+                "unknown": 0
+              },
+              "day_collisions": 64,
+              "day_collisions_per_minute": 2.456525679436193,
+              "day_seconds": 1563.1833333333334,
+              "ducks": 2268,
+              "episode_seconds_sum": 218.69383580013528,
+              "episodes": 64,
+              "fifth_pass_rate": 0.96875,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 28.866666666666667,
+              "iqr": 148.0,
+              "jumps": 2238,
+              "limit_rate": 0,
+              "max": 627,
+              "maximum_speed_rate": 0,
+              "mean": 250.71875,
+              "mean_reward": 34.31804850000034,
+              "mean_steps": 1465.484375,
+              "mean_survival_s": 24.424739583333334,
+              "median": 213.5,
+              "min": 67,
+              "night_collisions": 0,
+              "night_collisions_per_minute": null,
+              "night_episodes": 0,
+              "night_seconds": 0.0,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 33,
+                  "pass_rate_resolved": 0.9454545454545454,
+                  "passed": 572,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 29,
+                  "pass_rate_resolved": 0.9524590163934427,
+                  "passed": 581,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 2,
+                  "pass_rate_resolved": 0.7777777777777778,
+                  "passed": 7,
+                  "unresolved": 0
+                }
+              },
+              "q1": 169.75,
+              "q3": 317.75,
+              "second_pass_rate": 1.0,
+              "std": 114.15771167521113,
+              "steps_per_episode_second": 428.868969520091,
+              "tenth_pass_rate": 0.9375,
+              "third_pass_rate": 1.0,
+              "wall_seconds": 109.78861920000054
+            },
+            "weights_sha256": "3e165ae1a1749110ef4ec92553759825de46c841765581620617276061bc700d"
+          },
+          "selected": {
+            "step": 800000,
+            "summary": {
+              "action_ratios": [
+                0.10127648212616942,
+                0.5049960462942995,
+                0.3937274715795311
+              ],
+              "bird_altitudes": {},
+              "bird_band_rate": 0.015625,
+              "bird_encounters": 0,
+              "collisions": {
+                "cactusLarge": 55,
+                "cactusSmall": 9,
+                "pterodactyl": 0,
+                "unknown": 0
+              },
+              "day_collisions": 64,
+              "day_collisions_per_minute": 2.3660618010413135,
+              "day_seconds": 1622.95,
+              "ducks": 2597,
+              "episode_seconds_sum": 227.7861625001533,
+              "episodes": 64,
+              "fifth_pass_rate": 1.0,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 1.25,
+              "iqr": 130.0,
+              "jumps": 1878,
+              "limit_rate": 0,
+              "max": 469,
+              "maximum_speed_rate": 0,
+              "mean": 259.4375,
+              "mean_reward": 35.78233354687536,
+              "mean_steps": 1521.515625,
+              "mean_survival_s": 25.35859375,
+              "median": 218.5,
+              "min": 164,
+              "night_collisions": 0,
+              "night_collisions_per_minute": null,
+              "night_episodes": 0,
+              "night_seconds": 0.0,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 55,
+                  "pass_rate_resolved": 0.9151234567901234,
+                  "passed": 593,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 9,
+                  "pass_rate_resolved": 0.985981308411215,
+                  "passed": 633,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": null,
+                  "passed": 0,
+                  "unresolved": 0
+                }
+              },
+              "q1": 194.5,
+              "q3": 324.5,
+              "second_pass_rate": 1.0,
+              "std": 83.83295465217891,
+              "steps_per_episode_second": 427.4930440514992,
+              "tenth_pass_rate": 1.0,
+              "third_pass_rate": 1.0,
+              "wall_seconds": 114.39908810000634
+            },
+            "weights_sha256": "b49d0b8a5898b2e47490ce589b7282ceea7b1e2fd2c156e263b9ffaf81a802c9"
+          }
+        }
+      },
+      "HDDQN-F": {
+        "optimizer_samples": {
+          "count": 991,
+          "gradient_norm_over_10": 0,
+          "loss_median": 0.0008035617065615952,
+          "q_maximum": 2.63521146774292
+        },
+        "stability": {
+          "auc_mean_score": 327.75,
+          "auc_score_transitions": 327750000.0,
+          "drawdown": 0.8761804826862539,
+          "drawdown_from": 800000,
+          "drawdown_to": 900000,
+          "final_minus_selected": 0.0,
+          "final_validation_median": 576.5,
+          "late_development_median": 474.5,
+          "maximum_median": 509.5,
+          "retention": 1.0,
+          "selected_validation_median": 576.5
+        },
+        "threshold_first_saved_step": {
+          "100": 100000,
+          "1000": null,
+          "42": 50000,
+          "500": 1000000,
+          "661": null,
+          "75": 100000,
+          "863.5": null
+        },
+        "training": {
+          "epsilon": 0.050000000000000044,
+          "full": "1000000.pt",
+          "kind": "progress",
+          "seconds": 647.7126747000002,
+          "step": 1000000,
+          "updates": 247500,
+          "weights": "1000000.pt"
+        },
+        "validation": {
+          "end": {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.17003758983394224,
+                0.5116874138866352,
+                0.3182749962794226
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 80,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 2,
+                  "pass_rate_resolved": 0.9753086419753086,
+                  "passed": 79,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 60,
+                  "pass_rate_resolved": 0.0,
+                  "passed": 0,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 1.0,
+              "bird_encounters": 221,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 1,
+                "pterodactyl": 62,
+                "unknown": 0
+              },
+              "day_collisions": 47,
+              "day_collisions_per_minute": 0.8441344628371299,
+              "day_seconds": 3340.7,
+              "ducks": 8568,
+              "episode_seconds_sum": 135.8589475999761,
+              "episodes": 64,
+              "fifth_pass_rate": 1.0,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 806.0833333333334,
+              "iqr": 241.75,
+              "jumps": 8402,
+              "limit_rate": 0,
+              "max": 969,
+              "maximum_speed_rate": 0,
+              "mean": 624.78125,
+              "mean_reward": 85.06215312500102,
+              "mean_steps": 3254.703125,
+              "mean_survival_s": 54.245052083333334,
+              "median": 576.5,
+              "min": 475,
+              "night_collisions": 17,
+              "night_collisions_per_minute": 7.787250286295967,
+              "night_episodes": 21,
+              "night_seconds": 130.98333333333332,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 1,
+                  "pass_rate_resolved": 0.9992565055762082,
+                  "passed": 1344,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 1,
+                  "pass_rate_resolved": 0.9992509363295881,
+                  "passed": 1334,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 62,
+                  "pass_rate_resolved": 0.7194570135746606,
+                  "passed": 159,
+                  "unresolved": 0
+                }
+              },
+              "q1": 497.0,
+              "q3": 738.75,
+              "second_pass_rate": 1.0,
+              "std": 140.47204644815756,
+              "steps_per_episode_second": 1533.2151741181062,
+              "tenth_pass_rate": 1.0,
+              "third_pass_rate": 1.0,
+              "wall_seconds": 68.04682029999094
+            },
+            "weights_sha256": "9126741a4d4ab52361dead454876dc4ddc0e9c198a0dedb3f17315aea67b507c"
+          },
+          "selected": {
+            "step": 1000000,
+            "summary": {
+              "action_ratios": [
+                0.17003758983394224,
+                0.5116874138866352,
+                0.3182749962794226
+              ],
+              "bird_altitudes": {
+                "0": {
+                  "estimated_collisions": 0,
+                  "pass_rate_resolved": 1.0,
+                  "passed": 80,
+                  "unresolved": 0
+                },
+                "25": {
+                  "estimated_collisions": 2,
+                  "pass_rate_resolved": 0.9753086419753086,
+                  "passed": 79,
+                  "unresolved": 0
+                },
+                "50": {
+                  "estimated_collisions": 60,
+                  "pass_rate_resolved": 0.0,
+                  "passed": 0,
+                  "unresolved": 0
+                }
+              },
+              "bird_band_rate": 1.0,
+              "bird_encounters": 221,
+              "collisions": {
+                "cactusLarge": 1,
+                "cactusSmall": 1,
+                "pterodactyl": 62,
+                "unknown": 0
+              },
+              "day_collisions": 47,
+              "day_collisions_per_minute": 0.8441344628371299,
+              "day_seconds": 3340.7,
+              "ducks": 8568,
+              "episode_seconds_sum": 135.8589475999761,
+              "episodes": 64,
+              "fifth_pass_rate": 1.0,
+              "first_pass_rate": 1.0,
+              "high_speed_seconds": 806.0833333333334,
+              "iqr": 241.75,
+              "jumps": 8402,
+              "limit_rate": 0,
+              "max": 969,
+              "maximum_speed_rate": 0,
+              "mean": 624.78125,
+              "mean_reward": 85.06215312500102,
+              "mean_steps": 3254.703125,
+              "mean_survival_s": 54.245052083333334,
+              "median": 576.5,
+              "min": 475,
+              "night_collisions": 17,
+              "night_collisions_per_minute": 7.787250286295967,
+              "night_episodes": 21,
+              "night_seconds": 130.98333333333332,
+              "obstacles": {
+                "cactusLarge": {
+                  "estimated_collisions": 1,
+                  "pass_rate_resolved": 0.9992565055762082,
+                  "passed": 1344,
+                  "unresolved": 0
+                },
+                "cactusSmall": {
+                  "estimated_collisions": 1,
+                  "pass_rate_resolved": 0.9992509363295881,
+                  "passed": 1334,
+                  "unresolved": 0
+                },
+                "pterodactyl": {
+                  "estimated_collisions": 62,
+                  "pass_rate_resolved": 0.7194570135746606,
+                  "passed": 159,
+                  "unresolved": 0
+                }
+              },
+              "q1": 497.0,
+              "q3": 738.75,
+              "second_pass_rate": 1.0,
+              "std": 140.47204644815756,
+              "steps_per_episode_second": 1533.2151741181062,
+              "tenth_pass_rate": 1.0,
+              "third_pass_rate": 1.0,
+              "wall_seconds": 68.04682029999094
+            },
+            "weights_sha256": "9126741a4d4ab52361dead454876dc4ddc0e9c198a0dedb3f17315aea67b507c"
+          }
+        }
+      }
+    }
+  },
+  "paired_wins": {
+    "CNN-D": {
+      "end": {
+        "losses": 18,
+        "mean_paired_delta": 109.984375,
+        "median_paired_delta": 120.5,
+        "ties": 4,
+        "wins": 42
+      },
+      "selected": {
+        "losses": 27,
+        "mean_paired_delta": -4.6875,
+        "median_paired_delta": 0.0,
+        "ties": 7,
+        "wins": 30
+      }
+    },
+    "CNN-E": {
+      "end": {
+        "losses": 64,
+        "mean_paired_delta": -294.515625,
+        "median_paired_delta": -334.5,
+        "ties": 0,
+        "wins": 0
+      },
+      "selected": {
+        "losses": 64,
+        "mean_paired_delta": -653.25,
+        "median_paired_delta": -620.0,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "CNN-F": {
+      "end": {
+        "losses": 64,
+        "mean_paired_delta": -374.0625,
+        "median_paired_delta": -333.0,
+        "ties": 0,
+        "wins": 0
+      },
+      "selected": {
+        "losses": 64,
+        "mean_paired_delta": -365.34375,
+        "median_paired_delta": -348.0,
+        "ties": 0,
+        "wins": 0
+      }
+    }
+  },
+  "resources": {
+    "CNN-D": {
+      "cuda_peak_mib": 118.427734375,
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 4698.47265625,
+          "median": 4383.875,
+          "min": 690.6328125
+        },
+        "system_available_mib": {
+          "max": 3526.22265625,
+          "median": 1941.60546875,
+          "min": 588.84765625
+        },
+        "system_cpu_pct": {
+          "max": 54.9,
+          "median": 9.7,
+          "min": 2.2
+        }
+      },
+      "samples": 3481,
+      "seconds_including_final_save": 3530.4943504999974,
+      "storage": {
+        "capacity_frame_bytes": 2000000000,
+        "index_and_scalar_bytes": 17400000,
+        "retained_bytes": 1860000,
+        "retained_frames": 186,
+        "stored_frame_bytes": 2000000000
+      }
+    },
+    "CNN-E": {
+      "cuda_peak_mib": 122.271484375,
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 4755.91015625,
+          "median": 4470.533203125,
+          "min": 2371.015625
+        },
+        "system_available_mib": {
+          "max": 4028.39453125,
+          "median": 1902.697265625,
+          "min": 1307.734375
+        },
+        "system_cpu_pct": {
+          "max": 37.4,
+          "median": 9.9,
+          "min": 0.9
+        }
+      },
+      "samples": 3352,
+      "seconds_including_final_save": 3399.2211268999963,
+      "storage": {
+        "capacity_frame_bytes": 2000000000,
+        "index_and_scalar_bytes": 17400000,
+        "retained_bytes": 7290000,
+        "retained_frames": 729,
+        "stored_frame_bytes": 2000000000
+      }
+    },
+    "CNN-F": {
+      "cuda_peak_mib": 122.271484375,
+      "resources": {
+        "process_tree_rss_mib": {
+          "max": 4768.546875,
+          "median": 4432.79296875,
+          "min": 2362.71484375
+        },
+        "system_available_mib": {
+          "max": 4027.56640625,
+          "median": 1910.68359375,
+          "min": 1590.1484375
+        },
+        "system_cpu_pct": {
+          "max": 35.3,
+          "median": 9.4,
+          "min": 0.8
+        }
+      },
+      "samples": 3341,
+      "seconds_including_final_save": 3387.931908600003,
+      "storage": {
+        "capacity_frame_bytes": 2000000000,
+        "index_and_scalar_bytes": 17400000,
+        "retained_bytes": 2240000,
+        "retained_frames": 224,
+        "stored_frame_bytes": 2000000000
+      }
+    }
+  },
+  "warmup": {
+    "CNN-D": {
+      "completed_episodes": 33,
+      "events_sha256": "b5396e4f94d32eee76d576f5b94aa15ce5a140f53d2c3ef973870eb74f93293e",
+      "native_state_sha256": "209a8186b755287cd3016bf990cc925b9a3b69bec1bf30f58cf1ed9ea5908833",
+      "transition_tensor_sha256": "e2e96ad995977e26da364f2bf812500c5779d96d5aff7414cd2a8d14c4004282",
+      "transitions": 10000
+    },
+    "CNN-E": {
+      "completed_episodes": 34,
+      "events_sha256": "ba917a0238d707e740cc4d26092d90e3c2c1d335215aeb590f1ce21092ecd6f1",
+      "native_state_sha256": "8150e581f3c74374bda4315df231616ea9587268e1c221a2c26a9395082ddd1f",
+      "transition_tensor_sha256": "94a2f2a4f765f15fe772b2780e76f51c2416dd26197423b1f2cfc22708c9c556",
+      "transitions": 10000
+    },
+    "CNN-F": {
+      "completed_episodes": 33,
+      "events_sha256": "a85c9621aa95e08acaa2fbaf700fbbc015125803b18fa9d51faa3fc0ebdfa17e",
+      "native_state_sha256": "96f70b4249cfd2bc3a85f80233a1198aa60161f2f7088b340877d52415822004",
+      "transition_tensor_sha256": "ab4dac18c7ed21d9bd9ede6f8100a03846de56686c2c93957958bf18a45925bb",
+      "transitions": 10000
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "dark_pixels": 39,
+  "maximum_abs_pixel_difference": 0,
+  "obstacle": {
+    "altitude": 0,
+    "height": 40,
+    "kind": "pterodactyl",
+    "offset": -0.8,
+    "width": 46,
+    "x": 293
+  }
+}
