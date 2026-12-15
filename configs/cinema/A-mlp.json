@@ -1,0 +1,9 @@
+{
+  "title": "MLP / ACTION VALUES",
+  "scenes": [
+    {"id": "selected", "title": "PER-E　判断の中身を見る", "layout": "policy", "frames": 360, "fade_frames": 12, "network": "all", "tracks": [{"asset": "per-e", "start": 1960}], "subtitle": "27の観測、64＋64の隠れ活性、3行動のQ値。線の強さは実際の重みと活性に対応する。"},
+    {"id": "end", "title": "70万遷移から100万遷移へ", "layout": "policy", "frames": 300, "tracks": [{"asset": "per-e-end", "start": "finish", "lead": 299}], "subtitle": "この走行の点数と、最終128コースの中央値は別の記録。終了モデルの中央値は277.0点。"},
+    {"id": "samples", "title": "優先度付き経験再生の記録", "layout": "research", "frames": 270, "graph": "per", "subtitle": "保存済みの集計を表示。頻度の高い抽選は重要度補正で寄与が調整される。"},
+    {"id": "explore", "title": "探索行動の保持", "layout": "policy", "frames": 270, "tracks": [{"asset": "hddqn-hold", "start": 360}], "subtitle": "探索用の保存リプレイ。保持残りtickと、greedy候補と異なる実行行動を確認する。"}
+  ]
+}

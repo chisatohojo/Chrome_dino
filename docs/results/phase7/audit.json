@@ -1,0 +1,63 @@
+{
+  "checkpoint_count": 2726,
+  "historical_bytes": 69723035666,
+  "historical_files": 28956,
+  "media": {
+    "asset_count": 208,
+    "counts": {
+      "baseline_rule": 1,
+      "fixed_ga": 36,
+      "fixed_mlp": 98,
+      "pixel_cnn": 17,
+      "variable_neat": 56
+    },
+    "issue_count": 0,
+    "missing_registered_replay": [
+      "HDDQN-E",
+      "GA-C"
+    ]
+  },
+  "phase6_public_sha256": {
+    "audit.json": "232605edabc730ebd87b6691ac80cf60165863b95b497212ca5b6b7f3225cef6",
+    "benchmark.json": "b9518701df27ec34367dc5ee57f32b52953c9a606d363fc7b567cfe14c22c3a3",
+    "freeze-receipt.json": "db40f37dd2893f8c2158fa044ed449e4003fa744ce9d2803da4bb443d01f6b6e",
+    "frozen.json": "f70080af8619f693bad72a49dcc565983b02ab5f6f06f4d8541323d7f91ee36d",
+    "learning.json": "216bdf30b92b1451c2c6e3898a0ece87a5be3465634f4aa4faffbc2eb9fd1c2f",
+    "metrics.json": "e7f51a3d4df6f5464dbd20f19403e54bd3e46ceeca8cc75945d17b3bb7cea199",
+    "paired.json": "cb334a7a20ef1b5f43c4c0ca893e9f78e0a5d854b0420dc867ac89618bbeb4d1",
+    "scores.csv": "152cd9c8482e6d12c67fc4901e638d91acd4ee8f56743367390580af70ccd7c5",
+    "video-assets.json": "74cec4ac78954616c88fea71f7e5e671cad616baa33476ba72b3604e810f243e"
+  },
+  "render_benchmark": {
+    "encoder": "h264_nvenc",
+    "frames": 120,
+    "mode": "rawvideo pipe",
+    "pipe_intermediate_rgb_bytes_on_disk": 0,
+    "pipe_seconds": 3.0932365000189748,
+    "png_encode_seconds": 0.9521471000043675,
+    "png_intermediate_bytes": 25275656,
+    "png_write_seconds": 3.650685800006613,
+    "size": [
+      1920,
+      1080
+    ],
+    "versions": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    }
+  },
+  "snapshot_sha256": "bbda3c98419b1b6607b1ffcb3d3b92673bc100e8ec436051bb07389b0cc6aee8",
+  "verification": {
+    "dependencies": "No broken requirements found.",
+    "format": "154 files already formatted",
+    "machine": {
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "logical_cpus": 24,
+      "os": "Windows",
+      "physical_cpus": 16,
+      "ram_gib": 15.65
+    },
+    "pytest": "217 passed, 1 warning in 67.83s (0:01:07)",
+    "ruff": "All checks passed!"
+  }
+}

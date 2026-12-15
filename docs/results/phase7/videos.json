@@ -1,0 +1,1492 @@
+{
+  "A-mlp": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_mix": "audio/A-mlp.wav",
+    "audio_rate": 48000,
+    "audio_samples": 960000,
+    "av_end_difference_samples": 0,
+    "chapter_counts": {
+      "end": 300,
+      "explore": 270,
+      "samples": 270,
+      "selected": 360
+    },
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 1197000,
+    "dts_start": -2000,
+    "duration_s": 20.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg_versions": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "file": "renders/A-mlp.mp4",
+    "fps": 60,
+    "frame_map": "timeline/A-mlp.jsonl",
+    "frames": 1200,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 219,
+    "intentional_hold_or_repeat_frames": 269,
+    "map_sha256": "5871a9e01ddff5f8653f911e0371e819ed2e0c0bcf4a75e424e735c9120a0809",
+    "pixel_format": "yuv420p",
+    "pts_final": 1199000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "349d0a86d45022d37bc4078b6d494febc574fcb09cbf8513a3b42b0de5f8f2fc",
+    "render_seconds": 18.568587300018407,
+    "resource_samples": 18,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 764.25,
+        "median": 756.75,
+        "min": 749.9609375
+      },
+      "system_available_mib": {
+        "max": 2878.61328125,
+        "median": 2628.0859375,
+        "min": 2307.0078125
+      },
+      "system_cpu_pct": {
+        "max": 29.1,
+        "median": 12.7,
+        "min": 9.9
+      }
+    },
+    "scenes": [
+      {
+        "frames": 360,
+        "id": "selected",
+        "sources": [
+          {
+            "asset": "per-e",
+            "end": 4001,
+            "rate": "1",
+            "start": 1960,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 300,
+        "id": "end",
+        "sources": [
+          {
+            "asset": "per-e-end",
+            "end": 4038,
+            "rate": "1",
+            "start": 3739,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 270,
+        "id": "samples",
+        "sources": []
+      },
+      {
+        "frames": 270,
+        "id": "explore",
+        "sources": [
+          {
+            "asset": "hddqn-hold",
+            "end": 718,
+            "rate": "1",
+            "start": 360,
+            "tail_hold": false
+          }
+        ]
+      }
+    ],
+    "sha256": "8dd20b0a10dcce8b48e352899c9b054062df19d74e197eccc9e9665bed3690c0",
+    "size_bytes": 8561561,
+    "source_config": "configs/cinema/A-mlp.json",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 6.394409100001212,
+    "video_codec": "h264",
+    "width": 1920,
+    "windows_playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "opened": {
+        "clips": [
+          [
+            0.016667,
+            2
+          ],
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ]
+        ],
+        "duration": 20,
+        "height": 1080,
+        "width": 1920
+      },
+      "player_check_rev": 2,
+      "seeks": [
+        {
+          "requested": 3.4000000000000004,
+          "samples": [
+            [
+              3.416667,
+              11
+            ],
+            [
+              3.433333,
+              12
+            ],
+            [
+              3.45,
+              13
+            ]
+          ]
+        },
+        {
+          "requested": 10.2,
+          "samples": [
+            [
+              10.216667,
+              15
+            ],
+            [
+              10.233333,
+              16
+            ],
+            [
+              10.25,
+              17
+            ]
+          ]
+        },
+        {
+          "requested": 16.599999999999998,
+          "samples": [
+            [
+              16.6,
+              19
+            ],
+            [
+              16.616667,
+              20
+            ],
+            [
+              16.633333,
+              21
+            ]
+          ]
+        },
+        {
+          "requested": 19.5,
+          "samples": [
+            [
+              19.516667,
+              23
+            ],
+            [
+              19.533333,
+              24
+            ],
+            [
+              19.55,
+              25
+            ]
+          ]
+        }
+      ],
+      "sha256": "8dd20b0a10dcce8b48e352899c9b054062df19d74e197eccc9e9665bed3690c0",
+      "windows_standard": {
+        "available": true,
+        "duration": 20,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 4.2098121,
+            "target": 4
+          },
+          {
+            "played": 10.2217705,
+            "target": 10
+          },
+          {
+            "played": 16.2299163,
+            "target": 16
+          }
+        ],
+        "validated": true
+      }
+    }
+  },
+  "B-evolution": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_mix": "audio/B-evolution.wav",
+    "audio_rate": 48000,
+    "audio_samples": 960000,
+    "av_end_difference_samples": 0,
+    "chapter_counts": {
+      "champion": 210,
+      "mutation": 420,
+      "population": 390,
+      "species": 180
+    },
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 1197000,
+    "dts_start": -2000,
+    "duration_s": 20.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg_versions": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "file": "renders/B-evolution.mp4",
+    "fps": 60,
+    "frame_map": "timeline/B-evolution.jsonl",
+    "frames": 1200,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 0,
+    "intentional_hold_or_repeat_frames": 200,
+    "map_sha256": "175eb308caaa150ce7908f00b96333716908781013531834377da712da862f29",
+    "pixel_format": "yuv420p",
+    "pts_final": 1199000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "8ffe3a5a5b2e7a2176cd51812e8e646c5d20c47a01c88d1543648da8ac81f6ba",
+    "render_seconds": 19.293210000003455,
+    "resource_samples": 19,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 784.08984375,
+        "median": 773.55078125,
+        "min": 763.734375
+      },
+      "system_available_mib": {
+        "max": 4003.59765625,
+        "median": 3956.3984375,
+        "min": 3807.64453125
+      },
+      "system_cpu_pct": {
+        "max": 16.0,
+        "median": 8.9,
+        "min": 6.1
+      }
+    },
+    "scenes": [
+      {
+        "frames": 390,
+        "id": "population",
+        "sources": [
+          {
+            "asset": "ga-c",
+            "end": 391,
+            "rate": "3/4",
+            "start": 0,
+            "tail_hold": true
+          },
+          {
+            "asset": "ga-peer-late",
+            "end": 390,
+            "rate": "3/4",
+            "start": 0,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "frames": 420,
+        "id": "mutation",
+        "sources": [
+          {
+            "asset": "neat-before",
+            "end": 514,
+            "rate": "3/4",
+            "start": 0,
+            "tail_hold": false
+          },
+          {
+            "asset": "neat-after",
+            "end": 269,
+            "rate": "3/4",
+            "start": 0,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "frames": 210,
+        "id": "champion",
+        "sources": [
+          {
+            "asset": "neat-c",
+            "end": 443,
+            "rate": "1",
+            "start": 202,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 180,
+        "id": "species",
+        "sources": [
+          {
+            "asset": "neat-species",
+            "end": 269,
+            "rate": "1",
+            "start": 80,
+            "tail_hold": false
+          }
+        ]
+      }
+    ],
+    "sha256": "788879676525ba6cbd54e6446a54bd8fa96d20fd0714ad3714065f3460bbb884",
+    "size_bytes": 7714866,
+    "source_config": "configs/cinema/B-evolution.json",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 6.099892999976873,
+    "video_codec": "h264",
+    "width": 1920,
+    "windows_playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "opened": {
+        "clips": [
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.15,
+            10
+          ]
+        ],
+        "duration": 20,
+        "height": 1080,
+        "width": 1920
+      },
+      "player_check_rev": 2,
+      "seeks": [
+        {
+          "requested": 3.4000000000000004,
+          "samples": [
+            [
+              3.433333,
+              13
+            ],
+            [
+              3.45,
+              14
+            ],
+            [
+              3.466667,
+              15
+            ]
+          ]
+        },
+        {
+          "requested": 10.2,
+          "samples": [
+            [
+              10.216667,
+              17
+            ],
+            [
+              10.233333,
+              18
+            ],
+            [
+              10.25,
+              19
+            ]
+          ]
+        },
+        {
+          "requested": 16.599999999999998,
+          "samples": [
+            [
+              16.616667,
+              22
+            ],
+            [
+              16.633333,
+              23
+            ],
+            [
+              16.65,
+              24
+            ]
+          ]
+        },
+        {
+          "requested": 19.5,
+          "samples": [
+            [
+              19.516667,
+              26
+            ],
+            [
+              19.533333,
+              27
+            ],
+            [
+              19.566667,
+              29
+            ]
+          ]
+        }
+      ],
+      "sha256": "788879676525ba6cbd54e6446a54bd8fa96d20fd0714ad3714065f3460bbb884",
+      "windows_standard": {
+        "available": true,
+        "duration": 20,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 4.2133955,
+            "target": 4
+          },
+          {
+            "played": 10.209645499999999,
+            "target": 10
+          },
+          {
+            "played": 16.2133747,
+            "target": 16
+          }
+        ],
+        "validated": true
+      }
+    }
+  },
+  "C-cnn": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_mix": "audio/C-cnn.wav",
+    "audio_rate": 48000,
+    "audio_samples": 960000,
+    "av_end_difference_samples": 0,
+    "chapter_counts": {
+      "layers": 180,
+      "night": 420,
+      "pixels": 360,
+      "stalled": 240
+    },
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 1197000,
+    "dts_start": -2000,
+    "duration_s": 20.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg_versions": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "file": "renders/C-cnn.mp4",
+    "fps": 60,
+    "frame_map": "timeline/C-cnn.jsonl",
+    "frames": 1200,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 15,
+    "intentional_hold_or_repeat_frames": 262,
+    "map_sha256": "b2e7eb0922eaba7f22658702ddf133aee764ddf5aa61a6cada597c29749e45a0",
+    "pixel_format": "yuv420p",
+    "pts_final": 1199000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "37b6a1ae76d25a239c5d95ab8ea665a7ed66270749687afc14539a198d9375f9",
+    "render_seconds": 21.756450900022173,
+    "resource_samples": 21,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 780.6640625,
+        "median": 766.82421875,
+        "min": 764.83203125
+      },
+      "system_available_mib": {
+        "max": 3973.2109375,
+        "median": 3946.35546875,
+        "min": 3842.22265625
+      },
+      "system_cpu_pct": {
+        "max": 17.8,
+        "median": 9.0,
+        "min": 5.8
+      }
+    },
+    "scenes": [
+      {
+        "frames": 360,
+        "id": "pixels",
+        "sources": [
+          {
+            "asset": "cnn-d",
+            "end": 3599,
+            "rate": "1",
+            "start": 1210,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 420,
+        "id": "night",
+        "sources": [
+          {
+            "asset": "cnn-d",
+            "end": 3599,
+            "rate": "1/2",
+            "start": 3395,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "frames": 240,
+        "id": "stalled",
+        "sources": [
+          {
+            "asset": "cnn-e-initial",
+            "end": 270,
+            "rate": "1",
+            "start": 78,
+            "tail_hold": true
+          },
+          {
+            "asset": "cnn-e",
+            "end": 270,
+            "rate": "1",
+            "start": 78,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "frames": 180,
+        "id": "layers",
+        "sources": [
+          {
+            "asset": "cnn-f",
+            "end": 1031,
+            "rate": "1",
+            "start": 610,
+            "tail_hold": false
+          }
+        ]
+      }
+    ],
+    "sha256": "e634b73b5826f1efd1edc77b1835230eb1a00770e1bfb14fc55499666cba2f4f",
+    "size_bytes": 7769810,
+    "source_config": "configs/cinema/C-cnn.json",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 6.0489972999785095,
+    "video_codec": "h264",
+    "width": 1920,
+    "windows_playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "opened": {
+        "clips": [
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.15,
+            10
+          ]
+        ],
+        "duration": 20,
+        "height": 1080,
+        "width": 1920
+      },
+      "player_check_rev": 2,
+      "seeks": [
+        {
+          "requested": 3.4000000000000004,
+          "samples": [
+            [
+              3.416667,
+              12
+            ],
+            [
+              3.433333,
+              13
+            ],
+            [
+              3.45,
+              14
+            ]
+          ]
+        },
+        {
+          "requested": 10.2,
+          "samples": [
+            [
+              10.233333,
+              17
+            ],
+            [
+              10.25,
+              18
+            ],
+            [
+              10.266667,
+              19
+            ]
+          ]
+        },
+        {
+          "requested": 16.599999999999998,
+          "samples": [
+            [
+              16.6,
+              21
+            ],
+            [
+              16.633333,
+              23
+            ],
+            [
+              16.666667,
+              25
+            ]
+          ]
+        },
+        {
+          "requested": 19.5,
+          "samples": [
+            [
+              19.516667,
+              27
+            ],
+            [
+              19.533333,
+              28
+            ],
+            [
+              19.55,
+              29
+            ]
+          ]
+        }
+      ],
+      "sha256": "e634b73b5826f1efd1edc77b1835230eb1a00770e1bfb14fc55499666cba2f4f",
+      "windows_standard": {
+        "available": true,
+        "duration": 20,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 4.2060205999999996,
+            "target": 4
+          },
+          {
+            "played": 10.2029163,
+            "target": 10
+          },
+          {
+            "played": 16.197833,
+            "target": 16
+          }
+        ],
+        "validated": true
+      }
+    }
+  },
+  "D-cinema": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_mix": "audio/D-cinema.wav",
+    "audio_rate": 48000,
+    "audio_samples": 3600000,
+    "av_end_difference_samples": 0,
+    "chapter_counts": {
+      "cnn-night": 336,
+      "cnn-stall": 240,
+      "cost": 252,
+      "ddqn": 300,
+      "dqn": 300,
+      "ga": 240,
+      "gamma": 240,
+      "hddqn": 300,
+      "neat": 240,
+      "opening": 180,
+      "per-best": 360,
+      "per-data": 300,
+      "per-end": 300,
+      "per-limit": 180,
+      "results": 252,
+      "rule": 240,
+      "untrained": 240
+    },
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 4497000,
+    "dts_start": -2000,
+    "duration_s": 75.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg_versions": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "file": "renders/D-cinema.mp4",
+    "fps": 60,
+    "frame_map": "timeline/D-cinema.jsonl",
+    "frames": 4500,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 731,
+    "intentional_hold_or_repeat_frames": 1169,
+    "map_sha256": "7a3023ff8d618ba18ab3a00b474fa7050d83b7bf1023926a912e0721fca07582",
+    "pixel_format": "yuv420p",
+    "pts_final": 4499000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "69e22a91ea5a33e1557965951b0074bcc06475534fcadf56a65a7846e22b0385",
+    "render_seconds": 61.501430200005416,
+    "resource_samples": 60,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 835.6875,
+        "median": 794.33203125,
+        "min": 753.6875
+      },
+      "system_available_mib": {
+        "max": 3961.82421875,
+        "median": 3908.546875,
+        "min": 3821.2578125
+      },
+      "system_cpu_pct": {
+        "max": 13.7,
+        "median": 8.8,
+        "min": 6.7
+      }
+    },
+    "scenes": [
+      {
+        "frames": 180,
+        "id": "opening",
+        "sources": []
+      },
+      {
+        "frames": 240,
+        "id": "untrained",
+        "sources": [
+          {
+            "asset": "dqn-initial",
+            "end": 270,
+            "rate": "1",
+            "start": 31,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 300,
+        "id": "dqn",
+        "sources": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 1350,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 300,
+        "id": "ddqn",
+        "sources": [
+          {
+            "asset": "ddqn-c",
+            "end": 3108,
+            "rate": "1",
+            "start": 1440,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 300,
+        "id": "hddqn",
+        "sources": [
+          {
+            "asset": "hddqn-e",
+            "end": 3326,
+            "rate": "1",
+            "start": 1540,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 240,
+        "id": "gamma",
+        "sources": [
+          {
+            "asset": "g995-d",
+            "end": 3326,
+            "rate": "1",
+            "start": 1520,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 360,
+        "id": "per-best",
+        "sources": [
+          {
+            "asset": "per-e",
+            "end": 4001,
+            "rate": "1",
+            "start": 2640,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 300,
+        "id": "per-end",
+        "sources": [
+          {
+            "asset": "per-e-end",
+            "end": 4038,
+            "rate": "1",
+            "start": 3739,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 300,
+        "id": "per-data",
+        "sources": []
+      },
+      {
+        "frames": 180,
+        "id": "per-limit",
+        "sources": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 17821,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 240,
+        "id": "ga",
+        "sources": [
+          {
+            "asset": "ga-c",
+            "end": 391,
+            "rate": "1",
+            "start": 150,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 240,
+        "id": "neat",
+        "sources": [
+          {
+            "asset": "neat-before",
+            "end": 514,
+            "rate": "1",
+            "start": 175,
+            "tail_hold": false
+          },
+          {
+            "asset": "neat-after",
+            "end": 269,
+            "rate": "1",
+            "start": 35,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "frames": 336,
+        "id": "cnn-night",
+        "sources": [
+          {
+            "asset": "cnn-d",
+            "end": 3599,
+            "rate": "1/2",
+            "start": 3430,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 240,
+        "id": "cnn-stall",
+        "sources": [
+          {
+            "asset": "cnn-e-initial",
+            "end": 270,
+            "rate": "1",
+            "start": 70,
+            "tail_hold": true
+          },
+          {
+            "asset": "cnn-e",
+            "end": 270,
+            "rate": "1",
+            "start": 70,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "frames": 240,
+        "id": "rule",
+        "sources": [
+          {
+            "asset": "rule-v2",
+            "end": 12599,
+            "rate": "1",
+            "start": 8300,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "frames": 252,
+        "id": "results",
+        "sources": []
+      },
+      {
+        "frames": 252,
+        "id": "cost",
+        "sources": []
+      }
+    ],
+    "sha256": "55f701f803eb23e15f0fda0a992157dbf19da91154d5eba3f9b1684e9b480189",
+    "size_bytes": 25722934,
+    "source_config": "configs/cinema/D-cinema.json",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 21.71191740001086,
+    "video_codec": "h264",
+    "width": 1920,
+    "windows_playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "opened": {
+        "clips": [
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.166667,
+            11
+          ]
+        ],
+        "duration": 75,
+        "height": 1080,
+        "width": 1920
+      },
+      "player_check_rev": 2,
+      "seeks": [
+        {
+          "requested": 12.750000000000002,
+          "samples": [
+            [
+              12.766667,
+              13
+            ],
+            [
+              12.8,
+              14
+            ],
+            [
+              12.816667,
+              15
+            ]
+          ]
+        },
+        {
+          "requested": 38.25,
+          "samples": [
+            [
+              38.283333,
+              18
+            ],
+            [
+              38.3,
+              19
+            ],
+            [
+              38.316667,
+              20
+            ]
+          ]
+        },
+        {
+          "requested": 62.25,
+          "samples": [
+            [
+              62.266667,
+              22
+            ],
+            [
+              62.3,
+              24
+            ],
+            [
+              62.316667,
+              25
+            ]
+          ]
+        },
+        {
+          "requested": 74.5,
+          "samples": [
+            [
+              74.533333,
+              28
+            ],
+            [
+              74.55,
+              29
+            ],
+            [
+              74.566667,
+              30
+            ]
+          ]
+        }
+      ],
+      "sha256": "55f701f803eb23e15f0fda0a992157dbf19da91154d5eba3f9b1684e9b480189",
+      "windows_standard": {
+        "available": true,
+        "duration": 75,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 15.283791299999999,
+            "target": 15
+          },
+          {
+            "played": 37.7496455,
+            "target": 37.5
+          },
+          {
+            "played": 60.203708,
+            "target": 60
+          }
+        ],
+        "validated": true
+      }
+    }
+  },
+  "E-endurance": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_mix": "audio/E-endurance.wav",
+    "audio_rate": 48000,
+    "audio_samples": 14400000,
+    "av_end_difference_samples": 0,
+    "chapter_counts": {
+      "entire-run": 18000
+    },
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 17997000,
+    "dts_start": -2000,
+    "duration_s": 300.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg_versions": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "file": "renders/E-endurance.mp4",
+    "fps": 60,
+    "frame_map": "timeline/E-endurance.jsonl",
+    "frames": 18000,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 0,
+    "intentional_hold_or_repeat_frames": 0,
+    "map_sha256": "0d442aeda0ae5f457c703257c883b030fa8d9773b346c2ebeac0a334b6dcf02e",
+    "pixel_format": "yuv420p",
+    "pts_final": 17999000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "721f824a87d591b58b475df907e3c0f84c830d21fb039a0731f19a25dcf46928",
+    "render_seconds": 391.51168419999885,
+    "resource_samples": 385,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 913.08203125,
+        "median": 906.2734375,
+        "min": 898.83203125
+      },
+      "system_available_mib": {
+        "max": 2766.56640625,
+        "median": 2363.15234375,
+        "min": 1719.63671875
+      },
+      "system_cpu_pct": {
+        "max": 51.1,
+        "median": 11.6,
+        "min": 7.3
+      }
+    },
+    "scenes": [
+      {
+        "frames": 18000,
+        "id": "entire-run",
+        "sources": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 1,
+            "tail_hold": false
+          }
+        ]
+      }
+    ],
+    "sha256": "e655bae5b040f34b8c65c96e956ae1193c83270d1c5a2e019a74f2616cb3913b",
+    "size_bytes": 132920604,
+    "source_config": "configs/cinema/E-endurance.json",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 94.03113759998814,
+    "video_codec": "h264",
+    "width": 1920,
+    "windows_playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "continuous": {
+        "dropped": 0,
+        "end_position": 300,
+        "ended": true,
+        "events": {
+          "ended": 1,
+          "playing": 1
+        },
+        "frameGap": 0.033334000000024844,
+        "frames": 17996,
+        "last": 299.983333,
+        "reports": 16177,
+        "start": 998.8000000119209,
+        "wallSeconds": 300.0425
+      },
+      "opened": {
+        "clips": [
+          [
+            0.016667,
+            2
+          ],
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.15,
+            10
+          ]
+        ],
+        "duration": 300,
+        "height": 1080,
+        "width": 1920
+      },
+      "player_check_rev": 2,
+      "seeks": [
+        {
+          "requested": 51.00000000000001,
+          "samples": [
+            [
+              51.016667,
+              12
+            ],
+            [
+              51.033333,
+              13
+            ],
+            [
+              51.066667,
+              15
+            ]
+          ]
+        },
+        {
+          "requested": 153,
+          "samples": [
+            [
+              153.033333,
+              18
+            ],
+            [
+              153.05,
+              19
+            ],
+            [
+              153.066667,
+              20
+            ]
+          ]
+        },
+        {
+          "requested": 249,
+          "samples": [
+            [
+              249.016667,
+              22
+            ],
+            [
+              249.033333,
+              23
+            ],
+            [
+              249.05,
+              24
+            ]
+          ]
+        },
+        {
+          "requested": 299.5,
+          "samples": [
+            [
+              299.516667,
+              26
+            ],
+            [
+              299.533333,
+              27
+            ],
+            [
+              299.55,
+              28
+            ]
+          ]
+        }
+      ],
+      "sha256": "e655bae5b040f34b8c65c96e956ae1193c83270d1c5a2e019a74f2616cb3913b",
+      "windows_standard": {
+        "available": true,
+        "duration": 300,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 60.2068121,
+            "target": 60
+          },
+          {
+            "played": 150.2051247,
+            "target": 150
+          },
+          {
+            "played": 240.1791456,
+            "target": 240
+          }
+        ],
+        "validated": true
+      }
+    }
+  }
+}

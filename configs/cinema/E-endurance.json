@@ -1,0 +1,6 @@
+{
+  "title": "PER-D / 300S ENDURANCE",
+  "scenes": [
+    {"id": "entire-run", "title": "PER-D　最終評価 F001 の等速再生", "layout": "policy", "frames": 18000, "tracks": [{"asset": "per-d-limit", "start": 1, "end": 18000}], "subtitle": "保存済み方策の再生。18,000 tick・300秒の評価上限で5,238点に到達。"}
+  ]
+}

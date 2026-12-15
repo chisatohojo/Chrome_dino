@@ -1,0 +1,9 @@
+{
+  "title": "EVOLUTION / GA + NEAT",
+  "scenes": [
+    {"id": "population", "title": "固定構造GA　世代94の2個体", "layout": "split", "frames": 390, "fade_frames": 12, "tracks": [{"asset": "ga-c", "rate": "3/4", "tail_hold": true}, {"asset": "ga-peer-late", "rate": "3/4", "tail_hold": true}], "subtitle": "独立したChrome走行。親ID、突然変異、エリート持越し、集団64走行のスコアを表示。"},
+    {"id": "mutation", "title": "NEAT　個体1209から1242へ", "layout": "split", "frames": 420, "tracks": [{"asset": "neat-before", "rate": "3/4"}, {"asset": "neat-after", "rate": "3/4", "tail_hold": true}], "subtitle": "親子のノードIDを対応付ける。橙は追加ノード・接続、赤紫の破線は消滅または無効化。"},
+    {"id": "champion", "title": "NEAT-C　200万枠の事前登録候補", "layout": "neat", "frames": 210, "tracks": [{"asset": "neat-c", "start": 202}], "subtitle": "世代54・1,050,877遷移。可変構造NNの出力は行動スコアとして表示。"},
+    {"id": "species", "title": "新しい種の記録", "layout": "neat", "frames": 180, "tracks": [{"asset": "neat-species", "start": 80}], "subtitle": "NEAT-C世代5に現れた種の個体を、保存済みモデルと独立走行で確認する。"}
+  ]
+}

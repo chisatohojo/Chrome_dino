@@ -1,0 +1,9 @@
+{
+  "title": "VISION / PIXEL POLICY",
+  "scenes": [
+    {"id": "pixels", "title": "CNN-D　画面だけを見て走る", "layout": "cnn", "frames": 360, "fade_frames": 12, "tracks": [{"asset": "cnn-d", "start": 1210}], "subtitle": "過去12・8・4 tickと現在。各Conv層の先頭6チャンネルを固定スケールで表示。"},
+    {"id": "night", "title": "自然な夜間切替と衝突", "layout": "cnn", "frames": 420, "tracks": [{"asset": "cnn-d", "start": "night", "lead": 195, "rate": "1/2", "tail_hold": true}], "subtitle": "0.5倍速。明暗の切替を含む実走行。特徴マップはネットワークの反応を表す。"},
+    {"id": "stalled", "title": "CNN-E　初期と100万遷移後", "layout": "split", "frames": 240, "tracks": [{"asset": "cnn-e-initial", "start": 78, "tail_hold": true}, {"asset": "cnn-e", "start": 78, "tail_hold": true}], "subtitle": "左は未学習、右は最終モデル。最終128コースの最終モデル中央値は41点。"},
+    {"id": "layers", "title": "CNN-F　全チャンネル表示", "layout": "cnn", "frames": 180, "network": "all", "tracks": [{"asset": "cnn-f", "start": 610}], "subtitle": "Conv 1・2・3の全チャンネル、FC64活性、3行動Q値。"}
+  ]
+}

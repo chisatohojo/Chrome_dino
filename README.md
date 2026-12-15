@@ -1,5 +1,9 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 7 のCINEMA
+
+保存済みの公式Chromeリプレイから、MLP・GA・NEAT・CNNと実測統計を固定60 fpsで合成します。ローカルで `outputs/phase7/index.html` を開くと試作5本を再生できます。 [制作手順](docs/VIDEO_PRODUCTION.md) · [実装](docs/CINEMA_ARCHITECTURE.md) · [実測報告](docs/PHASE_7_REPORT.md)
+
 ## Phase 6 の最終性能比較
 
 全30学習系統と5ベースラインの開発選択・予算終了モデルを凍結し、公式Chromeの共通128コースで評価しました。主比較は100万遷移枠です。GA・NEATの200万枠、対応ブートストラップ、学習コスト、映像候補を参照できます。 [実測報告](docs/PHASE_6_REPORT.md) · [研究要約](docs/RESEARCH_SUMMARY.md) · [映像素材索引](docs/results/phase6/video-assets.json)

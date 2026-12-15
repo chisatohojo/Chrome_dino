@@ -1,0 +1,22 @@
+{
+  "title": "CINEMA / RESEARCH PREVIEW",
+  "scenes": [
+    {"id": "opening", "title": "恐竜を学習する", "layout": "title", "frames": 180, "fade_frames": 18, "subtitle": "公式Chromeで学習した8方式。保存済みチェックポイントの再生から始める。"},
+    {"id": "untrained", "title": "未学習　最初の障害物", "layout": "policy", "frames": 240, "tracks": [{"asset": "dqn-initial", "start": 31}], "subtitle": "学習前の重みで公式Chromeを操作する。"},
+    {"id": "dqn", "title": "DQN　30万遷移の保存点", "layout": "policy", "frames": 300, "tracks": [{"asset": "dqn-c", "start": 1350}], "subtitle": "保存していた重みを読み込み、観測から毎tickの行動を再計算する。"},
+    {"id": "ddqn", "title": "Double DQN　対応するC系統", "layout": "policy", "frames": 300, "tracks": [{"asset": "ddqn-c", "start": 1440}], "subtitle": "開発コースで選ばれた40万遷移の保存点。"},
+    {"id": "hddqn", "title": "探索を数tick保持する", "layout": "policy", "frames": 300, "tracks": [{"asset": "hddqn-e", "start": 1540}], "subtitle": "行動保持型Double DQN。映像は凍結済みHDDQN-Eのgreedy評価。"},
+    {"id": "gamma", "title": "G995　割引率を変えた比較", "layout": "policy", "frames": 240, "tracks": [{"asset": "g995-d", "start": 1520}], "subtitle": "G995-D・90万遷移時点。"},
+    {"id": "per-best", "title": "PER-E　学習済み最高の中央値", "layout": "policy", "frames": 360, "tracks": [{"asset": "per-e", "start": 2640}], "subtitle": "70万遷移で選ばれたモデル。最終128コース中央値は853.5点。"},
+    {"id": "per-end", "title": "100万遷移での成績低下", "layout": "policy", "frames": 300, "tracks": [{"asset": "per-e-end", "start": "finish", "lead": 299}], "subtitle": "PER-E終了モデルの中央値は277.0点。開発曲線も保存点に対応する。"},
+    {"id": "per-data", "title": "バッファの中で起きたこと", "layout": "research", "graph": "per", "frames": 300, "subtitle": "高速帯の経験について、占有率、抽選率、補正後の寄与を記録した。"},
+    {"id": "per-limit", "title": "PER-D　5,238点の上限到達例", "layout": "policy", "frames": 180, "tracks": [{"asset": "per-d-limit", "start": "finish", "lead": 179}], "subtitle": "F001の最後の3秒。5,238点は18,000 tickの評価上限で止めた時点の点数。"},
+    {"id": "ga", "title": "固定構造GA　重みの進化", "layout": "ga", "frames": 240, "tracks": [{"asset": "ga-c", "start": 150}], "subtitle": "事前登録のGA-C・世代94。3出力は行動スコア。"},
+    {"id": "neat", "title": "NEAT　ネットワークの構造も進化", "layout": "split", "frames": 240, "tracks": [{"asset": "neat-before", "start": 175}, {"asset": "neat-after", "start": 35, "tail_hold": true}], "subtitle": "確認済みの親子を別画面で比較する。"},
+    {"id": "cnn-night", "title": "画像方策　夜の直前から", "layout": "cnn", "frames": 336, "tracks": [{"asset": "cnn-d", "start": "night", "lead": 160, "rate": "1/2"}], "subtitle": "CNN-Dは画面4枚から行動を決める。0.5倍速で自然な明暗切替を見る。"},
+    {"id": "cnn-stall", "title": "画像入力でも成績には幅がある", "layout": "split", "frames": 240, "tracks": [{"asset": "cnn-e-initial", "start": 70, "tail_hold": true}, {"asset": "cnn-e", "start": 70, "tail_hold": true}], "subtitle": "CNN-Eは学習の開始と終了のどちらも、この公開コースで41点。"},
+    {"id": "rule", "title": "比較基準　Rule v2", "layout": "policy", "frames": 240, "tracks": [{"asset": "rule-v2", "start": 8300}], "subtitle": "固定ルールの最終128コース中央値は3,283.5点。映像は公開検証セットの中央値付近。"},
+    {"id": "results", "title": "最終結果　選択と予算終了", "layout": "research", "frames": 252, "subtitle": "100万枠の独立系統中央値を集約。研究用の評価上限は18,000 tick。"},
+    {"id": "cost", "title": "スコアの先にある実測値", "layout": "research", "graph": "cost", "frames": 252, "subtitle": "生存時間、障害物回避、学習実時間、モデル規模を方式ごとに比較。"}
+  ]
+}
