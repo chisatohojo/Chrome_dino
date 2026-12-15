@@ -22,3 +22,5 @@ Chromium の通常デスクトップ版のルール調査に、Chromium Authors 
 - Phase 7は利用者のGoogle Chromeに内蔵されたゲームをローカルでキャプチャします。映像クレジットはGoogle Chrome内蔵Dinosaur GameとChromiumを出典として表示し、独立研究であることを明記します。GitHubには再生・検証コード、設定、数値の監査証跡を置きます。 [Chromiumの固定参照ライセンス](https://github.com/chromium/chromium/blob/0bd2dbe406066b94c9ab9b34fa19f00cfc4aea0c/LICENSE) · [Googleブランドガイド](https://partnermarketinghub.withgoogle.com/brands/google/overview/)
 - FFmpeg・FFprobeは利用者側の外部コマンドです。実測は既存のGyan FFmpeg 9.1 essentialsを読み取り専用で参照しました。このビルドは `--enable-gpl --enable-version3` とlibx264・NVENCを含みます。バイナリの配布条件は配布元とビルドのライセンスを参照します。 [FFmpegのライセンス](https://ffmpeg.org/legal.html) · [Windowsビルド配布元](https://www.gyan.dev/ffmpeg/builds/)
 - 字幕と図表はインストール済みのMeiryoとConsolasで描画します。試作の音声は自作の無音PCMです。フォント、音声、公式ゲームコード、スプライトの抽出ファイルは公開ツリーに含めません。
+
+Phase 8の本編はプロジェクト用に合成した電子音楽と効果音を使用します。番外編はPhase 7の無音版を引き継ぎます。動画とサムネイルの公式Chrome画面には出典と独立研究の表記を付けました。Chromeの製品ビルドで表示された素材について、一般公開・収益化の利用根拠は別途確認が必要です。Windowsのフォントは画像化した文字に使用します。 [Chrome追加利用規約](https://www.google.com/chrome/terms/) · [MicrosoftフォントFAQ](https://learn.microsoft.com/en-us/typography/fonts/font-faq)

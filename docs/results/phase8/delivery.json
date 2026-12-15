@@ -1,0 +1,115 @@
+{
+  "files": [
+    {
+      "bytes": 4269,
+      "file": "index.html",
+      "sha256": "d3ebeaa2b9d37e4cedd971169e4b629c840357db09542c0ebc098b2cd88e8dcc"
+    },
+    {
+      "bytes": 189400345,
+      "file": "renders/chrome-dino-ai-final.mp4",
+      "sha256": "1ef157a97f97015ef9d32ef3b90ffc6d7730d58d91d25f6841237081aa109541"
+    },
+    {
+      "bytes": 132920604,
+      "file": "renders/chrome-dino-ai-endurance.mp4",
+      "sha256": "e655bae5b040f34b8c65c96e956ae1193c83270d1c5a2e019a74f2616cb3913b"
+    },
+    {
+      "bytes": 130288137,
+      "file": "previews/chrome-dino-ai-final-720p.mp4",
+      "sha256": "1db63b689f644b392a4f33c55d51e20edc07f28651a27eea59722b7dd4f2ca30"
+    },
+    {
+      "bytes": 155411,
+      "file": "previews/E-endurance.png",
+      "sha256": "d2d4839f513d6df0ce7b61b3b2e1a499670d4b711b318de3dd86a2f1d55f1c64"
+    },
+    {
+      "bytes": 87925,
+      "file": "thumbnails/chrome-dino-ai.png",
+      "sha256": "436dbd00beaf85fe13fa33b81beb986cc95bbe004c7de2bcb78aaa2fde346299"
+    },
+    {
+      "bytes": 7467,
+      "file": "subtitles/ja.srt",
+      "sha256": "7febf314fe910fea78892569e9354e17fc64f05bf5eeddb313622b2f1e871e26"
+    },
+    {
+      "bytes": 397,
+      "file": "publishing/chapters.txt",
+      "sha256": "495a85bd789e23472a4c6c1bb89b9cb4e40250566e9ebce85b32b4847b39f85e"
+    },
+    {
+      "bytes": 2336,
+      "file": "publishing/credits-and-rights.md",
+      "sha256": "3b4a57a0f7d481104bdde863e7e5de42751ca58e6f29de70cb8c4f8cd0ede851"
+    },
+    {
+      "bytes": 1429,
+      "file": "publishing/description.txt",
+      "sha256": "407890e038bc07f40c883f447b9e05370a3d053952e1c23569bca825301cfa27"
+    },
+    {
+      "bytes": 434,
+      "file": "publishing/endurance-description.txt",
+      "sha256": "3a616a24aad314d3424a9de38c093ceb0e32b7ebcce3114ed1093210b6d8fedc"
+    },
+    {
+      "bytes": 306,
+      "file": "publishing/titles.txt",
+      "sha256": "6e7200df61843491c2a5ba569a8d93014febac017d5dab4324181cde5acc9d93"
+    },
+    {
+      "bytes": 1134,
+      "file": "timeline/chapters.json",
+      "sha256": "19a6aa3baea2a6d7778f76f314ccc708bb434ee9641fce78ee974146bdab22f5"
+    },
+    {
+      "bytes": 6945852,
+      "file": "timeline/chrome-dino-ai-final-720p.jsonl",
+      "sha256": "736c2a794f1f4033ae6bfb89f50240390fa9b63fdcbdad3deb1b647f581f9002"
+    },
+    {
+      "bytes": 6945852,
+      "file": "timeline/chrome-dino-ai-final.jsonl",
+      "sha256": "736c2a794f1f4033ae6bfb89f50240390fa9b63fdcbdad3deb1b647f581f9002"
+    },
+    {
+      "bytes": 3048782,
+      "file": "timeline/E-endurance.jsonl",
+      "sha256": "0d442aeda0ae5f457c703257c883b030fa8d9773b346c2ebeac0a334b6dcf02e"
+    },
+    {
+      "bytes": 58423,
+      "file": "audio/cues.json",
+      "sha256": "015180349594c8b1d5e2189894337d21d505fcdb647fd13275040ab3b97e53f6"
+    },
+    {
+      "bytes": 398,
+      "file": "audio/documentary.json",
+      "sha256": "19f016ed46344d6a99eb4c0900858c06e7eeb30e9d4557acf40df16fe5f0e478"
+    },
+    {
+      "bytes": 115200044,
+      "file": "audio/documentary.wav",
+      "sha256": "96acfaf386895c19b3aacc0031ceb3b92d63b5f4879664e977b55d3f8cba7ec9"
+    },
+    {
+      "bytes": 588,
+      "file": "verification/chrome-dino-ai-final-720p-image-quality.json",
+      "sha256": "875196b0512f479fe83aea1c36a42fba65d6cd11be0b16b7e97da8c4ed1d492a"
+    },
+    {
+      "bytes": 590,
+      "file": "verification/chrome-dino-ai-final-image-quality.json",
+      "sha256": "a9c4da2ff07c2529c6fbe4a91e1fd5ce670d9b74d0a2ef930c8f749d1fe8d9b7"
+    },
+    {
+      "bytes": 828,
+      "file": "verification/preview-review.json",
+      "sha256": "a73441583ca90500f7b7c67b781bf336a11f1c576fb1ce29fb6de83df69c6046"
+    }
+  ],
+  "format": "Phase 8 documentary"
+}

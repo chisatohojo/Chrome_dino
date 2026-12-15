@@ -31,3 +31,28 @@ Windowsの再生検査を個別に実施する場合は、`scripts/phase7_media_
 6. 予算・学習時間・ネットワーク規模と最終成績を併記し、Rule v2を既出ベースラインとして締める。
 
 最終ナレーション、音楽、公開用のクレジットと第三者素材の利用条件は本編制作時に確定する。最終評価の公開用表記はコースIDを使用する。
+
+## Phase 8 最終工程
+
+`configs/cinema/final.json` で9章52ショットの字幕・構成・ソースtickを定義する。字幕は一つの原稿から映像へ焼き込み、同じ出力フレーム境界をSRTの時刻に変換する。音楽と効果音はローカルの数式合成で生成し、ジャンプ・衝突・章切替・上限到達を出力フレームの先頭サンプルに配置する。試作Eは同一SHA-256で番外編に再利用する。
+
+```powershell
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:OMP_NUM_THREADS = "1"
+python scripts/phase8_audit.py before --checksums
+python scripts/phase8_assets.py
+python scripts/phase8_render.py preview
+python scripts/phase8_review.py
+```
+
+プレビュー受領証と `verification/preview-frames/` の静止画を使い、字幕と章構成、およびスマートフォン相当の縮小表示を確認する。レビュー結果の受領証 `verification/preview-review.json` にプレビューSHA-256と編集設定SHA-256を記録して本編を確定する。
+
+```powershell
+python scripts/phase8_render.py master
+python scripts/phase8_playback.py endurance
+python scripts/phase8_playback.py main
+python scripts/phase8_release.py
+python scripts/phase8_finish.py
+```
+
+WPFはPhase 7のPowerShellプローブを再利用する。Chromeは各章の境界・中央・終端付近をシークし、最初から末尾まで実時間で再生する。ローカル再生入口は `outputs/phase8/index.html`。公開文案とクレジットは `publishing/` に保存する。 [Phase 8実測報告](PHASE_8_REPORT.md)

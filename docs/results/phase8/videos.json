@@ -1,0 +1,2544 @@
+{
+  "chrome-dino-ai-endurance": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -70.0,
+      "range_lu": 0.0,
+      "true_peak_dbtp": "-inf"
+    },
+    "audio_rate": 48000,
+    "audio_samples": 14400000,
+    "av_end_difference_samples": 0,
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 17997000,
+    "dts_start": -2000,
+    "duration_s": 300.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg_versions": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "ffprobe_frames": 18000,
+    "fps": 60,
+    "frames": 18000,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 0,
+    "intentional_hold_or_repeat_frames": 0,
+    "map_sha256": "0d442aeda0ae5f457c703257c883b030fa8d9773b346c2ebeac0a334b6dcf02e",
+    "origin": "phase7/renders/E-endurance.mp4",
+    "pixel_format": "yuv420p",
+    "playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "continuous": {
+        "dropped": 0,
+        "end_position": 300,
+        "ended": true,
+        "events": {
+          "ended": 1,
+          "playing": 1
+        },
+        "frameGap": 0.033334000000024844,
+        "frames": 17996,
+        "last": 299.983333,
+        "reports": 15766,
+        "start": 910.8000000119209,
+        "wallSeconds": 300.042
+      },
+      "opened": {
+        "clips": [
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.166667,
+            11
+          ]
+        ],
+        "duration": 300,
+        "height": 1080,
+        "width": 1920
+      },
+      "player_check_rev": 2,
+      "seeks": [
+        {
+          "requested": 51.00000000000001,
+          "samples": [
+            [
+              51.033333,
+              14
+            ],
+            [
+              51.05,
+              15
+            ],
+            [
+              51.066667,
+              16
+            ]
+          ]
+        },
+        {
+          "requested": 153,
+          "samples": [
+            [
+              153.016667,
+              18
+            ],
+            [
+              153.05,
+              20
+            ],
+            [
+              153.083333,
+              22
+            ]
+          ]
+        },
+        {
+          "requested": 249,
+          "samples": [
+            [
+              249.033333,
+              25
+            ],
+            [
+              249.05,
+              26
+            ],
+            [
+              249.083333,
+              28
+            ]
+          ]
+        },
+        {
+          "requested": 299.5,
+          "samples": [
+            [
+              299.516667,
+              30
+            ],
+            [
+              299.533333,
+              31
+            ],
+            [
+              299.55,
+              32
+            ]
+          ]
+        }
+      ],
+      "sha256": "e655bae5b040f34b8c65c96e956ae1193c83270d1c5a2e019a74f2616cb3913b",
+      "windows_standard": {
+        "available": true,
+        "duration": 300,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 60.2068121,
+            "target": 60
+          },
+          {
+            "played": 150.2051247,
+            "target": 150
+          },
+          {
+            "played": 240.1791456,
+            "target": 240
+          }
+        ],
+        "validated": true
+      }
+    },
+    "profile": "High",
+    "pts_final": 17999000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "721f824a87d591b58b475df907e3c0f84c830d21fb039a0731f19a25dcf46928",
+    "render_seconds": 391.51168419999885,
+    "resource_samples": 385,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 913.08203125,
+        "median": 906.2734375,
+        "min": 898.83203125
+      },
+      "system_available_mib": {
+        "max": 2766.56640625,
+        "median": 2363.15234375,
+        "min": 1719.63671875
+      },
+      "system_cpu_pct": {
+        "max": 51.1,
+        "median": 11.6,
+        "min": 7.3
+      }
+    },
+    "run": {
+      "action_sha256": "8992903047585f2d3c6d1267ab80205c4310cd81bd4064856fd679c261f4813a",
+      "course": "F001",
+      "frames": 18001,
+      "model_sha256": "e6004d7780fbc18f9da369fea6e5d8bed5ae3d25ee012de7572afc69e77a8ef9",
+      "reason": "step_limit",
+      "record": "end",
+      "reward": 569.5074990001086,
+      "score": 5238,
+      "tick": 18000,
+      "trajectory_sha256": "16d71ec41265dfac6568b2bca0d639ac46953300561c86a332e19c2c4eb99e42"
+    },
+    "scenes": [
+      {
+        "frames": 18000,
+        "id": "entire-run",
+        "sources": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 1,
+            "tail_hold": false
+          }
+        ]
+      }
+    ],
+    "sha256": "e655bae5b040f34b8c65c96e956ae1193c83270d1c5a2e019a74f2616cb3913b",
+    "size_bytes": 132920604,
+    "source_config": "configs/cinema/E-endurance.json",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 94.03113759998814,
+    "verified_reuse": true,
+    "video_codec": "h264",
+    "width": 1920
+  },
+  "chrome-dino-ai-final": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "chapter_boundaries": [
+        {
+          "change_rms_db": 5.25,
+          "frame": 1200
+        },
+        {
+          "change_rms_db": 5.22,
+          "frame": 3600
+        },
+        {
+          "change_rms_db": 4.39,
+          "frame": 9000
+        },
+        {
+          "change_rms_db": 4.24,
+          "frame": 16200
+        },
+        {
+          "change_rms_db": 4.78,
+          "frame": 20400
+        },
+        {
+          "change_rms_db": 0.46,
+          "frame": 26400
+        },
+        {
+          "change_rms_db": 5.22,
+          "frame": 30600
+        },
+        {
+          "change_rms_db": 5.19,
+          "frame": 34800
+        }
+      ],
+      "integrated_lufs": -30.2,
+      "range_lu": 1.5,
+      "true_peak_dbtp": -13.4
+    },
+    "audio_rate": 48000,
+    "audio_samples": 28800000,
+    "av_end_difference_samples": 0,
+    "chapters": [
+      {
+        "end": 1200,
+        "frame": 0,
+        "id": "opening",
+        "title": "Opening / 最初の衝突"
+      },
+      {
+        "end": 3600,
+        "frame": 1200,
+        "id": "controls",
+        "title": "How AI plays / AIの判断"
+      },
+      {
+        "end": 9000,
+        "frame": 3600,
+        "id": "dqn",
+        "title": "Learning to jump / ジャンプを学ぶ"
+      },
+      {
+        "end": 16200,
+        "frame": 9000,
+        "id": "improving",
+        "title": "Improving learning / 学習方法の改良"
+      },
+      {
+        "end": 20400,
+        "frame": 16200,
+        "id": "evolution",
+        "title": "Evolution / 重みと構造の進化"
+      },
+      {
+        "end": 26400,
+        "frame": 20400,
+        "id": "pixels",
+        "title": "Learning from pixels / ゲーム画面から学ぶ"
+      },
+      {
+        "end": 30600,
+        "frame": 26400,
+        "id": "comparison",
+        "title": "Final comparison / 最終128コース"
+      },
+      {
+        "end": 34800,
+        "frame": 30600,
+        "id": "endurance",
+        "title": "Endurance / 300秒の上限へ"
+      },
+      {
+        "end": 36000,
+        "frame": 34800,
+        "id": "ending",
+        "title": "Ending / 研究成果とクレジット"
+      }
+    ],
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "config_sha256": "1bcca25102df9e21886249df499aa68881d53d00cdf31f8c6bfc36414f1462b4",
+    "dts_final": 35997000,
+    "dts_start": -2000,
+    "duration_s": 600.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "ffprobe_frames": 36000,
+    "fps": 60,
+    "frames": 36000,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 7528,
+    "image_quality": [
+      {
+        "frame": 630,
+        "rgb_psnr_db": 39.92,
+        "shot": "cold-fast"
+      },
+      {
+        "frame": 6510,
+        "rgb_psnr_db": 39.59,
+        "shot": "dqn-alternate"
+      },
+      {
+        "frame": 18780,
+        "rgb_psnr_db": 38.07,
+        "shot": "neat-mutation"
+      },
+      {
+        "frame": 22260,
+        "rgb_psnr_db": 40.61,
+        "shot": "cnn-success"
+      },
+      {
+        "frame": 33420,
+        "rgb_psnr_db": 39.87,
+        "shot": "endurance-finish"
+      }
+    ],
+    "intentional_hold_or_repeat_frames": 13365,
+    "map_sha256": "736c2a794f1f4033ae6bfb89f50240390fa9b63fdcbdad3deb1b647f581f9002",
+    "pixel_format": "yuv420p",
+    "playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "continuous": {
+        "dropped": 0,
+        "end_position": 600,
+        "ended": true,
+        "events": {
+          "ended": 1,
+          "playing": 1
+        },
+        "frameGap": 0.03333400000008169,
+        "frames": 35996,
+        "last": 599.983333,
+        "reports": 31749,
+        "start": 1472.2999999523163,
+        "wallSeconds": 600.044
+      },
+      "opened": {
+        "clips": [
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.15,
+            10
+          ]
+        ],
+        "duration": 600,
+        "height": 1080,
+        "width": 1920
+      },
+      "seeks": [
+        {
+          "requested": 20,
+          "samples": [
+            [
+              20.033333,
+              13
+            ],
+            [
+              20.05,
+              14
+            ],
+            [
+              20.066667,
+              15
+            ]
+          ]
+        },
+        {
+          "requested": 60,
+          "samples": [
+            [
+              60.033333,
+              18
+            ],
+            [
+              60.05,
+              19
+            ],
+            [
+              60.083333,
+              21
+            ]
+          ]
+        },
+        {
+          "requested": 150,
+          "samples": [
+            [
+              150.033333,
+              24
+            ],
+            [
+              150.05,
+              25
+            ],
+            [
+              150.066667,
+              26
+            ]
+          ]
+        },
+        {
+          "requested": 270,
+          "samples": [
+            [
+              270.016667,
+              28
+            ],
+            [
+              270.05,
+              30
+            ],
+            [
+              270.066667,
+              31
+            ]
+          ]
+        },
+        {
+          "requested": 300,
+          "samples": [
+            [
+              300.033333,
+              34
+            ],
+            [
+              300.05,
+              35
+            ],
+            [
+              300.066667,
+              36
+            ]
+          ]
+        },
+        {
+          "requested": 340,
+          "samples": [
+            [
+              340.016667,
+              38
+            ],
+            [
+              340.05,
+              40
+            ],
+            [
+              340.066667,
+              41
+            ]
+          ]
+        },
+        {
+          "requested": 440,
+          "samples": [
+            [
+              440.033333,
+              44
+            ],
+            [
+              440.05,
+              45
+            ],
+            [
+              440.066667,
+              46
+            ]
+          ]
+        },
+        {
+          "requested": 510,
+          "samples": [
+            [
+              510.033333,
+              49
+            ],
+            [
+              510.05,
+              50
+            ],
+            [
+              510.066667,
+              51
+            ]
+          ]
+        },
+        {
+          "requested": 580,
+          "samples": [
+            [
+              580.033333,
+              54
+            ],
+            [
+              580.05,
+              55
+            ],
+            [
+              580.066667,
+              56
+            ]
+          ]
+        },
+        {
+          "requested": 599.5,
+          "samples": [
+            [
+              599.533333,
+              59
+            ],
+            [
+              599.55,
+              60
+            ],
+            [
+              599.566667,
+              61
+            ]
+          ]
+        }
+      ],
+      "sha256": "1ef157a97f97015ef9d32ef3b90ffc6d7730d58d91d25f6841237081aa109541",
+      "windows_standard": {
+        "available": true,
+        "duration": 600,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 120.2102705,
+            "target": 120
+          },
+          {
+            "played": 300,
+            "target": 300
+          },
+          {
+            "played": 480.1520414,
+            "target": 480
+          }
+        ],
+        "validated": true
+      }
+    },
+    "profile": "High",
+    "pts_final": 35999000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "3c3f6e3557add248aa6f57ca5b6a15be4737fecf2503fa8cfd64e1abf844e711",
+    "render_seconds": 477.0012468000059,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 938.42578125,
+        "median": 873.92578125,
+        "min": 773.51171875
+      },
+      "system_available_mib": {
+        "max": 4016.734375,
+        "median": 3653.39453125,
+        "min": 2134.1171875
+      },
+      "system_cpu_pct": {
+        "max": 52.9,
+        "median": 10.5,
+        "min": 5.5
+      }
+    },
+    "sha256": "1ef157a97f97015ef9d32ef3b90ffc6d7730d58d91d25f6841237081aa109541",
+    "shots": [
+      {
+        "chapter": "opening",
+        "cut": false,
+        "end": 360,
+        "fade_frames": 0,
+        "frame": 0,
+        "id": "cold-start",
+        "tracks": [
+          {
+            "asset": "dqn-initial",
+            "end": 270,
+            "rate": "1/2",
+            "start": 96,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "opening",
+        "cut": true,
+        "end": 900,
+        "fade_frames": 0,
+        "frame": 360,
+        "id": "cold-fast",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 11880,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "opening",
+        "cut": false,
+        "end": 1200,
+        "fade_frames": 18,
+        "frame": 900,
+        "id": "film-title",
+        "tracks": []
+      },
+      {
+        "chapter": "controls",
+        "cut": false,
+        "end": 1800,
+        "fade_frames": 0,
+        "frame": 1200,
+        "id": "observations",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 167,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "controls",
+        "cut": false,
+        "end": 2400,
+        "fade_frames": 0,
+        "frame": 1800,
+        "id": "decision-map",
+        "tracks": []
+      },
+      {
+        "chapter": "controls",
+        "cut": false,
+        "end": 3000,
+        "fade_frames": 0,
+        "frame": 2400,
+        "id": "choose",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 1100,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "controls",
+        "cut": false,
+        "end": 3600,
+        "fade_frames": 0,
+        "frame": 3000,
+        "id": "reward",
+        "tracks": []
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 4140,
+        "fade_frames": 0,
+        "frame": 3600,
+        "id": "dqn-zero",
+        "tracks": [
+          {
+            "asset": "dqn-initial",
+            "end": 270,
+            "rate": "1/2",
+            "start": 0,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 4620,
+        "fade_frames": 0,
+        "frame": 4140,
+        "id": "dqn-ten",
+        "tracks": [
+          {
+            "asset": "dqn-10k",
+            "end": 270,
+            "rate": "1/2",
+            "start": 28,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 5280,
+        "fade_frames": 0,
+        "frame": 4620,
+        "id": "dqn-twentyfive",
+        "tracks": [
+          {
+            "asset": "dqn-25k",
+            "end": 390,
+            "rate": "1/2",
+            "start": 48,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 6060,
+        "fade_frames": 0,
+        "frame": 5280,
+        "id": "dqn-first-bird",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 280,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 6960,
+        "fade_frames": 0,
+        "frame": 6060,
+        "id": "dqn-alternate",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 1810,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 7740,
+        "fade_frames": 0,
+        "frame": 6960,
+        "id": "dqn-fifty",
+        "tracks": [
+          {
+            "asset": "dqn-mid",
+            "end": 1104,
+            "rate": "1",
+            "start": 270,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 8400,
+        "fade_frames": 0,
+        "frame": 7740,
+        "id": "dqn-drop",
+        "tracks": [
+          {
+            "asset": "dqn-end",
+            "end": 337,
+            "rate": "1/2",
+            "start": 7,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 9000,
+        "fade_frames": 0,
+        "frame": 8400,
+        "id": "dqn-side",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1/2",
+            "start": 43,
+            "tail_hold": false
+          },
+          {
+            "asset": "dqn-end",
+            "end": 337,
+            "rate": "1/2",
+            "start": 43,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 9840,
+        "fade_frames": 0,
+        "frame": 9000,
+        "id": "double",
+        "tracks": [
+          {
+            "asset": "ddqn-c",
+            "end": 3108,
+            "rate": "1",
+            "start": 1550,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 10680,
+        "fade_frames": 0,
+        "frame": 9840,
+        "id": "hold-actual",
+        "tracks": [
+          {
+            "asset": "hddqn-hold",
+            "end": 718,
+            "rate": "3/4",
+            "start": 68,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 11280,
+        "fade_frames": 0,
+        "frame": 10680,
+        "id": "hold-stats",
+        "tracks": []
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 12000,
+        "fade_frames": 0,
+        "frame": 11280,
+        "id": "gamma",
+        "tracks": [
+          {
+            "asset": "g995-d",
+            "end": 3326,
+            "rate": "1",
+            "start": 1790,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 12840,
+        "fade_frames": 0,
+        "frame": 12000,
+        "id": "per-mid",
+        "tracks": [
+          {
+            "asset": "per-e-mid",
+            "end": 2579,
+            "rate": "1",
+            "start": 1540,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 13560,
+        "fade_frames": 0,
+        "frame": 12840,
+        "id": "per-focus",
+        "tracks": []
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 14280,
+        "fade_frames": 0,
+        "frame": 13560,
+        "id": "per-selected",
+        "tracks": [
+          {
+            "asset": "per-e",
+            "end": 4001,
+            "rate": "1",
+            "start": 2600,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 14940,
+        "fade_frames": 0,
+        "frame": 14280,
+        "id": "per-late",
+        "tracks": [
+          {
+            "asset": "per-e-late",
+            "end": 1066,
+            "rate": "1",
+            "start": 426,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 15600,
+        "fade_frames": 0,
+        "frame": 14940,
+        "id": "per-end",
+        "tracks": [
+          {
+            "asset": "per-e-end",
+            "end": 4038,
+            "rate": "1",
+            "start": 1850,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 16200,
+        "fade_frames": 0,
+        "frame": 15600,
+        "id": "per-f",
+        "tracks": [
+          {
+            "asset": "per-f",
+            "end": 4003,
+            "rate": "1",
+            "start": 2520,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 16860,
+        "fade_frames": 0,
+        "frame": 16200,
+        "id": "ga-start",
+        "tracks": [
+          {
+            "asset": "ga-first",
+            "end": 270,
+            "rate": "1/2",
+            "start": 5,
+            "tail_hold": true
+          },
+          {
+            "asset": "ga-peer",
+            "end": 390,
+            "rate": "1/2",
+            "start": 5,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 17700,
+        "fade_frames": 0,
+        "frame": 16860,
+        "id": "ga-generation",
+        "tracks": [
+          {
+            "asset": "ga-c",
+            "end": 391,
+            "rate": "9/20",
+            "start": 5,
+            "tail_hold": false
+          },
+          {
+            "asset": "ga-peer-late",
+            "end": 390,
+            "rate": "9/20",
+            "start": 5,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 18420,
+        "fade_frames": 0,
+        "frame": 17700,
+        "id": "ga-policy",
+        "tracks": [
+          {
+            "asset": "ga-c",
+            "end": 391,
+            "rate": "1/2",
+            "start": 28,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 19140,
+        "fade_frames": 0,
+        "frame": 18420,
+        "id": "neat-mutation",
+        "tracks": [
+          {
+            "asset": "neat-before",
+            "end": 514,
+            "rate": "7/20",
+            "start": 21,
+            "tail_hold": false
+          },
+          {
+            "asset": "neat-after",
+            "end": 269,
+            "rate": "7/20",
+            "start": 14,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 19740,
+        "fade_frames": 0,
+        "frame": 19140,
+        "id": "neat-species",
+        "tracks": [
+          {
+            "asset": "neat-species",
+            "end": 269,
+            "rate": "3/8",
+            "start": 38,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 20400,
+        "fade_frames": 0,
+        "frame": 19740,
+        "id": "neat-chosen",
+        "tracks": [
+          {
+            "asset": "neat-c",
+            "end": 443,
+            "rate": "3/5",
+            "start": 42,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 20940,
+        "fade_frames": 0,
+        "frame": 20400,
+        "id": "cnn-zero",
+        "tracks": [
+          {
+            "asset": "cnn-d-initial",
+            "end": 270,
+            "rate": "3/7",
+            "start": 34,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 21780,
+        "fade_frames": 0,
+        "frame": 20940,
+        "id": "cnn-mid",
+        "tracks": [
+          {
+            "asset": "cnn-d-mid",
+            "end": 2159,
+            "rate": "1",
+            "start": 615,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 22740,
+        "fade_frames": 0,
+        "frame": 21780,
+        "id": "cnn-success",
+        "tracks": [
+          {
+            "asset": "cnn-d",
+            "end": 3599,
+            "rate": "1",
+            "start": 2010,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 23460,
+        "fade_frames": 0,
+        "frame": 22740,
+        "id": "cnn-twilight",
+        "tracks": [
+          {
+            "asset": "cnn-d",
+            "end": 3599,
+            "rate": "1/3",
+            "start": 3363,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 24240,
+        "fade_frames": 0,
+        "frame": 23460,
+        "id": "cnn-e-both",
+        "tracks": [
+          {
+            "asset": "cnn-e-initial",
+            "end": 270,
+            "rate": "3/10",
+            "start": 32,
+            "tail_hold": false
+          },
+          {
+            "asset": "cnn-e",
+            "end": 270,
+            "rate": "3/10",
+            "start": 32,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 24900,
+        "fade_frames": 0,
+        "frame": 24240,
+        "id": "cnn-f-selected",
+        "tracks": [
+          {
+            "asset": "cnn-f",
+            "end": 1031,
+            "rate": "1",
+            "start": 310,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 25680,
+        "fade_frames": 0,
+        "frame": 24900,
+        "id": "cnn-f-later",
+        "tracks": [
+          {
+            "asset": "cnn-f-late",
+            "end": 1755,
+            "rate": "1",
+            "start": 941,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 26400,
+        "fade_frames": 0,
+        "frame": 25680,
+        "id": "cnn-f-delta",
+        "tracks": [
+          {
+            "asset": "cnn-f-late",
+            "end": 1755,
+            "rate": "1",
+            "start": 1055,
+            "tail_hold": true
+          },
+          {
+            "asset": "cnn-f-end",
+            "end": 1031,
+            "rate": "1",
+            "start": 331,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 27120,
+        "fade_frames": 0,
+        "frame": 26400,
+        "id": "eval-design",
+        "tracks": []
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 27960,
+        "fade_frames": 0,
+        "frame": 27120,
+        "id": "eval-methods",
+        "tracks": []
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 28680,
+        "fade_frames": 0,
+        "frame": 27960,
+        "id": "eval-per",
+        "tracks": []
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 29340,
+        "fade_frames": 0,
+        "frame": 28680,
+        "id": "eval-cost",
+        "tracks": []
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 30120,
+        "fade_frames": 0,
+        "frame": 29340,
+        "id": "eval-rule",
+        "tracks": [
+          {
+            "asset": "rule-v2",
+            "end": 12599,
+            "rate": "1",
+            "start": 8500,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 30600,
+        "fade_frames": 0,
+        "frame": 30120,
+        "id": "eval-scale",
+        "tracks": []
+      },
+      {
+        "chapter": "endurance",
+        "cut": false,
+        "end": 31380,
+        "fade_frames": 0,
+        "frame": 30600,
+        "id": "endurance-build",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 5700,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "endurance",
+        "cut": true,
+        "end": 32280,
+        "fade_frames": 0,
+        "frame": 31380,
+        "id": "endurance-birds",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 8900,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "endurance",
+        "cut": true,
+        "end": 33000,
+        "fade_frames": 0,
+        "frame": 32280,
+        "id": "endurance-streak",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 14540,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "endurance",
+        "cut": true,
+        "end": 33840,
+        "fade_frames": 0,
+        "frame": 33000,
+        "id": "endurance-finish",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 17161,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "endurance",
+        "cut": false,
+        "end": 34800,
+        "fade_frames": 0,
+        "frame": 33840,
+        "id": "endurance-outcome",
+        "tracks": []
+      },
+      {
+        "chapter": "ending",
+        "cut": false,
+        "end": 35280,
+        "fade_frames": 0,
+        "frame": 34800,
+        "id": "ending-replay",
+        "tracks": [
+          {
+            "asset": "per-e",
+            "end": 4001,
+            "rate": "1",
+            "start": 3240,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "ending",
+        "cut": false,
+        "end": 36000,
+        "fade_frames": 24,
+        "frame": 35280,
+        "id": "credits",
+        "tracks": []
+      }
+    ],
+    "size_bytes": 189400345,
+    "source_audio": {
+      "events": {
+        "chapter": 9,
+        "collision": 5,
+        "jump": 432,
+        "limit": 1
+      },
+      "samples_per_channel": 28800000,
+      "source_peak_dbfs": -13.355368656453248,
+      "source_rms_dbfs": -31.936880232076636,
+      "timeline_sha256": "1bcca25102df9e21886249df499aa68881d53d00cdf31f8c6bfc36414f1462b4",
+      "wav_sha256": "96acfaf386895c19b3aacc0031ceb3b92d63b5f4879664e977b55d3f8cba7ec9"
+    },
+    "subtitle_sha256": "7febf314fe910fea78892569e9354e17fc64f05bf5eeddb313622b2f1e871e26",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 174.12021079997066,
+    "video_codec": "h264",
+    "width": 1920
+  },
+  "chrome-dino-ai-final-720p": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -30.2,
+      "range_lu": 1.5,
+      "true_peak_dbtp": -13.4
+    },
+    "audio_rate": 48000,
+    "audio_samples": 28800000,
+    "av_end_difference_samples": 0,
+    "chapters": [
+      {
+        "end": 1200,
+        "frame": 0,
+        "id": "opening",
+        "title": "Opening / 最初の衝突"
+      },
+      {
+        "end": 3600,
+        "frame": 1200,
+        "id": "controls",
+        "title": "How AI plays / AIの判断"
+      },
+      {
+        "end": 9000,
+        "frame": 3600,
+        "id": "dqn",
+        "title": "Learning to jump / ジャンプを学ぶ"
+      },
+      {
+        "end": 16200,
+        "frame": 9000,
+        "id": "improving",
+        "title": "Improving learning / 学習方法の改良"
+      },
+      {
+        "end": 20400,
+        "frame": 16200,
+        "id": "evolution",
+        "title": "Evolution / 重みと構造の進化"
+      },
+      {
+        "end": 26400,
+        "frame": 20400,
+        "id": "pixels",
+        "title": "Learning from pixels / ゲーム画面から学ぶ"
+      },
+      {
+        "end": 30600,
+        "frame": 26400,
+        "id": "comparison",
+        "title": "Final comparison / 最終128コース"
+      },
+      {
+        "end": 34800,
+        "frame": 30600,
+        "id": "endurance",
+        "title": "Endurance / 300秒の上限へ"
+      },
+      {
+        "end": 36000,
+        "frame": 34800,
+        "id": "ending",
+        "title": "Ending / 研究成果とクレジット"
+      }
+    ],
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "config_sha256": "1bcca25102df9e21886249df499aa68881d53d00cdf31f8c6bfc36414f1462b4",
+    "dts_final": 35997000,
+    "dts_start": -2000,
+    "duration_s": 600.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "ffprobe_frames": 36000,
+    "fps": 60,
+    "frames": 36000,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 720,
+    "identical_decoded_neighbors": 7328,
+    "image_quality": [
+      {
+        "frame": 630,
+        "rgb_psnr_db": 40.5,
+        "shot": "cold-fast"
+      },
+      {
+        "frame": 6510,
+        "rgb_psnr_db": 40.33,
+        "shot": "dqn-alternate"
+      },
+      {
+        "frame": 18780,
+        "rgb_psnr_db": 39.42,
+        "shot": "neat-mutation"
+      },
+      {
+        "frame": 22260,
+        "rgb_psnr_db": 41.2,
+        "shot": "cnn-success"
+      },
+      {
+        "frame": 33420,
+        "rgb_psnr_db": 40.43,
+        "shot": "endurance-finish"
+      }
+    ],
+    "intentional_hold_or_repeat_frames": 13365,
+    "map_sha256": "736c2a794f1f4033ae6bfb89f50240390fa9b63fdcbdad3deb1b647f581f9002",
+    "pixel_format": "yuv420p",
+    "profile": "High",
+    "pts_final": 35999000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "e88724fa1ca9b8c1d034ec43a2cdec1a763b0454e42a0e238b6bffd7c1adf79d",
+    "render_seconds": 606.7377523000468,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 876.87109375,
+        "median": 794.0390625,
+        "min": 707.015625
+      },
+      "system_available_mib": {
+        "max": 3649.90234375,
+        "median": 3507.76953125,
+        "min": 2898.30859375
+      },
+      "system_cpu_pct": {
+        "max": 27.3,
+        "median": 7.5,
+        "min": 5.3
+      }
+    },
+    "sha256": "1db63b689f644b392a4f33c55d51e20edc07f28651a27eea59722b7dd4f2ca30",
+    "shots": [
+      {
+        "chapter": "opening",
+        "cut": false,
+        "end": 360,
+        "fade_frames": 0,
+        "frame": 0,
+        "id": "cold-start",
+        "tracks": [
+          {
+            "asset": "dqn-initial",
+            "end": 270,
+            "rate": "1/2",
+            "start": 96,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "opening",
+        "cut": true,
+        "end": 900,
+        "fade_frames": 0,
+        "frame": 360,
+        "id": "cold-fast",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 11880,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "opening",
+        "cut": false,
+        "end": 1200,
+        "fade_frames": 18,
+        "frame": 900,
+        "id": "film-title",
+        "tracks": []
+      },
+      {
+        "chapter": "controls",
+        "cut": false,
+        "end": 1800,
+        "fade_frames": 0,
+        "frame": 1200,
+        "id": "observations",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 167,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "controls",
+        "cut": false,
+        "end": 2400,
+        "fade_frames": 0,
+        "frame": 1800,
+        "id": "decision-map",
+        "tracks": []
+      },
+      {
+        "chapter": "controls",
+        "cut": false,
+        "end": 3000,
+        "fade_frames": 0,
+        "frame": 2400,
+        "id": "choose",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 1100,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "controls",
+        "cut": false,
+        "end": 3600,
+        "fade_frames": 0,
+        "frame": 3000,
+        "id": "reward",
+        "tracks": []
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 4140,
+        "fade_frames": 0,
+        "frame": 3600,
+        "id": "dqn-zero",
+        "tracks": [
+          {
+            "asset": "dqn-initial",
+            "end": 270,
+            "rate": "1/2",
+            "start": 0,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 4620,
+        "fade_frames": 0,
+        "frame": 4140,
+        "id": "dqn-ten",
+        "tracks": [
+          {
+            "asset": "dqn-10k",
+            "end": 270,
+            "rate": "1/2",
+            "start": 28,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 5280,
+        "fade_frames": 0,
+        "frame": 4620,
+        "id": "dqn-twentyfive",
+        "tracks": [
+          {
+            "asset": "dqn-25k",
+            "end": 390,
+            "rate": "1/2",
+            "start": 48,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 6060,
+        "fade_frames": 0,
+        "frame": 5280,
+        "id": "dqn-first-bird",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 280,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 6960,
+        "fade_frames": 0,
+        "frame": 6060,
+        "id": "dqn-alternate",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1",
+            "start": 1810,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 7740,
+        "fade_frames": 0,
+        "frame": 6960,
+        "id": "dqn-fifty",
+        "tracks": [
+          {
+            "asset": "dqn-mid",
+            "end": 1104,
+            "rate": "1",
+            "start": 270,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 8400,
+        "fade_frames": 0,
+        "frame": 7740,
+        "id": "dqn-drop",
+        "tracks": [
+          {
+            "asset": "dqn-end",
+            "end": 337,
+            "rate": "1/2",
+            "start": 7,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "dqn",
+        "cut": false,
+        "end": 9000,
+        "fade_frames": 0,
+        "frame": 8400,
+        "id": "dqn-side",
+        "tracks": [
+          {
+            "asset": "dqn-c",
+            "end": 3373,
+            "rate": "1/2",
+            "start": 43,
+            "tail_hold": false
+          },
+          {
+            "asset": "dqn-end",
+            "end": 337,
+            "rate": "1/2",
+            "start": 43,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 9840,
+        "fade_frames": 0,
+        "frame": 9000,
+        "id": "double",
+        "tracks": [
+          {
+            "asset": "ddqn-c",
+            "end": 3108,
+            "rate": "1",
+            "start": 1550,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 10680,
+        "fade_frames": 0,
+        "frame": 9840,
+        "id": "hold-actual",
+        "tracks": [
+          {
+            "asset": "hddqn-hold",
+            "end": 718,
+            "rate": "3/4",
+            "start": 68,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 11280,
+        "fade_frames": 0,
+        "frame": 10680,
+        "id": "hold-stats",
+        "tracks": []
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 12000,
+        "fade_frames": 0,
+        "frame": 11280,
+        "id": "gamma",
+        "tracks": [
+          {
+            "asset": "g995-d",
+            "end": 3326,
+            "rate": "1",
+            "start": 1790,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 12840,
+        "fade_frames": 0,
+        "frame": 12000,
+        "id": "per-mid",
+        "tracks": [
+          {
+            "asset": "per-e-mid",
+            "end": 2579,
+            "rate": "1",
+            "start": 1540,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 13560,
+        "fade_frames": 0,
+        "frame": 12840,
+        "id": "per-focus",
+        "tracks": []
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 14280,
+        "fade_frames": 0,
+        "frame": 13560,
+        "id": "per-selected",
+        "tracks": [
+          {
+            "asset": "per-e",
+            "end": 4001,
+            "rate": "1",
+            "start": 2600,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 14940,
+        "fade_frames": 0,
+        "frame": 14280,
+        "id": "per-late",
+        "tracks": [
+          {
+            "asset": "per-e-late",
+            "end": 1066,
+            "rate": "1",
+            "start": 426,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 15600,
+        "fade_frames": 0,
+        "frame": 14940,
+        "id": "per-end",
+        "tracks": [
+          {
+            "asset": "per-e-end",
+            "end": 4038,
+            "rate": "1",
+            "start": 1850,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "improving",
+        "cut": false,
+        "end": 16200,
+        "fade_frames": 0,
+        "frame": 15600,
+        "id": "per-f",
+        "tracks": [
+          {
+            "asset": "per-f",
+            "end": 4003,
+            "rate": "1",
+            "start": 2520,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 16860,
+        "fade_frames": 0,
+        "frame": 16200,
+        "id": "ga-start",
+        "tracks": [
+          {
+            "asset": "ga-first",
+            "end": 270,
+            "rate": "1/2",
+            "start": 5,
+            "tail_hold": true
+          },
+          {
+            "asset": "ga-peer",
+            "end": 390,
+            "rate": "1/2",
+            "start": 5,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 17700,
+        "fade_frames": 0,
+        "frame": 16860,
+        "id": "ga-generation",
+        "tracks": [
+          {
+            "asset": "ga-c",
+            "end": 391,
+            "rate": "9/20",
+            "start": 5,
+            "tail_hold": false
+          },
+          {
+            "asset": "ga-peer-late",
+            "end": 390,
+            "rate": "9/20",
+            "start": 5,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 18420,
+        "fade_frames": 0,
+        "frame": 17700,
+        "id": "ga-policy",
+        "tracks": [
+          {
+            "asset": "ga-c",
+            "end": 391,
+            "rate": "1/2",
+            "start": 28,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 19140,
+        "fade_frames": 0,
+        "frame": 18420,
+        "id": "neat-mutation",
+        "tracks": [
+          {
+            "asset": "neat-before",
+            "end": 514,
+            "rate": "7/20",
+            "start": 21,
+            "tail_hold": false
+          },
+          {
+            "asset": "neat-after",
+            "end": 269,
+            "rate": "7/20",
+            "start": 14,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 19740,
+        "fade_frames": 0,
+        "frame": 19140,
+        "id": "neat-species",
+        "tracks": [
+          {
+            "asset": "neat-species",
+            "end": 269,
+            "rate": "3/8",
+            "start": 38,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "evolution",
+        "cut": false,
+        "end": 20400,
+        "fade_frames": 0,
+        "frame": 19740,
+        "id": "neat-chosen",
+        "tracks": [
+          {
+            "asset": "neat-c",
+            "end": 443,
+            "rate": "3/5",
+            "start": 42,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 20940,
+        "fade_frames": 0,
+        "frame": 20400,
+        "id": "cnn-zero",
+        "tracks": [
+          {
+            "asset": "cnn-d-initial",
+            "end": 270,
+            "rate": "3/7",
+            "start": 34,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 21780,
+        "fade_frames": 0,
+        "frame": 20940,
+        "id": "cnn-mid",
+        "tracks": [
+          {
+            "asset": "cnn-d-mid",
+            "end": 2159,
+            "rate": "1",
+            "start": 615,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 22740,
+        "fade_frames": 0,
+        "frame": 21780,
+        "id": "cnn-success",
+        "tracks": [
+          {
+            "asset": "cnn-d",
+            "end": 3599,
+            "rate": "1",
+            "start": 2010,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 23460,
+        "fade_frames": 0,
+        "frame": 22740,
+        "id": "cnn-twilight",
+        "tracks": [
+          {
+            "asset": "cnn-d",
+            "end": 3599,
+            "rate": "1/3",
+            "start": 3363,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 24240,
+        "fade_frames": 0,
+        "frame": 23460,
+        "id": "cnn-e-both",
+        "tracks": [
+          {
+            "asset": "cnn-e-initial",
+            "end": 270,
+            "rate": "3/10",
+            "start": 32,
+            "tail_hold": false
+          },
+          {
+            "asset": "cnn-e",
+            "end": 270,
+            "rate": "3/10",
+            "start": 32,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 24900,
+        "fade_frames": 0,
+        "frame": 24240,
+        "id": "cnn-f-selected",
+        "tracks": [
+          {
+            "asset": "cnn-f",
+            "end": 1031,
+            "rate": "1",
+            "start": 310,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 25680,
+        "fade_frames": 0,
+        "frame": 24900,
+        "id": "cnn-f-later",
+        "tracks": [
+          {
+            "asset": "cnn-f-late",
+            "end": 1755,
+            "rate": "1",
+            "start": 941,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "pixels",
+        "cut": false,
+        "end": 26400,
+        "fade_frames": 0,
+        "frame": 25680,
+        "id": "cnn-f-delta",
+        "tracks": [
+          {
+            "asset": "cnn-f-late",
+            "end": 1755,
+            "rate": "1",
+            "start": 1055,
+            "tail_hold": true
+          },
+          {
+            "asset": "cnn-f-end",
+            "end": 1031,
+            "rate": "1",
+            "start": 331,
+            "tail_hold": true
+          }
+        ]
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 27120,
+        "fade_frames": 0,
+        "frame": 26400,
+        "id": "eval-design",
+        "tracks": []
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 27960,
+        "fade_frames": 0,
+        "frame": 27120,
+        "id": "eval-methods",
+        "tracks": []
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 28680,
+        "fade_frames": 0,
+        "frame": 27960,
+        "id": "eval-per",
+        "tracks": []
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 29340,
+        "fade_frames": 0,
+        "frame": 28680,
+        "id": "eval-cost",
+        "tracks": []
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 30120,
+        "fade_frames": 0,
+        "frame": 29340,
+        "id": "eval-rule",
+        "tracks": [
+          {
+            "asset": "rule-v2",
+            "end": 12599,
+            "rate": "1",
+            "start": 8500,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "comparison",
+        "cut": false,
+        "end": 30600,
+        "fade_frames": 0,
+        "frame": 30120,
+        "id": "eval-scale",
+        "tracks": []
+      },
+      {
+        "chapter": "endurance",
+        "cut": false,
+        "end": 31380,
+        "fade_frames": 0,
+        "frame": 30600,
+        "id": "endurance-build",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 5700,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "endurance",
+        "cut": true,
+        "end": 32280,
+        "fade_frames": 0,
+        "frame": 31380,
+        "id": "endurance-birds",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 8900,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "endurance",
+        "cut": true,
+        "end": 33000,
+        "fade_frames": 0,
+        "frame": 32280,
+        "id": "endurance-streak",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 14540,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "endurance",
+        "cut": true,
+        "end": 33840,
+        "fade_frames": 0,
+        "frame": 33000,
+        "id": "endurance-finish",
+        "tracks": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 17161,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "endurance",
+        "cut": false,
+        "end": 34800,
+        "fade_frames": 0,
+        "frame": 33840,
+        "id": "endurance-outcome",
+        "tracks": []
+      },
+      {
+        "chapter": "ending",
+        "cut": false,
+        "end": 35280,
+        "fade_frames": 0,
+        "frame": 34800,
+        "id": "ending-replay",
+        "tracks": [
+          {
+            "asset": "per-e",
+            "end": 4001,
+            "rate": "1",
+            "start": 3240,
+            "tail_hold": false
+          }
+        ]
+      },
+      {
+        "chapter": "ending",
+        "cut": false,
+        "end": 36000,
+        "fade_frames": 24,
+        "frame": 35280,
+        "id": "credits",
+        "tracks": []
+      }
+    ],
+    "size_bytes": 130288137,
+    "source_audio": {
+      "events": {
+        "chapter": 9,
+        "collision": 5,
+        "jump": 432,
+        "limit": 1
+      },
+      "samples_per_channel": 28800000,
+      "source_peak_dbfs": -13.355368656453248,
+      "source_rms_dbfs": -31.936880232076636,
+      "timeline_sha256": "1bcca25102df9e21886249df499aa68881d53d00cdf31f8c6bfc36414f1462b4",
+      "wav_sha256": "96acfaf386895c19b3aacc0031ceb3b92d63b5f4879664e977b55d3f8cba7ec9"
+    },
+    "subtitle_sha256": "7febf314fe910fea78892569e9354e17fc64f05bf5eeddb313622b2f1e871e26",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 82.00631520000752,
+    "video_codec": "h264",
+    "width": 1280
+  }
+}

@@ -16,8 +16,10 @@
 | 5 | 画像認識型Double DQN | 公式画面の時系列画像、HDDQNとの対応比較、特徴マップの再現 |
 | 6 | 最終性能比較 | 30独立系統・5ベースラインの凍結比較、共通128コースの対応統計、同一予算の計算効率、映像素材索引 |
 | 7 | CINEMA動画制作システム | 公式リプレイとMLP・GA・NEAT・CNNの可視化、1080p60の試作5本、PTS/DTS・音声と再生の品質検証 |
-| 8 | 最終学習・完成動画出力 | 正式な学習記録、選定結果、完成映像 |
+| 8 | AI学習ドキュメンタリー完成 | 凍結記録から本編・番外編を制作し、全編デコード・実再生・公開準備・保全を検証 |
 
 学習対象は開始時に環境 ID、観測版、Chrome ビルドを明示します。固定60 Hzの `ChromiumDino-v0` でシードと入力の再現性を確認した条件を使います。 [Phase 1 実測](PHASE_1_REPORT.md) · [Phase 2 DQN 設計案](PHASE_2_DQN_DESIGN.md)
 
 Phase 7の素材にはPhase 6で事前登録した候補と既存リプレイを使います。Phase 6の最終128コースは使用済みホールドアウトとして扱います。 [研究要約](RESEARCH_SUMMARY.md) · [映像素材索引](results/phase6/video-assets.json)
+
+Phase 8で開発を完了しました。 [全Phaseの成果](PROJECT_COMPLETION.md) · [最終映像の検証](PHASE_8_REPORT.md)

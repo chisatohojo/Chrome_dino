@@ -1,0 +1,75 @@
+{
+  "title": "AI Learns to Play Chrome Dino",
+  "chapters": [
+    {"id":"opening","title":"Opening / 最初の衝突", "shots":[
+      {"id":"cold-start","seconds":6,"title":"未学習　最初のサボテン","subtitle":"最初のDQNは、サボテンを越えられない。右はこの走行で実際に使ったネットワーク。","tracks":[{"asset":"dqn-initial","start":"finish","lead":174,"rate":"1/2","tail_hold":true}]},
+      {"id":"cold-fast","seconds":9,"title":"学習後　PER-Dの高速走行","subtitle":"カット。学習後のPER-Dは、飛行障害物が続く区間でも走り続ける。","tracks":[{"asset":"per-d-limit","start":11880}]},
+      {"id":"film-title","seconds":5,"title":"AI Learns to Play Chrome Dino","subtitle":"36 Million Training Steps / 30独立学習系統の合計。保存済みモデルで成長をたどる。","layout":"title","fade_frames":18}
+    ]},
+    {"id":"controls","title":"How AI plays / AIの判断", "shots":[
+      {"id":"observations","seconds":10,"title":"画面を27個の数値で読む","subtitle":"速度、恐竜の状態、見えている障害物の位置。数値をそろえ、毎tick入力に渡す。","tracks":[{"asset":"dqn-c","start":167}],"network":"all"},
+      {"id":"decision-map","seconds":10,"title":"入力から行動へ","subtitle":"模式図。予測するのは各行動を選んだ後の累積報酬。Q値は行動の期待価値を表す。","layout":"research","graph":"primer"},
+      {"id":"choose","seconds":10,"title":"待つ、跳ぶ、しゃがむ","subtitle":"右のQ値を読み、最も大きい行動を選ぶ。終端では次の行動が消える。","tracks":[{"asset":"dqn-c","start":1100}]},
+      {"id":"reward","seconds":10,"title":"何を報酬にするか","subtitle":"生存と進んだ距離が正の報酬。衝突には減点を与える。画面のスコアはゲーム側の指標。","layout":"research","graph":"reward"}
+    ]},
+    {"id":"dqn","title":"Learning to jump / ジャンプを学ぶ", "shots":[
+      {"id":"dqn-zero","seconds":9,"title":"DQN-C　学習前","subtitle":"重みはランダム初期化。下の曲線は開発8コースで測った保存点の中央値。","tracks":[{"asset":"dqn-initial","start":0,"rate":"1/2","tail_hold":true}]},
+      {"id":"dqn-ten","seconds":8,"title":"DQN-C　1万遷移","subtitle":"押し引きを学ぶ前の保存点。この走行では、まだ最初のサボテンで止まる。","tracks":[{"asset":"dqn-10k","start":28,"rate":"1/2","tail_hold":true}]},
+      {"id":"dqn-twentyfive","seconds":11,"title":"DQN-C　2万5千遷移","subtitle":"最初の障害物に近づく場面を0.5倍速で見る。右の活性と右下の行動が連動する。","tracks":[{"asset":"dqn-25k","start":48,"rate":"1/2"}]},
+      {"id":"dqn-first-bird","seconds":13,"title":"DQN-C　選択点の30万遷移","subtitle":"同じC系統の30万遷移点。障害物への接近とQ値の切り替わりを見比べる。","tracks":[{"asset":"dqn-c","start":280}]},
+      {"id":"dqn-alternate","seconds":15,"title":"DQN-C　連続して回避する","subtitle":"同じ保存点の後半へ移動。選ばれた行動と着地のタイミングを追う。","tracks":[{"asset":"dqn-c","start":1810}]},
+      {"id":"dqn-fifty","seconds":13,"title":"DQN-C　50万遷移","subtitle":"同じ系統でも成績は上下する。開発曲線の各点が別の保存モデルに対応する。","tracks":[{"asset":"dqn-mid","start":270}]},
+      {"id":"dqn-drop","seconds":11,"title":"DQN-C　100万遷移の終点","subtitle":"この終点走行は52点。30万遷移点では648点まで届いたコースだった。","tracks":[{"asset":"dqn-end","start":7,"rate":"1/2"}]},
+      {"id":"dqn-side","seconds":10,"title":"同じC系統の選択点と終点","subtitle":"個別の公式Chrome走行。左の30万と右の100万では、同じ場面でも判断が変わる。","layout":"split","tracks":[{"asset":"dqn-c","start":43,"rate":"1/2"},{"asset":"dqn-end","start":43,"rate":"1/2","tail_hold":true}]}
+    ]},
+    {"id":"improving","title":"Improving learning / 学習方法の改良", "shots":[
+      {"id":"double","seconds":14,"title":"Double DQN　選択と評価を分ける","subtitle":"更新時に行動を選ぶNNと、その価値を見積もるNNを分けた。映像は保存点の評価走行。","tracks":[{"asset":"ddqn-c","start":1550}]},
+      {"id":"hold-actual","seconds":14,"title":"HDDQN　探索行動を数tick保持","subtitle":"保存済みの探索走行。橙の表示と残りtickで、同じ行動を保持する区間を追える。","tracks":[{"asset":"hddqn-hold","start":68,"rate":"3/4"}]},
+      {"id":"hold-stats","seconds":10,"title":"短い押下と、押し続ける探索","subtitle":"保持探索は、最初の障害物を越える経験を増やした。ここで比べるのは学習前の探索区間。","layout":"research","graph":"hold"},
+      {"id":"gamma","seconds":12,"title":"G995　先の報酬を少し重く見る","subtitle":"γを0.99から0.995へ変更。対応3系統の終点では改善が1系統で、既定値は0.99にした。","tracks":[{"asset":"g995-d","start":1790}]},
+      {"id":"per-mid","seconds":14,"title":"PER-E　50万遷移の走行","subtitle":"PERは予測と目標の差が大きい経験を多く抽選する。50万遷移の保存点から見る。","tracks":[{"asset":"per-e-mid","start":1540}]},
+      {"id":"per-focus","seconds":12,"title":"PERの抽選と重要度補正","subtitle":"高速帯の経験について、バッファに占める割合から重要度補正後の割合までを追う。","layout":"research","graph":"per"},
+      {"id":"per-selected","seconds":12,"title":"PER-E　70万遷移の選択モデル","subtitle":"最終128コースの中央値853.5点。学習済みモデルの中で最も高い中央値だった。","tracks":[{"asset":"per-e","start":2600}]},
+      {"id":"per-late","seconds":11,"title":"PER-E　90万遷移での失速","subtitle":"この開発走行は174点。先ほどの選択点より短い走行で、再び衝突する。","tracks":[{"asset":"per-e-late","start":"finish","lead":640,"tail_hold":true}]},
+      {"id":"per-end","seconds":11,"title":"PER-E　100万遷移の終了モデル","subtitle":"最終128コースの中央値は277.0点。1走行の好成績と、複数コースの中央値を見比べる。","tracks":[{"asset":"per-e-end","start":1850}]},
+      {"id":"per-f","seconds":10,"title":"PER-F　同じ方法でも異なる終点","subtitle":"別系統のPER-Fは、終了時点の最終128コースで中央値722.5点を記録した。","tracks":[{"asset":"per-f","start":2520}]}
+    ]},
+    {"id":"evolution","title":"Evolution / 重みと構造の進化", "shots":[
+      {"id":"ga-start","seconds":11,"title":"固定GA　初期世代の集団","subtitle":"同世代の2個体を別画面で再生。世代内の適応度と走行スコアの分布を表示する。","layout":"split","tracks":[{"asset":"ga-first","start":5,"rate":"1/2","tail_hold":true},{"asset":"ga-peer","start":5,"rate":"1/2"}]},
+      {"id":"ga-generation","seconds":14,"title":"固定GA　第94世代の親子とエリート","subtitle":"200万遷移枠。世代をまたいで優秀個体を残し、親の重みを突然変異させる。","layout":"split","tracks":[{"asset":"ga-c","start":5,"rate":"9/20"},{"asset":"ga-peer-late","start":5,"rate":"9/20"}]},
+      {"id":"ga-policy","seconds":12,"title":"GA-C　選ばれた個体の判断","subtitle":"固定構造のネットワークで重みが変わる。右下は3行動の行動スコア。","layout":"ga","tracks":[{"asset":"ga-c","start":28,"rate":"1/2"}]},
+      {"id":"neat-mutation","seconds":12,"title":"NEAT　親1209と子1242","subtitle":"橙色は追加されたノードと接続。右にノード240が増え、接続に新しい番号が付く。","layout":"split","tracks":[{"asset":"neat-before","start":21,"rate":"7/20"},{"asset":"neat-after","start":14,"rate":"7/20","tail_hold":true}]},
+      {"id":"neat-species","seconds":10,"title":"NEAT　種と構造の異なる個体","subtitle":"近い構造を同じ種に分ける。映像はNEAT-Cの新しい種の個体を再生した記録。","layout":"neat","tracks":[{"asset":"neat-species","start":38,"rate":"3/8"}]},
+      {"id":"neat-chosen","seconds":11,"title":"NEAT-C　200万枠の選択モデル","subtitle":"第54世代。同じ予算で比較した成績では、今回のGA・NEATはDQN系列に届かなかった。","layout":"neat","tracks":[{"asset":"neat-c","start":42,"rate":"3/5"}]}
+    ]},
+    {"id":"pixels","title":"Learning from pixels / ゲーム画面から学ぶ", "shots":[
+      {"id":"cnn-zero","seconds":9,"title":"CNN-D　画像入力の初期状態","subtitle":"12、8、4、0 tick前の4枚を入力。重みの学習前は最初のサボテンに衝突する。","layout":"cnn","tracks":[{"asset":"cnn-d-initial","start":34,"rate":"3/7","tail_hold":true}]},
+      {"id":"cnn-mid","seconds":14,"title":"CNN-D　50万遷移の保存点","subtitle":"3層の畳み込みの反応が見える。各層の色の目盛りは全区間で固定する。","layout":"cnn","tracks":[{"asset":"cnn-d-mid","start":615}]},
+      {"id":"cnn-success","seconds":16,"title":"CNN-D　最終モデルの連続回避","subtitle":"最終128コースの中央値567点。全128走行が10連続回避に達した。","layout":"cnn","tracks":[{"asset":"cnn-d","start":2010}],"network":"all"},
+      {"id":"cnn-twilight","seconds":12,"title":"CNN-D　自然な夜間切替","subtitle":"夜に達した39走行はすべて夜間に衝突。速度と障害物も同時に変わる条件だった。","layout":"cnn","tracks":[{"asset":"cnn-d","start":"night","lead":227,"rate":"1/3","tail_hold":true}]},
+      {"id":"cnn-e-both","seconds":13,"title":"CNN-E　学習前と100万遷移後","subtitle":"左は未学習、右は終了モデル。最終モデルの128コース中央値は41点だった。","layout":"split","tracks":[{"asset":"cnn-e-initial","start":32,"rate":"3/10"},{"asset":"cnn-e","start":32,"rate":"3/10"}]},
+      {"id":"cnn-f-selected","seconds":11,"title":"CNN-F　80万遷移の選択点","subtitle":"CNN-Fの選択点。画面の模様とQ値の変化を同じtickで見る。","layout":"cnn","tracks":[{"asset":"cnn-f","start":310}]},
+      {"id":"cnn-f-later","seconds":13,"title":"CNN-F　90万遷移の走行","subtitle":"この保存走行は302点まで進む。特徴マップは画素入力への反応として表示している。","layout":"cnn","tracks":[{"asset":"cnn-f-late","start":941}]},
+      {"id":"cnn-f-delta","seconds":12,"title":"CNN-F　90万と100万を比較","subtitle":"左は90万、右は100万。この開発走行の終了スコアは302点と168点。","layout":"split","tracks":[{"asset":"cnn-f-late","start":"finish","lead":700,"tail_hold":true},{"asset":"cnn-f-end","start":"finish","lead":700,"tail_hold":true}]}
+    ]},
+    {"id":"comparison","title":"Final comparison / 最終128コース", "shots":[
+      {"id":"eval-design","seconds":12,"title":"開発コースと、最後の128コース","subtitle":"開発コースで保存点を選び、モデルを凍結してから全方式を共通の128コースで評価した。","layout":"research","graph":"holdout"},
+      {"id":"eval-methods","seconds":14,"title":"同じ100万遷移で8方式を比べる","subtitle":"各系統の128コース中央値を、方式内でさらに中央値に集約。棒は選択、線は予算終了。","layout":"research","graph":"methods"},
+      {"id":"eval-per","seconds":12,"title":"PERの4つの成績を並べる","subtitle":"高い中央値と、単一走行の最高点は別のモデルで得られた。数値は凍結した最終結果。","layout":"research","graph":"per-results"},
+      {"id":"eval-cost","seconds":11,"title":"どれだけ長く走り、計算に何が必要か","subtitle":"生存時間、10連続回避、学習時間とモデル規模を100万枠で比べる。","layout":"research","graph":"cost"},
+      {"id":"eval-rule","seconds":13,"title":"固定ルールの強さ","subtitle":"Rule v2は、人が決めた回避ルール。最終中央値3,283.5点は学習済み方策より高かった。","tracks":[{"asset":"rule-v2","start":8500}]},
+      {"id":"eval-scale","seconds":8,"title":"研究で実際に行ったこと","subtitle":"3,600万遷移は全30独立学習系統の合計。65方策の最終評価には8,320走行を使った。","layout":"research","graph":"scale"}
+    ]},
+    {"id":"endurance","title":"Endurance / 300秒の上限へ", "shots":[
+      {"id":"endurance-build","seconds":13,"title":"PER-D・F001　速度が上がる区間","subtitle":"F001から抜粋。ここからは同じ走行を追う。残り時間はゲーム内の時計で分かる。","tracks":[{"asset":"per-d-limit","start":5700}]},
+      {"id":"endurance-birds","seconds":15,"title":"F001　最大速度域で飛行障害物を回避","subtitle":"カット。夜間に入った区間へ進む。飛行障害物への接近と行動の切り替わりを見る。","tracks":[{"asset":"per-d-limit","start":8900}]},
+      {"id":"endurance-streak","seconds":12,"title":"F001　得点を積み重ねる","subtitle":"カット。速度約13 px/tickの区間へ進む。走行中の行動と活性をそのまま表示する。","tracks":[{"asset":"per-d-limit","start":14540}]},
+      {"id":"endurance-finish","seconds":14,"title":"F001　最後の14秒","subtitle":"カット。最後の14秒を等速で収録。18,000 tickで評価を打ち切る。","tracks":[{"asset":"per-d-limit","start":"finish","lead":839}]},
+      {"id":"endurance-outcome","seconds":16,"title":"5,238点　評価上限に到達","subtitle":"18,000 tick / Game time: 300 seconds / Evaluation limit reached。全走行は番外編で視聴できる。","layout":"research","graph":"limit"}
+    ]},
+    {"id":"ending","title":"Ending / 研究成果とクレジット", "shots":[
+      {"id":"ending-replay","seconds":8,"title":"保存点から、判断の変化を読む","subtitle":"最初の衝突から高速走行へ。成績が伸びた点と、学習を続けて下がった点を保存した。","tracks":[{"asset":"per-e","start":3240}]},
+      {"id":"credits","seconds":12,"title":"Chrome Dino AI Research","subtitle":"研究結果、評価手順、モデルの照合記録はGitHubに掲載。公式Chrome映像を用いた独立研究。","layout":"research","graph":"credits","fade_frames":24}
+    ]}
+  ]
+}

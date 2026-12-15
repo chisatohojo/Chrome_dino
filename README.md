@@ -1,5 +1,9 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 8 完成映像
+
+実際のChrome走行とNNの活性を並べた10分の本編と、PER-Dの300秒等速走行を制作しました。視聴用の `outputs/phase8/index.html` には本編・番外編・章ジャンプ・字幕を収録しています。 [完成報告](docs/PHASE_8_REPORT.md) · [全Phaseの成果](docs/PROJECT_COMPLETION.md) · [再現手順](docs/VIDEO_PRODUCTION.md)
+
 ## Phase 7 のCINEMA
 
 保存済みの公式Chromeリプレイから、MLP・GA・NEAT・CNNと実測統計を固定60 fpsで合成します。ローカルで `outputs/phase7/index.html` を開くと試作5本を再生できます。 [制作手順](docs/VIDEO_PRODUCTION.md) · [実装](docs/CINEMA_ARCHITECTURE.md) · [実測報告](docs/PHASE_7_REPORT.md)

@@ -106,7 +106,7 @@ def check_motion(rows):
         raise ValueError("Chrome video playback did not present ascending decoded frames")
 
 
-def player(root, name, proof, endurance):
+def player(root, name, proof, endurance, seek_times=None):
     target = root / "renders" / f"{name}.mp4"
     if digest_file(target) != proof["sha256"]:
         raise ValueError("MP4 differs from the verified render")
@@ -137,7 +137,8 @@ def player(root, name, proof, endurance):
         ) > 1 / 60:
             raise ValueError("Chrome video dimensions or duration differ from FFprobe")
         seeks = []
-        for target_time in (total * 0.17, total * 0.51, total * 0.83, total - 0.5):
+        positions = seek_times or (total * 0.17, total * 0.51, total * 0.83, total - 0.5)
+        for target_time in positions:
             sample = async_eval(browser, f"cinema.seek({target_time})")
             check_motion(sample["samples"])
             if abs(sample["samples"][0][0] - target_time) > 0.20:
