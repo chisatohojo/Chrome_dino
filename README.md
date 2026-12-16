@@ -1,5 +1,9 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 8.2 改訂版本編
+
+24体の集団走行から始まる8分43秒の改訂版です。DQN-Cの14保存点、GA・NEATの世代、CNNの画像入力と活性、PER-Dの評価上限到達を、公式Chromeの走行と並べています。ローカルの `outputs/phase8-2/index.html` から本編、720p版、300秒の番外編、字幕と代表フレームを開けます。 [実測報告](docs/PHASE_8_2_REPORT.md) · [制作手順](docs/VIDEO_PRODUCTION.md)
+
 ## Phase 8.1 ゴースト集団走行の試作
 
 同じ公開コースで走った公式Chromeの独立記録を、同じtickで半透明合成します。24体の集団サバイバル、DQN-Cの保存点比較、GA・NEATの世代交代、新しい冒頭90秒の4本を `outputs/phase8-1/index.html` から比較できます。 [試作の実測報告](docs/PHASE_8_1_REPORT.md) · [制作手順](docs/VIDEO_PRODUCTION.md)

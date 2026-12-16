@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$Video, [string]$Receipt)
+param([Parameter(Mandatory=$true)][string]$Video, [string]$Receipt, [switch]$WpfOnly)
 $ErrorActionPreference = 'Stop'
 $player = $null
 $legacy = $null
@@ -13,37 +13,39 @@ function Write-MediaResult($Result) {
     $Result | ConvertTo-Json -Compress -Depth 5
 }
 
-try {
-    $player = New-Object -ComObject WMPlayer.OCX
-    $player.settings.autoStart = $false
-    $player.settings.volume = 0
-    $player.URL = (Resolve-Path -LiteralPath $Video).Path
-    $stage = 'playback'
-    $player.controls.play()
-    $deadline = [DateTime]::UtcNow.AddSeconds(8)
-    while ($player.controls.currentPosition -lt 0.2 -and [DateTime]::UtcNow -lt $deadline) {
-        Start-Sleep -Milliseconds 45
-    }
-    $duration = $player.currentMedia.duration
-    if ($duration -le 0 -or $player.controls.currentPosition -lt 0.2) { throw 'Media engine did not advance' }
-    $positions = @()
-    $stage = 'seek'
-    foreach ($fraction in @(0.2, 0.5, 0.8)) {
-        $target = $duration * $fraction
-        $player.controls.currentPosition = $target
-        Start-Sleep -Milliseconds 350
-        $actual = $player.controls.currentPosition
-        if ([Math]::Abs($actual - $target) -gt 1.25) { throw 'Media engine seek did not land near target' }
-        $positions += @{target = $target; played = $actual}
-    }
-    $legacy = @{available = $true; validated = $true; duration = $duration; seeks = $positions; engine = 'Windows Media Player ActiveX'}
-} catch {
-    $legacy = @{available = ($null -ne $player); validated = $false; reason = $_.Exception.GetType().Name; stage = $stage; engine = 'Windows Media Player ActiveX'}
-} finally {
-    if ($null -ne $player) {
-        $player.controls.stop()
-        $player.close()
-        [void][Runtime.InteropServices.Marshal]::FinalReleaseComObject($player)
+if (-not $WpfOnly) {
+    try {
+        $player = New-Object -ComObject WMPlayer.OCX
+        $player.settings.autoStart = $false
+        $player.settings.volume = 0
+        $player.URL = (Resolve-Path -LiteralPath $Video).Path
+        $stage = 'playback'
+        $player.controls.play()
+        $deadline = [DateTime]::UtcNow.AddSeconds(8)
+        while ($player.controls.currentPosition -lt 0.2 -and [DateTime]::UtcNow -lt $deadline) {
+            Start-Sleep -Milliseconds 45
+        }
+        $duration = $player.currentMedia.duration
+        if ($duration -le 0 -or $player.controls.currentPosition -lt 0.2) { throw 'Media engine did not advance' }
+        $positions = @()
+        $stage = 'seek'
+        foreach ($fraction in @(0.2, 0.5, 0.8)) {
+            $target = $duration * $fraction
+            $player.controls.currentPosition = $target
+            Start-Sleep -Milliseconds 350
+            $actual = $player.controls.currentPosition
+            if ([Math]::Abs($actual - $target) -gt 1.25) { throw 'Media engine seek did not land near target' }
+            $positions += @{target = $target; played = $actual}
+        }
+        $legacy = @{available = $true; validated = $true; duration = $duration; seeks = $positions; engine = 'Windows Media Player ActiveX'}
+    } catch {
+        $legacy = @{available = ($null -ne $player); validated = $false; reason = $_.Exception.GetType().Name; stage = $stage; engine = 'Windows Media Player ActiveX'}
+    } finally {
+        if ($null -ne $player) {
+            $player.controls.stop()
+            $player.close()
+            [void][Runtime.InteropServices.Marshal]::FinalReleaseComObject($player)
+        }
     }
 }
 if ($legacy.validated) {

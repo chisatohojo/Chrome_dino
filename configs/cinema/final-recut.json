@@ -1,0 +1,54 @@
+{
+  "title":"AI Learns to Play Chrome Dino",
+  "chapters":[
+    {"id":"opening","title":"24体、同時スタート", "shots":[
+      {"id":"opening-start","from":"d-opens","seconds":12,"subtitle":"同じコースを走った24体。最初のサボテンで6体が一斉に脱落する。"},
+      {"id":"opening-middle","from":"d-opens","seconds":16,"start":720,"over_game":null,"title":"走り続けるのは誰か","subtitle":"左の一覧は脱落と同時に灰色に。右は、その場で注目している個体のNN活性。"},
+      {"id":"opening-survivors","from":"d-opens","seconds":16,"start":1680,"over_game":null,"title":"生き残った方策の判断","subtitle":"学習量が違う保存モデルが同じ障害物を迎える。Q値と跳ぶタイミングを追う。"}
+    ]},
+    {"id":"dqn","title":"DQN-Cの14保存点", "shots":[
+      {"id":"dqn-early","from":"dqn-cohort","seconds":20,"start":318,"over_game":"DQN-Cの保存点比較","title":"同じ系統の14保存点","subtitle":"コースの5.30秒へ戻り、同じDQN-C系統の14保存点に絞って走りを比較する。"},
+      {"id":"dqn-survival","from":"dqn-cohort","seconds":22,"start":1518,"over_game":null,"title":"回避のタイミングを獲得する","subtitle":"100万遷移点は337 tickで終了。30万遷移点は同じコースで走り続ける。"},
+      {"id":"dqn-turn","seconds":12,"layout":"policy","title":"30万遷移点の最後の走行","subtitle":"30万遷移点は3,373 tick・648点。開発曲線でも、学習を続ける間に成績は上下した。","tracks":[{"asset":"dqn-c","start":2841,"rate":"532/719"}]}
+    ]},
+    {"id":"improvements","title":"探索と経験再生の工夫", "shots":[
+      {"id":"double","seconds":14,"layout":"policy","title":"Double DQN　行動の選択と評価","subtitle":"学習時の更新では、行動を選ぶNNと、その価値を評価するNNを分けた。映像は保存点の走行。","tracks":[{"asset":"ddqn-c","start":1550}]},
+      {"id":"held-exploration","from":"d-hold","seconds":14,"subtitle":"HDDQN-Dの保存済み探索。実際に使った行動、保持の残りtick、Q値を照合した。"},
+      {"id":"held-results","seconds":14,"layout":"stats","graph":"hold","title":"押し続ける探索で回避が増えた","subtitle":"Warm-upは3系統合計で各方式30,000遷移。探索を保持したほうが障害物の通過回数が増えた。","tracks":[{"asset":"hddqn-e","start":1540}]},
+      {"id":"gamma","seconds":15,"layout":"policy","title":"割引率0.995を試す","subtitle":"対応3系統の終点で改善したのは1系統。比較後も既定値は0.99を使用した。","tracks":[{"asset":"g995-d","start":1610}]},
+      {"id":"per-cohort","from":"opening-pack","group":"updates","seconds":20,"start":1600,"over_game":"同じコースで改良方式を比較","strap":"HDDQN・PER / 同じコースの比較","title":"同じコースで学習方式を比較","subtitle":"コースを共通にしたHDDQN・PERとDQN-C。研究全体の優劣は凍結した評価結果で比較する。","focus":[[0,"HDDQN-D-1000000"],[2163,"PER-E-0700000"]]},
+      {"id":"per-best","seconds":16,"layout":"stats","graph":"priority","title":"PER-E　70万遷移の選択点","subtitle":"優先度と重要度補正は保存済みバッファ統計。PER-E選択点は最終中央値853.5点だった。","tracks":[{"asset":"per-e","start":3010}]},
+      {"id":"per-late","seconds":11,"layout":"policy","title":"PER-E　90万遷移での失速","subtitle":"90万遷移のこの開発走行は174点。選択点を越えて学習を続けても走行は短くなった。","tracks":[{"asset":"per-e-late","start":407}]},
+      {"id":"per-end","seconds":12,"layout":"policy","title":"PER-E　終了時の成績","subtitle":"100万遷移の個別走行には長く走る例もある。最終128コースの中央値は277.0点だった。","tracks":[{"asset":"per-e-end","start":1850}]},
+      {"id":"per-f","seconds":12,"layout":"policy","title":"PER-F　別系統の終了モデル","subtitle":"同じPERでも系統によって終点は異なる。PER-F終了時の最終中央値は722.5点。","tracks":[{"asset":"per-f","start":2600}]}
+    ]},
+    {"id":"evolution","title":"32個体の世代交代", "shots":[
+      {"id":"ga93","from":"ga-93","seconds":13,"rate":"1","subtitle":"第93世代の32個体を同じコースで再生。右の適応度は学習時の記録。"},
+      {"id":"ga94","from":"ga-94","seconds":13,"rate":"1","subtitle":"第94世代に交代。2950はエリートとして残り、3017は親2979から突然変異で生まれた。"},
+      {"id":"neat43","from":"neat-43","seconds":13,"rate":"1","subtitle":"NEATでは種ごとに構造を比べられる。注目個体1209の実際のノードを表示する。"},
+      {"id":"neat44","from":"neat-44","seconds":9,"rate":"1","subtitle":"親1209から子1242へ。橙のノード240と接続が増えた。走行での脱落は衝突に従う。"}
+    ]},
+    {"id":"pixels","title":"画面を見て学ぶCNN", "shots":[
+      {"id":"cnn-initial","seconds":10,"layout":"cnn","title":"CNN-D　未学習の画像方策","subtitle":"12・8・4・0 tick前の4枚が入力。未学習のCNN-Dは最初のサボテンで衝突する。","tracks":[{"asset":"cnn-d-initial","start":1,"rate":"269/599"}]},
+      {"id":"cnn-mid","seconds":18,"layout":"cnn","title":"CNN-D　50万遷移での回避","subtitle":"公式画面の保存PNGから特徴マップとQ値を再計算し、実行行動と同期した。","tracks":[{"asset":"cnn-d-mid","start":615}]},
+      {"id":"cnn-success","seconds":19,"layout":"cnn","title":"CNN-D　最終モデルの連続回避","subtitle":"最終128走行すべてで10連続回避に到達。右の反応が、接近とジャンプの前後で変化する。","tracks":[{"asset":"cnn-d","start":2000}],"network":"all"},
+      {"id":"cnn-night","seconds":15,"layout":"cnn","title":"同じCNN-Dが夜へ入る","subtitle":"0.25倍速。夜に達した39走行はすべて夜間に衝突した。速度や障害物の条件も変わる。","tracks":[{"asset":"cnn-d","start":3375,"rate":"224/899"}]},
+      {"id":"cnn-still","seconds":12,"layout":"split","title":"CNN-E　未学習と100万遷移を比較","subtitle":"左は未学習、右は終了モデル。最終モデルの128コース中央値は41点だった。","tracks":[{"asset":"cnn-e-initial","start":31,"rate":"239/719"},{"asset":"cnn-e","start":31,"rate":"239/719"}]},
+      {"id":"cnn-f-late","seconds":14,"layout":"cnn","title":"CNN-F　別系統の回避","subtitle":"CNN-Fの90万遷移点はこの開発走行で302点。各層の特徴マップは入力への実際の反応を示す。","tracks":[{"asset":"cnn-f-late","start":890}]}
+    ]},
+    {"id":"comparison","title":"凍結した128コース比較", "shots":[
+      {"id":"million","seconds":24,"layout":"stats","graph":"million","title":"全8方式　100万遷移枠","subtitle":"最終128コースの系統別中央値を、方式ごとにさらに中央値で集約。画面は固定ルールの走行。","tracks":[{"asset":"rule-v2","start":5200}]},
+      {"id":"double-budget","seconds":18,"layout":"stats","graph":"two-million","title":"GA・NEAT　200万遷移枠","subtitle":"GA・NEATの200万枠を掲載。NEAT-Cの画面は200万予算内で選択された第54世代。","tracks":[{"asset":"neat-c","start":0,"rate":"2/5"}]},
+      {"id":"individual-results","seconds":13,"layout":"stats","graph":"leaders","title":"個別モデルと固定ルール","subtitle":"PER-Eは学習モデル最高中央値。PER-Dの5,238点は別モデルの単一走行。","tracks":[{"asset":"per-f","start":3100}]}
+    ]},
+    {"id":"endurance","title":"PER-D・F001の高速走行", "shots":[
+      {"id":"f001-95","seconds":22,"layout":"policy","title":"PER-D・F001　95秒地点から","subtitle":"カットで95秒地点へ。F001の速度が上がり、飛行障害物が続く。ここからの各区間は等速。","tracks":[{"asset":"per-d-limit","start":5700}]},
+      {"id":"f001-night","seconds":22,"layout":"policy","title":"F001　夜間の高速帯へ","subtitle":"カットで148秒地点へ。飛行障害物との距離と行動が変わる瞬間を追う。","tracks":[{"asset":"per-d-limit","start":8900}]},
+      {"id":"f001-later","seconds":22,"layout":"policy","title":"F001　3分を越えて","subtitle":"カットで236秒地点へ。同じ実走行を抜粋し、生存と得点の伸びを見せる。","tracks":[{"asset":"per-d-limit","start":14200}]},
+      {"id":"f001-finish","seconds":26,"layout":"stats","graph":"finish","title":"F001　最後の24秒","subtitle":"カットで最後の24秒へ。18,000 tick・300秒の評価上限で5,238点に到達する。","tracks":[{"asset":"per-d-limit","start":16561,"tail_hold":true}]}
+    ]},
+    {"id":"ending","title":"走行と研究の記録", "shots":[
+      {"id":"credits-live","seconds":14,"layout":"stats","graph":"credits","title":"Chrome Dino AI Research","subtitle":"保存モデルの走行と実際の判断を映像化した独立研究。F001の300秒等速走行は番外編へ。","tracks":[{"asset":"rule-v2","start":11000}]}
+    ]}
+  ]
+}

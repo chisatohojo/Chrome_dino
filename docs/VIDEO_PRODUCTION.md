@@ -71,3 +71,23 @@ python scripts/phase8_1_review.py
 `phase8_1_capture.py` は保存済み重みを読み、各モデルを独立した固定60 HzのChromeで走らせる。生存中は全世界項目、衝突tickは障害物配置と昼夜を照合する。背景と姿勢は同じ整数tickで結合し、映像時間・音声サンプル・参照姿勢を対応表に保存する。
 
 各MP4を `scripts/phase7_media_player.ps1` の `-Video` へ渡してWPFの受領証を `verification/<動画名>-windows-engine.json` に作る。`python scripts/phase8_1_finish.py` でChromeのシーク・連続再生、比較ページ、報告書を検証する。試作の確認入口は `outputs/phase8-1/index.html`。 [Phase 8.1実測報告](PHASE_8_1_REPORT.md)
+
+## Phase 8.2 ゲーム走行中心の改訂版
+
+`configs/cinema/final-recut.json` が章・字幕・ショット・整数フレーム換算の編集元です。Phase 8.1の152件の独立走行と背景、Phase 8の検証済み映像・NNトレース、Phase 6の凍結済み比較統計を読み取ります。ゴーストのショットは等速とし、衝突後54 tickの間だけ終端姿勢を描画します。生存数と一覧は衝突tickで更新し、音は同一tickにつき一度、近接するイベント同士は8フレーム以上空けます。
+
+新しいDドライブの成果物領域を `outputs/phase8-2/` に接続し、Python 3.12の環境で実行します。書き出し先の `renders/`、`previews/`、`verification/`、`manifests/`、`timeline/`、`subtitles/`、`audio/`、`publishing/`、`thumbnails/` を作成しておきます。
+
+```powershell
+python scripts/phase8_2_audit.py before
+python scripts/phase8_2_render.py layout
+python scripts/phase8_2_render.py render
+python scripts/phase8_2_verify.py measure
+python scripts/phase8_2_release.py
+python scripts/phase8_2_audit.py after
+python scripts/phase8_2_verify.py playback
+```
+
+`timeline/frame-map.jsonl.gz` に出力フレーム、ネイティブtick、音声サンプル、描画した姿勢、衝突と表示中の行動を記録します。1080pと720pの両方を全編デコードし、映像のPTS/DTS・音声時間・意図した再掲フレームを検証します。AAC音声は元のPCMとの相関でイベント位置も照合します。WPFとWindows Chromeでのシークを検証し、Chromeで本編を等速で最後まで再生します。Chromeは専用プロファイルの再生タブをアクティブにし、検証中だけWindowsの待機を抑制します。
+
+F001のゲーム内時間を飛ばす位置は焼き込み字幕とSRTに表示します。最後の評価上限の状態を2秒間表示してから、走行を伴うクレジットへ移ります。番外編は300秒のPhase 8完成版を同じSHA-256でコピーします。`outputs/phase8-2/index.html` が視聴入口です。 [Phase 8.2実測報告](PHASE_8_2_REPORT.md)

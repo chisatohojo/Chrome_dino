@@ -81,6 +81,8 @@ window.cinema = (() => {
     },
     status() {
       return {position:v.currentTime, duration:v.duration, quality:window.longRecord || null,
+              paused:v.paused, readyState:v.readyState, networkState:v.networkState,
+              buffered:Array.from({length:v.buffered.length}, (_,i)=>[v.buffered.start(i),v.buffered.end(i)]),
               events, error:v.error ? {code:v.error.code,message:v.error.message} : null};
     }
   };
@@ -106,7 +108,7 @@ def check_motion(rows):
         raise ValueError("Chrome video playback did not present ascending decoded frames")
 
 
-def player(root, name, proof, endurance, seek_times=None):
+def player(root, name, proof, endurance, seek_times=None, *, foreground_media=False):
     target = root / "renders" / f"{name}.mp4"
     if digest_file(target) != proof["sha256"]:
         raise ValueError("MP4 differs from the verified render")
@@ -119,10 +121,12 @@ def player(root, name, proof, endurance, seek_times=None):
 <video width="800" height="450" muted playsinline preload="auto" src="../renders/{name}.mp4"></video>
 """,
     )
-    with ChromeDinoBrowser() as browser:
+    with ChromeDinoBrowser(foreground_media=foreground_media) as browser:
         require_build(browser.identity)
         browser._socket.settimeout(12)
         browser._cdp("Page.navigate", {"url": page.absolute().as_uri()})
+        if foreground_media:
+            browser._cdp("Page.bringToFront")
         deadline = monotonic() + 5
         while not browser.evaluate("Boolean(document.querySelector('video'))"):
             if monotonic() > deadline:
@@ -157,7 +161,11 @@ def player(root, name, proof, endurance, seek_times=None):
                 if state["quality"].get("ended"):
                     break
                 if state["error"] or monotonic() > until:
-                    raise RuntimeError("continuous Chrome playback stopped before the end")
+                    save_json(root / "verification" / f"{name}-chrome-stall.json", state)
+                    raise RuntimeError(
+                        f"continuous Chrome playback stopped at {state['position']:.3f}s: "
+                        f"{state['error'] or state['events']}"
+                    )
                 step = int(state["position"] // 30)
                 if step != checkpoint:
                     checkpoint = step
@@ -169,6 +177,7 @@ def player(root, name, proof, endurance, seek_times=None):
                 "end_position": state["position"],
             }
             if abs(state["position"] - total) > 1 / 60 or state["quality"]["frameGap"] > 0.25:
+                save_json(root / "verification" / f"{name}-chrome-stall.json", state)
                 raise ValueError("Chrome long playback has a gap or an incorrect ending")
     return result
 

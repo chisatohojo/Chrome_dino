@@ -45,7 +45,7 @@ def find_chrome(executable: str | Path | None = None) -> str:
 class ChromeDinoBrowser:
     """Native episode backend. Protocol calls are synchronous and process-local."""
 
-    def __init__(self, executable: str | Path | None = None) -> None:
+    def __init__(self, executable: str | Path | None = None, *, foreground_media=False) -> None:
         from websocket import create_connection
 
         binary = find_chrome(executable)
@@ -60,7 +60,14 @@ class ChromeDinoBrowser:
                     binary,
                     "--headless=new",
                     "--disable-background-networking",
-                    "--disable-gpu",
+                    *(
+                        (
+                            "--disable-background-timer-throttling",
+                            "--disable-renderer-backgrounding",
+                        )
+                        if foreground_media
+                        else ("--disable-gpu",)
+                    ),
                     "--no-first-run",
                     "--no-default-browser-check",
                     "--mute-audio",

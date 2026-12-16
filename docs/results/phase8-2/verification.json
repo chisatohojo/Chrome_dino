@@ -1,0 +1,2614 @@
+{
+  "artifacts": [
+    {
+      "bytes": 7331,
+      "file": "index.html",
+      "sha256": "054449f7d70088fb4b7a36ee9abe8c3a4b3d2b9ddb6f0f97cb127153265e9429"
+    },
+    {
+      "bytes": 193859788,
+      "file": "renders/chrome-dino-ai-recut.mp4",
+      "sha256": "efc6f35665355edac0398e9959eec3eaa9c6bbe63053c572e9893400e6cc36a5"
+    },
+    {
+      "bytes": 132920604,
+      "file": "renders/chrome-dino-ai-endurance.mp4",
+      "sha256": "e655bae5b040f34b8c65c96e956ae1193c83270d1c5a2e019a74f2616cb3913b"
+    },
+    {
+      "bytes": 146962104,
+      "file": "previews/chrome-dino-ai-recut-720p.mp4",
+      "sha256": "290864e8e1700eeda2c8e208cdc396e65e950ef26977ae0f2d03305567f2f59b"
+    },
+    {
+      "bytes": 4783,
+      "file": "subtitles/ja.srt",
+      "sha256": "47487c9007e24e75005b606a78b9811805ecf01226e1699c181d177bd56d763f"
+    },
+    {
+      "bytes": 267,
+      "file": "publishing/chapters.txt",
+      "sha256": "3ab5900d33765b95e81eee928cd4b6a0585876d0b88923c5ea8969a3320e6466"
+    },
+    {
+      "bytes": 926,
+      "file": "publishing/chapters.json",
+      "sha256": "cae978dbbcb5438abb6ac55541172d1390b3c495fa36becff3fa01dd34f5982e"
+    },
+    {
+      "bytes": 68,
+      "file": "publishing/title.txt",
+      "sha256": "27caa912fb07a172b052dc9426c46ba6418f6757cf1b82d567215fe58523329e"
+    },
+    {
+      "bytes": 1736,
+      "file": "publishing/description.txt",
+      "sha256": "492001c4930f0423203e7a85237211ae37734df4f8b612f707e5556e9a9b62ed"
+    },
+    {
+      "bytes": 2661,
+      "file": "publishing/credits-and-rights.md",
+      "sha256": "db67ad31433811d6d52efbe14ae1dbdd023e3314ad737e97eac0e889e3a9d690"
+    },
+    {
+      "bytes": 116919,
+      "file": "thumbnails/ghost-survival.png",
+      "sha256": "5bfc8139c738145184fe081a766e6f366b019eb709ebc2b2449fb86fd59f773f"
+    },
+    {
+      "bytes": 3969,
+      "file": "verification/playback.json",
+      "sha256": "fa14b20d9ae7f17599d8f2dffab39739d4d76f4d0d5c1c659bd91f4ade80676c"
+    },
+    {
+      "bytes": 105370,
+      "file": "verification/edit.json",
+      "sha256": "e672fafc5714ba8d540de05467bd8bb93db844ecff74acd741c938b86c8043c0"
+    },
+    {
+      "bytes": 548,
+      "file": "verification/local-viewer.json",
+      "sha256": "faaac86732cc265eb31cd605cc3a56d13eb5f1cb80c3e9f89906d1f6c347d94b"
+    },
+    {
+      "bytes": 3684,
+      "file": "verification/frames.json",
+      "sha256": "ff3f736d3077febe1a98c143e7ebfb7a697da5f2c3cff82eb9a34eafa415ad42"
+    },
+    {
+      "bytes": 1597,
+      "file": "manifests/preservation.json",
+      "sha256": "5be437d8541ea857aa588ed490a27d911619959302af10cc11914b3595a63a69"
+    },
+    {
+      "bytes": 818999,
+      "file": "timeline/frame-map.jsonl.gz",
+      "sha256": "631c037dad8c3df3469866f08b6793ccf1d5ba60ff73c90ecb3ebd5992f22aa7"
+    },
+    {
+      "bytes": 327407,
+      "file": "previews/frames/01-opening-start.png",
+      "sha256": "80908464c033663dfd04dd8134f0332b44b0428e5a765d4144b24f5cabc98e17"
+    },
+    {
+      "bytes": 316953,
+      "file": "previews/frames/02-opening-start.png",
+      "sha256": "4b07a91da6cc623a2b80c3d039d8995609133be36ac526bb8fe5496f8eeaa915"
+    },
+    {
+      "bytes": 312502,
+      "file": "previews/frames/03-opening-start.png",
+      "sha256": "6aca630bb9273fdc1d2da79b41cf2e3b8b060b6f4a34c837aca319be08ec6b0c"
+    },
+    {
+      "bytes": 323898,
+      "file": "previews/frames/04-dqn-early.png",
+      "sha256": "95a00f3c437666a535d545c4cb63aceddcf7d666aad84689adbad59137630e34"
+    },
+    {
+      "bytes": 312713,
+      "file": "previews/frames/05-dqn-turn.png",
+      "sha256": "079dcb284c029833411ed51bf8074e1b223d65d44eb04b76f14877a951be2a9e"
+    },
+    {
+      "bytes": 268227,
+      "file": "previews/frames/06-held-exploration.png",
+      "sha256": "bd921d09d36a634c3f69a7da5773d9a690ba20d829c19ae43a56f81b9683fdb4"
+    },
+    {
+      "bytes": 275488,
+      "file": "previews/frames/07-per-cohort.png",
+      "sha256": "29a300249c5cc155aaf91a352f15704e494cc49023c5361566036ff512512b28"
+    },
+    {
+      "bytes": 315926,
+      "file": "previews/frames/08-ga93.png",
+      "sha256": "9ded0830f8b473ff04049a28848492af81223c292849f0feb4e755e7e95c3691"
+    },
+    {
+      "bytes": 305801,
+      "file": "previews/frames/09-ga94.png",
+      "sha256": "f7dd5cb0d120e8b2f55d3924b29ef93557f91c11958ea9a64b8174f2e94a9c39"
+    },
+    {
+      "bytes": 377246,
+      "file": "previews/frames/10-neat44.png",
+      "sha256": "f0c35ae4f4a68cd4c28978ad6714a6800bfd7327aaf3c5d241276cef76e4d46e"
+    },
+    {
+      "bytes": 371459,
+      "file": "previews/frames/11-cnn-success.png",
+      "sha256": "b7085ff4b5bf6682c30884ea99c4aa15dbfa7ed6be791fcd7c139f8e95cf68b1"
+    },
+    {
+      "bytes": 301057,
+      "file": "previews/frames/12-cnn-night.png",
+      "sha256": "b95a6d9552886a5237e3764d8ddd0ff10a1ea935111834e8acf8ea4b4f9a90ae"
+    },
+    {
+      "bytes": 238905,
+      "file": "previews/frames/13-million.png",
+      "sha256": "0d8a2d2f44083cfc5f5d16e2b3d668a86071cd8950b308ab20a110a55223ad29"
+    },
+    {
+      "bytes": 193365,
+      "file": "previews/frames/14-double-budget.png",
+      "sha256": "a09a3d2f80e4ca9147ca1bbc2e783d93abf0f5f5db1d8849f527914c201714b0"
+    },
+    {
+      "bytes": 387573,
+      "file": "previews/frames/15-f001-night.png",
+      "sha256": "b5255a19b9cca2affe2a990b5076b070c63e0be61c7a544ce282e2458ec8328a"
+    },
+    {
+      "bytes": 212352,
+      "file": "previews/frames/16-f001-finish.png",
+      "sha256": "8499f4f16c3369c189cfa9e556a14214b314afa729e075b21b89646a2ece952b"
+    }
+  ],
+  "artwork": {
+    "frames": [
+      {
+        "file": "previews/frames/01-opening-start.png",
+        "frame": 30,
+        "label": "24体のスタート",
+        "sha256": "80908464c033663dfd04dd8134f0332b44b0428e5a765d4144b24f5cabc98e17"
+      },
+      {
+        "file": "previews/frames/02-opening-start.png",
+        "frame": 276,
+        "label": "最初の衝突・6体脱落",
+        "sha256": "4b07a91da6cc623a2b80c3d039d8995609133be36ac526bb8fe5496f8eeaa915"
+      },
+      {
+        "file": "previews/frames/03-opening-start.png",
+        "frame": 318,
+        "label": "赤い残像は生存数の集計外",
+        "sha256": "6aca630bb9273fdc1d2da79b41cf2e3b8b060b6f4a34c837aca319be08ec6b0c"
+      },
+      {
+        "file": "previews/frames/04-dqn-early.png",
+        "frame": 2659,
+        "label": "DQN-Cの14保存点",
+        "sha256": "95a00f3c437666a535d545c4cb63aceddcf7d666aad84689adbad59137630e34"
+      },
+      {
+        "file": "previews/frames/05-dqn-turn.png",
+        "frame": 5879,
+        "label": "DQN-C・30万遷移点の終端",
+        "sha256": "079dcb284c029833411ed51bf8074e1b223d65d44eb04b76f14877a951be2a9e"
+      },
+      {
+        "file": "previews/frames/06-held-exploration.png",
+        "frame": 6905,
+        "label": "学習時の探索記録",
+        "sha256": "bd921d09d36a634c3f69a7da5773d9a690ba20d829c19ae43a56f81b9683fdb4"
+      },
+      {
+        "file": "previews/frames/07-per-cohort.png",
+        "frame": 9950,
+        "label": "HDDQNとPERの共通コース",
+        "sha256": "29a300249c5cc155aaf91a352f15704e494cc49023c5361566036ff512512b28"
+      },
+      {
+        "file": "previews/frames/08-ga93.png",
+        "frame": 13830,
+        "label": "GA-Cの32個体",
+        "sha256": "9ded0830f8b473ff04049a28848492af81223c292849f0feb4e755e7e95c3691"
+      },
+      {
+        "file": "previews/frames/09-ga94.png",
+        "frame": 14490,
+        "label": "GA-Cの第94世代",
+        "sha256": "f7dd5cb0d120e8b2f55d3924b29ef93557f91c11958ea9a64b8174f2e94a9c39"
+      },
+      {
+        "file": "previews/frames/10-neat44.png",
+        "frame": 16020,
+        "label": "NEAT-Bの親子と構造変異",
+        "sha256": "f0c35ae4f4a68cd4c28978ad6714a6800bfd7327aaf3c5d241276cef76e4d46e"
+      },
+      {
+        "file": "previews/frames/11-cnn-success.png",
+        "frame": 18420,
+        "label": "CNNの画像入力と全層の反応",
+        "sha256": "b7085ff4b5bf6682c30884ea99c4aa15dbfa7ed6be791fcd7c139f8e95cf68b1"
+      },
+      {
+        "file": "previews/frames/12-cnn-night.png",
+        "frame": 20159,
+        "label": "CNNの夜間走行",
+        "sha256": "b95a6d9552886a5237e3764d8ddd0ff10a1ea935111834e8acf8ea4b4f9a90ae"
+      },
+      {
+        "file": "previews/frames/13-million.png",
+        "frame": 22400,
+        "label": "100万遷移枠",
+        "sha256": "0d8a2d2f44083cfc5f5d16e2b3d668a86071cd8950b308ab20a110a55223ad29"
+      },
+      {
+        "file": "previews/frames/14-double-budget.png",
+        "frame": 23460,
+        "label": "200万遷移枠",
+        "sha256": "a09a3d2f80e4ca9147ca1bbc2e783d93abf0f5f5db1d8849f527914c201714b0"
+      },
+      {
+        "file": "previews/frames/15-f001-night.png",
+        "frame": 26740,
+        "label": "F001の高速走行",
+        "sha256": "b5255a19b9cca2affe2a990b5076b070c63e0be61c7a544ce282e2458ec8328a"
+      },
+      {
+        "file": "previews/frames/16-f001-finish.png",
+        "frame": 30539,
+        "label": "5,238点・評価上限の結果表示",
+        "sha256": "8499f4f16c3369c189cfa9e556a14214b314afa729e075b21b89646a2ece952b"
+      }
+    ],
+    "movie_sha256": "efc6f35665355edac0398e9959eec3eaa9c6bbe63053c572e9893400e6cc36a5",
+    "thumbnail_sha256": "5bfc8139c738145184fe081a766e6f366b019eb709ebc2b2449fb86fd59f773f"
+  },
+  "endurance": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -70.0,
+      "range_lu": 0.0,
+      "true_peak_dbtp": "-inf"
+    },
+    "audio_rate": 48000,
+    "audio_samples": 14400000,
+    "av_end_difference_samples": 0,
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 17997000,
+    "dts_start": -2000,
+    "duration_s": 300.0,
+    "encoder": "h264_nvenc",
+    "faststart": true,
+    "ffmpeg_versions": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "ffprobe_frames": 18000,
+    "fps": 60,
+    "frames": 18000,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 0,
+    "intentional_hold_or_repeat_frames": 0,
+    "map_sha256": "0d442aeda0ae5f457c703257c883b030fa8d9773b346c2ebeac0a334b6dcf02e",
+    "origin": "phase7/renders/E-endurance.mp4",
+    "pixel_format": "yuv420p",
+    "playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "continuous": {
+        "dropped": 0,
+        "end_position": 300,
+        "ended": true,
+        "events": {
+          "ended": 1,
+          "playing": 1
+        },
+        "frameGap": 0.033334000000024844,
+        "frames": 17996,
+        "last": 299.983333,
+        "reports": 15766,
+        "start": 910.8000000119209,
+        "wallSeconds": 300.042
+      },
+      "opened": {
+        "clips": [
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.166667,
+            11
+          ]
+        ],
+        "duration": 300,
+        "height": 1080,
+        "width": 1920
+      },
+      "player_check_rev": 2,
+      "seeks": [
+        {
+          "requested": 51.00000000000001,
+          "samples": [
+            [
+              51.033333,
+              14
+            ],
+            [
+              51.05,
+              15
+            ],
+            [
+              51.066667,
+              16
+            ]
+          ]
+        },
+        {
+          "requested": 153,
+          "samples": [
+            [
+              153.016667,
+              18
+            ],
+            [
+              153.05,
+              20
+            ],
+            [
+              153.083333,
+              22
+            ]
+          ]
+        },
+        {
+          "requested": 249,
+          "samples": [
+            [
+              249.033333,
+              25
+            ],
+            [
+              249.05,
+              26
+            ],
+            [
+              249.083333,
+              28
+            ]
+          ]
+        },
+        {
+          "requested": 299.5,
+          "samples": [
+            [
+              299.516667,
+              30
+            ],
+            [
+              299.533333,
+              31
+            ],
+            [
+              299.55,
+              32
+            ]
+          ]
+        }
+      ],
+      "sha256": "e655bae5b040f34b8c65c96e956ae1193c83270d1c5a2e019a74f2616cb3913b",
+      "windows_standard": {
+        "available": true,
+        "duration": 300,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 60.2068121,
+            "target": 60
+          },
+          {
+            "played": 150.2051247,
+            "target": 150
+          },
+          {
+            "played": 240.1791456,
+            "target": 240
+          }
+        ],
+        "validated": true
+      }
+    },
+    "profile": "High",
+    "pts_final": 17999000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "721f824a87d591b58b475df907e3c0f84c830d21fb039a0731f19a25dcf46928",
+    "render_seconds": 391.51168419999885,
+    "resource_samples": 385,
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 913.08203125,
+        "median": 906.2734375,
+        "min": 898.83203125
+      },
+      "system_available_mib": {
+        "max": 2766.56640625,
+        "median": 2363.15234375,
+        "min": 1719.63671875
+      },
+      "system_cpu_pct": {
+        "max": 51.1,
+        "median": 11.6,
+        "min": 7.3
+      }
+    },
+    "reused_phase8": true,
+    "run": {
+      "action_sha256": "8992903047585f2d3c6d1267ab80205c4310cd81bd4064856fd679c261f4813a",
+      "course": "F001",
+      "frames": 18001,
+      "model_sha256": "e6004d7780fbc18f9da369fea6e5d8bed5ae3d25ee012de7572afc69e77a8ef9",
+      "reason": "step_limit",
+      "record": "end",
+      "reward": 569.5074990001086,
+      "score": 5238,
+      "tick": 18000,
+      "trajectory_sha256": "16d71ec41265dfac6568b2bca0d639ac46953300561c86a332e19c2c4eb99e42"
+    },
+    "scenes": [
+      {
+        "frames": 18000,
+        "id": "entire-run",
+        "sources": [
+          {
+            "asset": "per-d-limit",
+            "end": 18000,
+            "rate": "1",
+            "start": 1,
+            "tail_hold": false
+          }
+        ]
+      }
+    ],
+    "sha256": "e655bae5b040f34b8c65c96e956ae1193c83270d1c5a2e019a74f2616cb3913b",
+    "size_bytes": 132920604,
+    "source_config": "configs/cinema/E-endurance.json",
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 94.03113759998814,
+    "verified_reuse": true,
+    "video_codec": "h264",
+    "width": 1920
+  },
+  "master": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -30.1,
+      "range_lu": 1.7,
+      "true_peak_dbtp": -13.6
+    },
+    "audio_rate": 48000,
+    "audio_samples": 25104000,
+    "av_end_difference_samples": 0,
+    "chapters": [
+      {
+        "end": 2640,
+        "frame": 0,
+        "id": "opening",
+        "title": "24体、同時スタート"
+      },
+      {
+        "end": 5880,
+        "frame": 2640,
+        "id": "dqn",
+        "title": "DQN-Cの14保存点"
+      },
+      {
+        "end": 13560,
+        "frame": 5880,
+        "id": "improvements",
+        "title": "探索と経験再生の工夫"
+      },
+      {
+        "end": 16440,
+        "frame": 13560,
+        "id": "evolution",
+        "title": "32個体の世代交代"
+      },
+      {
+        "end": 21720,
+        "frame": 16440,
+        "id": "pixels",
+        "title": "画面を見て学ぶCNN"
+      },
+      {
+        "end": 25020,
+        "frame": 21720,
+        "id": "comparison",
+        "title": "凍結した128コース比較"
+      },
+      {
+        "end": 30540,
+        "frame": 25020,
+        "id": "endurance",
+        "title": "PER-D・F001の高速走行"
+      },
+      {
+        "end": 31380,
+        "frame": 30540,
+        "id": "ending",
+        "title": "走行と研究の記録"
+      }
+    ],
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 31377000,
+    "dts_start": -2000,
+    "duration_s": 523.0,
+    "faststart": true,
+    "fps": 60,
+    "frames": 31380,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 54,
+    "intentional_hold_or_repeat_frames": 2650,
+    "pixel_format": "yuv420p",
+    "profile": "High",
+    "pts_final": 31379000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "sha256": "efc6f35665355edac0398e9959eec3eaa9c6bbe63053c572e9893400e6cc36a5",
+    "unexpected_identical_frames": 0,
+    "video_codec": "h264",
+    "width": 1920
+  },
+  "playback": {
+    "chrome": {
+      "product": "Chrome/158.0.8127.108",
+      "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+    },
+    "continuous": {
+      "dropped": 2129,
+      "end_position": 523,
+      "ended": true,
+      "events": {
+        "ended": 1,
+        "playing": 1
+      },
+      "frameGap": 0.08333300000003874,
+      "frames": 31376,
+      "last": 522.983333,
+      "reports": 23756,
+      "start": 1904.7000000476837,
+      "wallSeconds": 532.2803999999761
+    },
+    "earlier_attempt_stalled": true,
+    "opened": {
+      "clips": [
+        [
+          0.05,
+          2
+        ],
+        [
+          0.116667,
+          3
+        ],
+        [
+          0.133333,
+          4
+        ],
+        [
+          0.15,
+          5
+        ],
+        [
+          0.183333,
+          7
+        ],
+        [
+          0.2,
+          8
+        ],
+        [
+          0.216667,
+          9
+        ],
+        [
+          0.233333,
+          10
+        ]
+      ],
+      "duration": 523,
+      "height": 1080,
+      "width": 1920
+    },
+    "seeks": [
+      {
+        "requested": 0.25,
+        "samples": [
+          [
+            0.266667,
+            12
+          ],
+          [
+            0.283333,
+            13
+          ],
+          [
+            0.3,
+            14
+          ]
+        ]
+      },
+      {
+        "requested": 44.25,
+        "samples": [
+          [
+            44.266667,
+            16
+          ],
+          [
+            44.283333,
+            17
+          ],
+          [
+            44.3,
+            18
+          ]
+        ]
+      },
+      {
+        "requested": 98.25,
+        "samples": [
+          [
+            98.266667,
+            20
+          ],
+          [
+            98.283333,
+            21
+          ],
+          [
+            98.316667,
+            23
+          ]
+        ]
+      },
+      {
+        "requested": 226.25,
+        "samples": [
+          [
+            226.266667,
+            25
+          ],
+          [
+            226.283333,
+            26
+          ],
+          [
+            226.3,
+            27
+          ]
+        ]
+      },
+      {
+        "requested": 274.25,
+        "samples": [
+          [
+            274.283333,
+            30
+          ],
+          [
+            274.3,
+            31
+          ],
+          [
+            274.316667,
+            32
+          ]
+        ]
+      },
+      {
+        "requested": 362.25,
+        "samples": [
+          [
+            362.283333,
+            35
+          ],
+          [
+            362.3,
+            36
+          ],
+          [
+            362.316667,
+            37
+          ]
+        ]
+      },
+      {
+        "requested": 417.25,
+        "samples": [
+          [
+            417.266667,
+            39
+          ],
+          [
+            417.283333,
+            40
+          ],
+          [
+            417.3,
+            41
+          ]
+        ]
+      },
+      {
+        "requested": 509.25,
+        "samples": [
+          [
+            509.266667,
+            44
+          ],
+          [
+            509.283333,
+            45
+          ],
+          [
+            509.3,
+            46
+          ]
+        ]
+      },
+      {
+        "requested": 261.5,
+        "samples": [
+          [
+            261.516667,
+            48
+          ],
+          [
+            261.533333,
+            49
+          ],
+          [
+            261.566667,
+            51
+          ]
+        ]
+      },
+      {
+        "requested": 522.5,
+        "samples": [
+          [
+            522.533333,
+            54
+          ],
+          [
+            522.55,
+            55
+          ],
+          [
+            522.566667,
+            56
+          ]
+        ]
+      }
+    ],
+    "sha256": "efc6f35665355edac0398e9959eec3eaa9c6bbe63053c572e9893400e6cc36a5",
+    "windows_keep_awake": true,
+    "wpf": {
+      "available": true,
+      "duration": 523,
+      "engine": "Windows WPF MediaPlayer",
+      "legacy": null,
+      "seeks": [
+        {
+          "played": 104.88820799999999,
+          "target": 104.60000000000001
+        },
+        {
+          "played": 261.6958331,
+          "target": 261.5
+        },
+        {
+          "played": 418.7093329,
+          "target": 418.40000000000003
+        }
+      ],
+      "validated": true
+    }
+  },
+  "preservation": {
+    "approved": {
+      "impact": {
+        "A-ghost-survival": "bd46605e7c885982dd6d8cf25c48b911c45ea1a34d526a6c5c65ce3cb1d642ad",
+        "D-opening-90s": "1dc25a454e0c02f20ba6802560beb24a535eea1d0c4641735d957517d3c36a89"
+      },
+      "phase8": 22,
+      "phase8-1": 19
+    },
+    "checkpoint_bytes": 68851605580,
+    "checkpoint_index_sha256": "3df31dbb441205c08c0657fb96e0abf06f6a70cbf95aa3b635976763c79afbf5",
+    "checkpoints_hashed": 2726,
+    "historical_bytes": 71662291691,
+    "historical_files": 104382,
+    "historical_paths_sizes_mtimes_sha256": "a182b5e6a288d459c64e7f1fa13e7e836d7a3ceb63b27545646a30b384044d92",
+    "phase6_public_sha256": {
+      "audit.json": "232605edabc730ebd87b6691ac80cf60165863b95b497212ca5b6b7f3225cef6",
+      "benchmark.json": "b9518701df27ec34367dc5ee57f32b52953c9a606d363fc7b567cfe14c22c3a3",
+      "freeze-receipt.json": "db40f37dd2893f8c2158fa044ed449e4003fa744ce9d2803da4bb443d01f6b6e",
+      "frozen.json": "f70080af8619f693bad72a49dcc565983b02ab5f6f06f4d8541323d7f91ee36d",
+      "learning.json": "216bdf30b92b1451c2c6e3898a0ece87a5be3465634f4aa4faffbc2eb9fd1c2f",
+      "metrics.json": "e7f51a3d4df6f5464dbd20f19403e54bd3e46ceeca8cc75945d17b3bb7cea199",
+      "paired.json": "cb334a7a20ef1b5f43c4c0ca893e9f78e0a5d854b0420dc867ac89618bbeb4d1",
+      "scores.csv": "152cd9c8482e6d12c67fc4901e638d91acd4ee8f56743367390580af70ccd7c5",
+      "video-assets.json": "74cec4ac78954616c88fea71f7e5e671cad616baa33476ba72b3604e810f243e"
+    },
+    "phase7_artifacts_hashed": 50,
+    "phase7_inventory_sha256": "55e8e7e2e460a2bf6b49e2ba625c80885fbc3febad67e571f6f3a6d23ccf1b06"
+  },
+  "preview": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -30.1,
+      "range_lu": 1.7,
+      "true_peak_dbtp": -13.6
+    },
+    "audio_rate": 48000,
+    "audio_samples": 25104000,
+    "av_end_difference_samples": 0,
+    "chapters": [
+      {
+        "end": 2640,
+        "frame": 0,
+        "id": "opening",
+        "title": "24体、同時スタート"
+      },
+      {
+        "end": 5880,
+        "frame": 2640,
+        "id": "dqn",
+        "title": "DQN-Cの14保存点"
+      },
+      {
+        "end": 13560,
+        "frame": 5880,
+        "id": "improvements",
+        "title": "探索と経験再生の工夫"
+      },
+      {
+        "end": 16440,
+        "frame": 13560,
+        "id": "evolution",
+        "title": "32個体の世代交代"
+      },
+      {
+        "end": 21720,
+        "frame": 16440,
+        "id": "pixels",
+        "title": "画面を見て学ぶCNN"
+      },
+      {
+        "end": 25020,
+        "frame": 21720,
+        "id": "comparison",
+        "title": "凍結した128コース比較"
+      },
+      {
+        "end": 30540,
+        "frame": 25020,
+        "id": "endurance",
+        "title": "PER-D・F001の高速走行"
+      },
+      {
+        "end": 31380,
+        "frame": 30540,
+        "id": "ending",
+        "title": "走行と研究の記録"
+      }
+    ],
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 31377000,
+    "dts_start": -2000,
+    "duration_s": 523.0,
+    "faststart": true,
+    "fps": 60,
+    "frames": 31380,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 720,
+    "identical_decoded_neighbors": 53,
+    "intentional_hold_or_repeat_frames": 2650,
+    "pixel_format": "yuv420p",
+    "profile": "High",
+    "pts_final": 31379000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "sha256": "290864e8e1700eeda2c8e208cdc396e65e950ef26977ae0f2d03305567f2f59b",
+    "unexpected_identical_frames": 0,
+    "video_codec": "h264",
+    "width": 1280
+  },
+  "tests": {
+    "dependencies": "No broken requirements found.",
+    "format": "184 files already formatted",
+    "initial_cnn_pixel_mismatch": true,
+    "machine": {
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "logical_cpus": 24,
+      "os": "Windows",
+      "physical_cpus": 16,
+      "ram_gib": 15.65
+    },
+    "pytest": "233 passed, 1 warning in 86.62s (0:01:26)",
+    "ruff": "All checks passed!"
+  },
+  "timeline": {
+    "audio_cues_sha256": "e56cfbf8c3b200b4c39520150a4082944186fd8cff1639e6d4648cfa5356f49f",
+    "audio_sync": {
+      "aac_decoder_tail_padding_samples": 0,
+      "aac_packets": 24517,
+      "aac_priming_samples": 1024,
+      "chapter_boundaries": [
+        {
+          "change_rms_db": 3.1,
+          "frame": 2640
+        },
+        {
+          "change_rms_db": 2.41,
+          "frame": 5880
+        },
+        {
+          "change_rms_db": -0.08,
+          "frame": 13560
+        },
+        {
+          "change_rms_db": -2.37,
+          "frame": 16440
+        },
+        {
+          "change_rms_db": 0.0,
+          "frame": 21720
+        },
+        {
+          "change_rms_db": 0.47,
+          "frame": 25020
+        },
+        {
+          "change_rms_db": 0.81,
+          "frame": 30540
+        }
+      ],
+      "compared_cues": [
+        {
+          "correlation": 1.0,
+          "frame": 30419,
+          "lag_samples": 0,
+          "sample": 24335200,
+          "shot": "f001-finish",
+          "sound": "limit",
+          "source_tick": 18000
+        },
+        {
+          "correlation": 0.99999,
+          "frame": 5181,
+          "lag_samples": 0,
+          "sample": 4144800,
+          "shot": "dqn-turn",
+          "sound": "jump",
+          "source_tick": 2856
+        },
+        {
+          "correlation": 0.99999,
+          "frame": 19345,
+          "lag_samples": 0,
+          "sample": 15476000,
+          "shot": "cnn-night",
+          "sound": "jump",
+          "source_tick": 3396
+        },
+        {
+          "correlation": 1.0,
+          "frame": 31370,
+          "lag_samples": 0,
+          "sample": 25096000,
+          "shot": "credits-live",
+          "sound": "jump",
+          "source_tick": 11830
+        },
+        {
+          "correlation": 1.0,
+          "frame": 270,
+          "lag_samples": 0,
+          "sample": 216000,
+          "shot": "opening-start",
+          "sound": "dropout",
+          "source_tick": 270
+        },
+        {
+          "correlation": 0.99999,
+          "frame": 9863,
+          "lag_samples": 0,
+          "sample": 7890400,
+          "shot": "per-cohort",
+          "sound": "dropout",
+          "source_tick": 2163
+        },
+        {
+          "correlation": 1.0,
+          "frame": 16409,
+          "lag_samples": 0,
+          "sample": 13127200,
+          "shot": "neat44",
+          "sound": "dropout",
+          "source_tick": 509
+        },
+        {
+          "correlation": 0.99998,
+          "frame": 5879,
+          "lag_samples": 0,
+          "sample": 4703200,
+          "shot": "dqn-turn",
+          "sound": "collision",
+          "source_tick": 3373
+        },
+        {
+          "correlation": 1.0,
+          "frame": 17039,
+          "lag_samples": 0,
+          "sample": 13631200,
+          "shot": "cnn-initial",
+          "sound": "collision",
+          "source_tick": 270
+        },
+        {
+          "correlation": 1.0,
+          "frame": 20879,
+          "lag_samples": 0,
+          "sample": 16703200,
+          "shot": "cnn-still",
+          "sound": "collision",
+          "source_tick": 270
+        }
+      ]
+    },
+    "collision_ticks": [
+      {
+        "count": 6,
+        "frame": 270,
+        "markers": 1,
+        "shot": "opening-start",
+        "survivors": 18,
+        "tick": 270
+      },
+      {
+        "count": 1,
+        "frame": 337,
+        "markers": 1,
+        "shot": "opening-start",
+        "survivors": 17,
+        "tick": 337
+      },
+      {
+        "count": 1,
+        "frame": 390,
+        "markers": 1,
+        "shot": "opening-start",
+        "survivors": 16,
+        "tick": 390
+      },
+      {
+        "count": 1,
+        "frame": 507,
+        "markers": 1,
+        "shot": "opening-start",
+        "survivors": 15,
+        "tick": 507
+      },
+      {
+        "count": 1,
+        "frame": 988,
+        "markers": 1,
+        "shot": "opening-middle",
+        "survivors": 14,
+        "tick": 988
+      },
+      {
+        "count": 1,
+        "frame": 1032,
+        "markers": 1,
+        "shot": "opening-middle",
+        "survivors": 13,
+        "tick": 1032
+      },
+      {
+        "count": 1,
+        "frame": 1104,
+        "markers": 1,
+        "shot": "opening-middle",
+        "survivors": 12,
+        "tick": 1104
+      },
+      {
+        "count": 2,
+        "frame": 1162,
+        "markers": 1,
+        "shot": "opening-middle",
+        "survivors": 10,
+        "tick": 1162
+      },
+      {
+        "count": 1,
+        "frame": 1918,
+        "markers": 1,
+        "shot": "opening-survivors",
+        "survivors": 9,
+        "tick": 1918
+      },
+      {
+        "count": 1,
+        "frame": 2163,
+        "markers": 1,
+        "shot": "opening-survivors",
+        "survivors": 8,
+        "tick": 2163
+      },
+      {
+        "count": 1,
+        "frame": 2241,
+        "markers": 1,
+        "shot": "opening-survivors",
+        "survivors": 7,
+        "tick": 2241
+      },
+      {
+        "count": 1,
+        "frame": 2394,
+        "markers": 1,
+        "shot": "opening-survivors",
+        "survivors": 6,
+        "tick": 2394
+      },
+      {
+        "count": 2,
+        "frame": 2579,
+        "markers": 1,
+        "shot": "opening-survivors",
+        "survivors": 4,
+        "tick": 2579
+      },
+      {
+        "count": 1,
+        "frame": 2659,
+        "markers": 1,
+        "shot": "dqn-early",
+        "survivors": 11,
+        "tick": 337
+      },
+      {
+        "count": 1,
+        "frame": 2712,
+        "markers": 1,
+        "shot": "dqn-early",
+        "survivors": 10,
+        "tick": 390
+      },
+      {
+        "count": 1,
+        "frame": 2829,
+        "markers": 1,
+        "shot": "dqn-early",
+        "survivors": 9,
+        "tick": 507
+      },
+      {
+        "count": 1,
+        "frame": 3310,
+        "markers": 1,
+        "shot": "dqn-early",
+        "survivors": 8,
+        "tick": 988
+      },
+      {
+        "count": 1,
+        "frame": 3354,
+        "markers": 1,
+        "shot": "dqn-early",
+        "survivors": 7,
+        "tick": 1032
+      },
+      {
+        "count": 1,
+        "frame": 3426,
+        "markers": 1,
+        "shot": "dqn-early",
+        "survivors": 6,
+        "tick": 1104
+      },
+      {
+        "count": 2,
+        "frame": 3484,
+        "markers": 1,
+        "shot": "dqn-early",
+        "survivors": 4,
+        "tick": 1162
+      },
+      {
+        "count": 1,
+        "frame": 4563,
+        "markers": 1,
+        "shot": "dqn-survival",
+        "survivors": 3,
+        "tick": 2241
+      },
+      {
+        "count": 1,
+        "frame": 4716,
+        "markers": 1,
+        "shot": "dqn-survival",
+        "survivors": 2,
+        "tick": 2394
+      },
+      {
+        "count": 1,
+        "frame": 4901,
+        "markers": 1,
+        "shot": "dqn-survival",
+        "survivors": 1,
+        "tick": 2579
+      },
+      {
+        "count": 1,
+        "frame": 9618,
+        "markers": 1,
+        "shot": "per-cohort",
+        "survivors": 6,
+        "tick": 1918
+      },
+      {
+        "count": 1,
+        "frame": 9863,
+        "markers": 1,
+        "shot": "per-cohort",
+        "survivors": 5,
+        "tick": 2163
+      },
+      {
+        "count": 1,
+        "frame": 10279,
+        "markers": 1,
+        "shot": "per-cohort",
+        "survivors": 4,
+        "tick": 2579
+      },
+      {
+        "count": 1,
+        "frame": 13829,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 31,
+        "tick": 269
+      },
+      {
+        "count": 6,
+        "frame": 13830,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 25,
+        "tick": 270
+      },
+      {
+        "count": 1,
+        "frame": 13895,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 24,
+        "tick": 335
+      },
+      {
+        "count": 1,
+        "frame": 13897,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 23,
+        "tick": 337
+      },
+      {
+        "count": 1,
+        "frame": 13899,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 22,
+        "tick": 339
+      },
+      {
+        "count": 1,
+        "frame": 13900,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 21,
+        "tick": 340
+      },
+      {
+        "count": 7,
+        "frame": 13950,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 14,
+        "tick": 390
+      },
+      {
+        "count": 1,
+        "frame": 13951,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 13,
+        "tick": 391
+      },
+      {
+        "count": 2,
+        "frame": 14007,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 11,
+        "tick": 447
+      },
+      {
+        "count": 6,
+        "frame": 14067,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 5,
+        "tick": 507
+      },
+      {
+        "count": 1,
+        "frame": 14276,
+        "markers": 1,
+        "shot": "ga93",
+        "survivors": 4,
+        "tick": 716
+      },
+      {
+        "count": 2,
+        "frame": 14609,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 30,
+        "tick": 269
+      },
+      {
+        "count": 1,
+        "frame": 14610,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 29,
+        "tick": 270
+      },
+      {
+        "count": 1,
+        "frame": 14614,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 28,
+        "tick": 274
+      },
+      {
+        "count": 3,
+        "frame": 14675,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 25,
+        "tick": 335
+      },
+      {
+        "count": 1,
+        "frame": 14728,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 24,
+        "tick": 388
+      },
+      {
+        "count": 12,
+        "frame": 14730,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 12,
+        "tick": 390
+      },
+      {
+        "count": 1,
+        "frame": 14731,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 11,
+        "tick": 391
+      },
+      {
+        "count": 1,
+        "frame": 14783,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 10,
+        "tick": 443
+      },
+      {
+        "count": 6,
+        "frame": 14847,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 4,
+        "tick": 507
+      },
+      {
+        "count": 1,
+        "frame": 14856,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 3,
+        "tick": 516
+      },
+      {
+        "count": 1,
+        "frame": 15056,
+        "markers": 1,
+        "shot": "ga94",
+        "survivors": 2,
+        "tick": 716
+      },
+      {
+        "count": 3,
+        "frame": 15389,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 29,
+        "tick": 269
+      },
+      {
+        "count": 12,
+        "frame": 15390,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 17,
+        "tick": 270
+      },
+      {
+        "count": 1,
+        "frame": 15391,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 16,
+        "tick": 271
+      },
+      {
+        "count": 3,
+        "frame": 15392,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 13,
+        "tick": 272
+      },
+      {
+        "count": 2,
+        "frame": 15393,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 11,
+        "tick": 273
+      },
+      {
+        "count": 1,
+        "frame": 15394,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 10,
+        "tick": 274
+      },
+      {
+        "count": 1,
+        "frame": 15395,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 9,
+        "tick": 275
+      },
+      {
+        "count": 3,
+        "frame": 15455,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 6,
+        "tick": 335
+      },
+      {
+        "count": 1,
+        "frame": 15457,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 5,
+        "tick": 337
+      },
+      {
+        "count": 1,
+        "frame": 15459,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 4,
+        "tick": 339
+      },
+      {
+        "count": 1,
+        "frame": 15502,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 3,
+        "tick": 382
+      },
+      {
+        "count": 1,
+        "frame": 15629,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 2,
+        "tick": 509
+      },
+      {
+        "count": 1,
+        "frame": 15634,
+        "markers": 1,
+        "shot": "neat43",
+        "survivors": 1,
+        "tick": 514
+      },
+      {
+        "count": 3,
+        "frame": 16169,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 29,
+        "tick": 269
+      },
+      {
+        "count": 9,
+        "frame": 16170,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 20,
+        "tick": 270
+      },
+      {
+        "count": 2,
+        "frame": 16172,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 18,
+        "tick": 272
+      },
+      {
+        "count": 2,
+        "frame": 16173,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 16,
+        "tick": 273
+      },
+      {
+        "count": 1,
+        "frame": 16174,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 15,
+        "tick": 274
+      },
+      {
+        "count": 1,
+        "frame": 16175,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 14,
+        "tick": 275
+      },
+      {
+        "count": 1,
+        "frame": 16177,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 13,
+        "tick": 277
+      },
+      {
+        "count": 1,
+        "frame": 16234,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 12,
+        "tick": 334
+      },
+      {
+        "count": 4,
+        "frame": 16235,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 8,
+        "tick": 335
+      },
+      {
+        "count": 1,
+        "frame": 16236,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 7,
+        "tick": 336
+      },
+      {
+        "count": 1,
+        "frame": 16237,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 6,
+        "tick": 337
+      },
+      {
+        "count": 1,
+        "frame": 16239,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 5,
+        "tick": 339
+      },
+      {
+        "count": 2,
+        "frame": 16282,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 3,
+        "tick": 382
+      },
+      {
+        "count": 1,
+        "frame": 16346,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 2,
+        "tick": 446
+      },
+      {
+        "count": 1,
+        "frame": 16409,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 1,
+        "tick": 509
+      },
+      {
+        "count": 1,
+        "frame": 16414,
+        "markers": 1,
+        "shot": "neat44",
+        "survivors": 0,
+        "tick": 514
+      }
+    ],
+    "config_sha256": "f515ed1e7da4afe8fd70822311643aa563f649a241a0fb94bf61df080eb01b8f",
+    "exploration_frames": 840,
+    "first_dropout": {
+      "count": 6,
+      "frame": 270,
+      "markers": 1,
+      "shot": "opening-start",
+      "survivors": 18,
+      "tick": 270
+    },
+    "ghost_frames": 9240,
+    "ghost_nn_frames": 7526,
+    "impact_fade_ticks": 54,
+    "map_sha256": "631c037dad8c3df3469866f08b6793ccf1d5ba60ff73c90ecb3ebd5992f22aa7",
+    "native_cnn_frame_sources": 6000,
+    "native_frames": 21300,
+    "native_nn_frame_sources": 21893,
+    "shots": {
+      "cnn-f-late": {
+        "end_frame": 21720,
+        "first": [
+          {
+            "action": 1,
+            "asset": "cnn-f-late",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 143,
+            "tick": 890
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 1,
+            "asset": "cnn-f-late",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 297,
+            "tick": 1729
+          }
+        ],
+        "start_frame": 20880,
+        "transition_frames": 18
+      },
+      "cnn-initial": {
+        "end_frame": 17040,
+        "first": [
+          {
+            "action": 1,
+            "asset": "cnn-d-initial",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "269/599",
+            "score": 0,
+            "tick": 1
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": null,
+            "asset": "cnn-d-initial",
+            "crashed": true,
+            "hold": false,
+            "night": false,
+            "nn": false,
+            "rate": "269/599",
+            "score": 41,
+            "tick": 270
+          }
+        ],
+        "start_frame": 16440,
+        "transition_frames": 18
+      },
+      "cnn-mid": {
+        "end_frame": 18120,
+        "first": [
+          {
+            "action": 1,
+            "asset": "cnn-d-mid",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 97,
+            "tick": 615
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 2,
+            "asset": "cnn-d-mid",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 290,
+            "tick": 1694
+          }
+        ],
+        "start_frame": 17040,
+        "transition_frames": 18
+      },
+      "cnn-night": {
+        "end_frame": 20160,
+        "first": [
+          {
+            "action": 0,
+            "asset": "cnn-d",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "224/899",
+            "score": 649,
+            "tick": 3375
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": null,
+            "asset": "cnn-d",
+            "crashed": true,
+            "hold": false,
+            "night": true,
+            "nn": false,
+            "rate": "224/899",
+            "score": 702,
+            "tick": 3599
+          }
+        ],
+        "start_frame": 19260,
+        "transition_frames": 18
+      },
+      "cnn-still": {
+        "end_frame": 20880,
+        "first": [
+          {
+            "action": 0,
+            "asset": "cnn-e-initial",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "239/719",
+            "score": 5,
+            "tick": 31
+          },
+          {
+            "action": 0,
+            "asset": "cnn-e",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "239/719",
+            "score": 5,
+            "tick": 31
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": null,
+            "asset": "cnn-e-initial",
+            "crashed": true,
+            "hold": false,
+            "night": false,
+            "nn": false,
+            "rate": "239/719",
+            "score": 41,
+            "tick": 270
+          },
+          {
+            "action": null,
+            "asset": "cnn-e",
+            "crashed": true,
+            "hold": false,
+            "night": false,
+            "nn": false,
+            "rate": "239/719",
+            "score": 41,
+            "tick": 270
+          }
+        ],
+        "start_frame": 20160,
+        "transition_frames": 18
+      },
+      "cnn-success": {
+        "end_frame": 19260,
+        "first": [
+          {
+            "action": 2,
+            "asset": "cnn-d",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 350,
+            "tick": 2000
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 2,
+            "asset": "cnn-d",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 594,
+            "tick": 3139
+          }
+        ],
+        "start_frame": 18120,
+        "transition_frames": 18
+      },
+      "credits-live": {
+        "end_frame": 31380,
+        "first": [
+          {
+            "action": 1,
+            "asset": "rule-v2",
+            "crashed": false,
+            "hold": false,
+            "night": true,
+            "nn": true,
+            "rate": "1",
+            "score": 2963,
+            "tick": 11000
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 1,
+            "asset": "rule-v2",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 3235,
+            "tick": 11839
+          }
+        ],
+        "start_frame": 30540,
+        "transition_frames": 18
+      },
+      "double": {
+        "end_frame": 6720,
+        "first": [
+          {
+            "action": 0,
+            "asset": "ddqn-c",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 263,
+            "tick": 1550
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 1,
+            "asset": "ddqn-c",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 430,
+            "tick": 2389
+          }
+        ],
+        "start_frame": 5880,
+        "transition_frames": 18
+      },
+      "double-budget": {
+        "end_frame": 24240,
+        "first": [
+          {
+            "action": 1,
+            "asset": "neat-c",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "2/5",
+            "score": 0,
+            "tick": 0
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 1,
+            "asset": "neat-c",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "2/5",
+            "score": 67,
+            "tick": 431
+          }
+        ],
+        "start_frame": 23160,
+        "transition_frames": 18
+      },
+      "dqn-early": {
+        "end_frame": 3840,
+        "first": 318,
+        "group": "B",
+        "last": 1517,
+        "start_frame": 2640,
+        "transition_frames": 18
+      },
+      "dqn-survival": {
+        "end_frame": 5160,
+        "first": 1518,
+        "group": "B",
+        "last": 2837,
+        "start_frame": 3840,
+        "transition_frames": 0
+      },
+      "dqn-turn": {
+        "end_frame": 5880,
+        "first": [
+          {
+            "action": 0,
+            "asset": "dqn-c",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "532/719",
+            "score": 527,
+            "tick": 2841
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": null,
+            "asset": "dqn-c",
+            "crashed": true,
+            "hold": false,
+            "night": false,
+            "nn": false,
+            "rate": "532/719",
+            "score": 648,
+            "tick": 3373
+          }
+        ],
+        "start_frame": 5160,
+        "transition_frames": 18
+      },
+      "f001-95": {
+        "end_frame": 26340,
+        "first": [
+          {
+            "action": 2,
+            "asset": "per-d-limit",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 1261,
+            "tick": 5700
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 2,
+            "asset": "per-d-limit",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 1669,
+            "tick": 7019
+          }
+        ],
+        "start_frame": 25020,
+        "transition_frames": 18
+      },
+      "f001-finish": {
+        "end_frame": 30540,
+        "first": [
+          {
+            "action": 2,
+            "asset": "per-d-limit",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 4770,
+            "tick": 16561
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": null,
+            "asset": "per-d-limit",
+            "crashed": false,
+            "hold": true,
+            "night": false,
+            "nn": false,
+            "rate": "1",
+            "score": 5238,
+            "tick": 18000
+          }
+        ],
+        "start_frame": 28980,
+        "transition_frames": 18
+      },
+      "f001-later": {
+        "end_frame": 28980,
+        "first": [
+          {
+            "action": 1,
+            "asset": "per-d-limit",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 4003,
+            "tick": 14200
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 2,
+            "asset": "per-d-limit",
+            "crashed": false,
+            "hold": false,
+            "night": true,
+            "nn": true,
+            "rate": "1",
+            "score": 4431,
+            "tick": 15519
+          }
+        ],
+        "start_frame": 27660,
+        "transition_frames": 18
+      },
+      "f001-night": {
+        "end_frame": 27660,
+        "first": [
+          {
+            "action": 1,
+            "asset": "per-d-limit",
+            "crashed": false,
+            "hold": false,
+            "night": true,
+            "nn": true,
+            "rate": "1",
+            "score": 2280,
+            "tick": 8900
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 1,
+            "asset": "per-d-limit",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 2709,
+            "tick": 10219
+          }
+        ],
+        "start_frame": 26340,
+        "transition_frames": 18
+      },
+      "ga93": {
+        "end_frame": 14340,
+        "first": 0,
+        "group": "ga93",
+        "last": 779,
+        "start_frame": 13560,
+        "transition_frames": 18
+      },
+      "ga94": {
+        "end_frame": 15120,
+        "first": 0,
+        "group": "ga94",
+        "last": 779,
+        "start_frame": 14340,
+        "transition_frames": 18
+      },
+      "gamma": {
+        "end_frame": 9300,
+        "first": [
+          {
+            "action": 1,
+            "asset": "g995-d",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 274,
+            "tick": 1610
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 1,
+            "asset": "g995-d",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 455,
+            "tick": 2509
+          }
+        ],
+        "start_frame": 8400,
+        "transition_frames": 18
+      },
+      "held-exploration": {
+        "end_frame": 7560,
+        "first": 62,
+        "group": "exploration",
+        "last": 691,
+        "start_frame": 6720,
+        "transition_frames": 18
+      },
+      "held-results": {
+        "end_frame": 8400,
+        "first": [
+          {
+            "action": 2,
+            "asset": "hddqn-e",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 261,
+            "tick": 1540
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 2,
+            "asset": "hddqn-e",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 428,
+            "tick": 2379
+          }
+        ],
+        "start_frame": 7560,
+        "transition_frames": 18
+      },
+      "individual-results": {
+        "end_frame": 25020,
+        "first": [
+          {
+            "action": 2,
+            "asset": "per-f",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 585,
+            "tick": 3100
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 2,
+            "asset": "per-f",
+            "crashed": false,
+            "hold": false,
+            "night": true,
+            "nn": true,
+            "rate": "1",
+            "score": 770,
+            "tick": 3879
+          }
+        ],
+        "start_frame": 24240,
+        "transition_frames": 18
+      },
+      "million": {
+        "end_frame": 23160,
+        "first": [
+          {
+            "action": 0,
+            "asset": "rule-v2",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 1118,
+            "tick": 5200
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 1,
+            "asset": "rule-v2",
+            "crashed": false,
+            "hold": false,
+            "night": true,
+            "nn": true,
+            "rate": "1",
+            "score": 1547,
+            "tick": 6639
+          }
+        ],
+        "start_frame": 21720,
+        "transition_frames": 18
+      },
+      "neat43": {
+        "end_frame": 15900,
+        "first": 0,
+        "group": "neat43",
+        "last": 779,
+        "start_frame": 15120,
+        "transition_frames": 18
+      },
+      "neat44": {
+        "end_frame": 16440,
+        "first": 0,
+        "group": "neat44",
+        "last": 539,
+        "start_frame": 15900,
+        "transition_frames": 18
+      },
+      "opening-middle": {
+        "end_frame": 1680,
+        "first": 720,
+        "group": "A",
+        "last": 1679,
+        "start_frame": 720,
+        "transition_frames": 0
+      },
+      "opening-start": {
+        "end_frame": 720,
+        "first": 0,
+        "group": "A",
+        "last": 719,
+        "start_frame": 0,
+        "transition_frames": 0
+      },
+      "opening-survivors": {
+        "end_frame": 2640,
+        "first": 1680,
+        "group": "A",
+        "last": 2639,
+        "start_frame": 1680,
+        "transition_frames": 0
+      },
+      "per-best": {
+        "end_frame": 11460,
+        "first": [
+          {
+            "action": 2,
+            "asset": "per-e",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 565,
+            "tick": 3010
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 2,
+            "asset": "per-e",
+            "crashed": false,
+            "hold": false,
+            "night": true,
+            "nn": true,
+            "rate": "1",
+            "score": 792,
+            "tick": 3969
+          }
+        ],
+        "start_frame": 10500,
+        "transition_frames": 18
+      },
+      "per-cohort": {
+        "end_frame": 10500,
+        "first": 1600,
+        "group": "updates",
+        "last": 2799,
+        "start_frame": 9300,
+        "transition_frames": 18
+      },
+      "per-end": {
+        "end_frame": 12840,
+        "first": [
+          {
+            "action": 0,
+            "asset": "per-e-end",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 320,
+            "tick": 1850
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 1,
+            "asset": "per-e-end",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 468,
+            "tick": 2569
+          }
+        ],
+        "start_frame": 12120,
+        "transition_frames": 18
+      },
+      "per-f": {
+        "end_frame": 13560,
+        "first": [
+          {
+            "action": 2,
+            "asset": "per-f",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 474,
+            "tick": 2600
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": 2,
+            "asset": "per-f",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 636,
+            "tick": 3319
+          }
+        ],
+        "start_frame": 12840,
+        "transition_frames": 18
+      },
+      "per-late": {
+        "end_frame": 12120,
+        "first": [
+          {
+            "action": 2,
+            "asset": "per-e-late",
+            "crashed": false,
+            "hold": false,
+            "night": false,
+            "nn": true,
+            "rate": "1",
+            "score": 63,
+            "tick": 407
+          }
+        ],
+        "group": null,
+        "last": [
+          {
+            "action": null,
+            "asset": "per-e-late",
+            "crashed": true,
+            "hold": false,
+            "night": false,
+            "nn": false,
+            "rate": "1",
+            "score": 174,
+            "tick": 1066
+          }
+        ],
+        "start_frame": 11460,
+        "transition_frames": 18
+      }
+    },
+    "transition_frames": 18
+  },
+  "viewer": {
+    "chapters": 8,
+    "expected": 362,
+    "links": [
+      "renders/chrome-dino-ai-recut.mp4",
+      "previews/chrome-dino-ai-recut-720p.mp4",
+      "renders/chrome-dino-ai-endurance.mp4",
+      "subtitles/ja.srt",
+      "publishing/chapters.txt",
+      "publishing/description.txt",
+      "thumbnails/ghost-survival.png",
+      "publishing/credits-and-rights.md"
+    ],
+    "main": 523,
+    "movies": [
+      [
+        1280,
+        720,
+        523
+      ],
+      [
+        1920,
+        1080,
+        300
+      ]
+    ],
+    "reached": 362.000757,
+    "stills": 16
+  }
+}
