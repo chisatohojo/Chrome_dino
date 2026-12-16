@@ -1,0 +1,20 @@
+{
+  "A-ghost-survival": [
+    {"id":"opening-pack","group":"A","seconds":44,"start":0,"rate":"1","strap":"Chrome Dino / ゴースト集団サバイバル","title":"24体、同じコースで走る","over_game":"24体のAI、同時スタート","subtitle":"独立した公式Chromeの24走行を合成。半透明の恐竜が重なり、衝突した個体から脱落する。","focus":[[0,"DQN-C-0000000"],[270,"DQN-C-0025000"],[390,"DQN-C-0050000"],[1032,"DQN-C-0100000"],[2241,"DQN-C-0300000"]]}
+  ],
+  "B-dqn-checkpoints": [
+    {"id":"dqn-cohort","group":"B","seconds":42,"start":0,"rate":"1","strap":"DQN-C / 同一学習系統の保存点","title":"未学習から100万遷移まで","over_game":"DQN-Cの14保存点","subtitle":"同じDQN-Cの14保存点を比較。色は学習遷移数。30万遷移の走行と100万遷移後の走行を見比べる。","focus":[[0,"DQN-C-1000000"],[337,"DQN-C-0025000"],[390,"DQN-C-0050000"],[1032,"DQN-C-0100000"],[2241,"DQN-C-0300000"]]}
+  ],
+  "C-generation-runs": [
+    {"id":"ga-93","group":"ga93","seconds":11,"start":0,"rate":"3/4","population":true,"strap":"固定構造GA / 世代内の脱落","title":"GA-C　第93世代の32個体","over_game":"GA-C　第93世代","subtitle":"第93世代の32個体を同じ公開コースで再生。脱落はこの走行中の衝突。適応度は当時の学習記録。","focus":[[0,"ga93-2950"]],"generation_note":"学習時順位1位は個体2950。次世代に残ったエリートを追う。"},
+    {"id":"ga-94","group":"ga94","seconds":11,"start":0,"rate":"3/4","population":true,"cut":true,"strap":"固定構造GA / 世代交代でコースをリセット","title":"GA-C　第94世代へ","over_game":"第94世代　コースを再スタート","subtitle":"世代交代。個体2950はエリートとして残り、個体3017は親2979から突然変異で生まれた。","focus":[[0,"ga94-3017"],[409,"ga94-2950"]],"generation_note":"エリート持越し 2950・2996　/　親2979 → 子3017"},
+    {"id":"neat-43","group":"neat43","seconds":11,"start":0,"rate":"3/4","population":true,"cut":true,"strap":"NEAT / 種と親のネットワーク","title":"NEAT-B　第43世代の32個体","over_game":"NEAT-B　第43世代","subtitle":"NEATでは種とネットワークの構造が変わる。第43世代の個体1209が次の世代の親になる。","focus":[[0,"neat43-1209"]],"generation_note":"種IDを各セルに表示。注目の個体1209は種6、隠れノード7。"},
+    {"id":"neat-44","group":"neat44","seconds":11,"start":0,"rate":"3/4","population":true,"cut":true,"strap":"NEAT / 構造変異と子の走行","title":"NEAT-B　第44世代　1209から1242へ","over_game":"第44世代　コースを再スタート","subtitle":"親1209から子1242へ。橙は追加されたノード240と接続。このコースでは新構造の個体も早く衝突する。","focus":[[0,"neat44-1242"]],"generation_note":"同じ種6の親子。構造の変化と、同一コースでの成績は別に読む。"}
+  ],
+  "D-opening-90s": [
+    {"id":"d-opens","group":"A","seconds":44,"start":0,"rate":"1","strap":"新しい冒頭 / ゴースト集団走行","title":"どのAIが最初の障害物を越える？","over_game":"AI Learns to Play Chrome Dino","subtitle":"実際の24走行を同じコース・同じtickに重ねた。生存数と、注目個体のNN活性を追う。","focus":[[0,"DQN-C-0000000"],[270,"DQN-C-0025000"],[390,"DQN-C-0050000"],[1032,"DQN-C-0100000"],[2241,"DQN-C-0300000"]]},
+    {"id":"d-learns","group":"B","seconds":16,"start":180,"rate":"1","cut":true,"strap":"章切替 / 同じC系統へ","title":"いつ跳ぶか、保存点で変わる","over_game":"同じC系統を比較","subtitle":"同じコースの3秒地点へ戻る。DQN-Cの保存点ごとに、最初の障害物を避けるタイミングが違う。","focus":[[0,"DQN-C-0000000"],[270,"DQN-C-0025000"],[390,"DQN-C-0050000"]]},
+    {"id":"d-hold","group":"exploration","seconds":12,"start":62,"rate":"3/4","cut":true,"strap":"章切替 / 探索ログ","title":"探索では、行動を数tick保持する","over_game":"学習中の保存済み探索","subtitle":"別の公式Chrome走行。実際の探索ログから、保持中の行動とネットワークの出力を並べた。"},
+    {"id":"d-fast","group":"A","seconds":18,"start":2920,"rate":"1","cut":true,"strap":"章切替 / 生き残ったモデルへ","title":"高速帯へ　残った方策を追う","over_game":"同じコースの後半へ","subtitle":"冒頭と同じ公開コースの後半へ。DQN-CとPERの生き残りを見比べ、夜間までの走行を追う。","focus":[[0,"DQN-C-0300000"],[3373,"PER-E-0700000"]]}
+  ]
+}

@@ -1,0 +1,418 @@
+[
+  {
+    "chapter": "opening",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 6,
+    "shot": "cold-start",
+    "title": "未学習　最初のサボテン"
+  },
+  {
+    "chapter": "opening",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 9,
+    "shot": "cold-fast",
+    "title": "学習後　PER-Dの高速走行"
+  },
+  {
+    "chapter": "opening",
+    "edit": "最初の脱落前にゲーム上へ3秒のタイトルを重ねる",
+    "game_visible": false,
+    "seconds": 5,
+    "shot": "film-title",
+    "title": "AI Learns to Play Chrome Dino"
+  },
+  {
+    "chapter": "controls",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 10,
+    "shot": "observations",
+    "title": "画面を27個の数値で読む"
+  },
+  {
+    "chapter": "controls",
+    "edit": "ジャンプへ切り替わる場面で、27入力・隠れ層・Q値を並置する",
+    "game_visible": false,
+    "seconds": 10,
+    "shot": "decision-map",
+    "title": "入力から行動へ"
+  },
+  {
+    "chapter": "controls",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 10,
+    "shot": "choose",
+    "title": "待つ、跳ぶ、しゃがむ"
+  },
+  {
+    "chapter": "controls",
+    "edit": "生存・距離・衝突の報酬を、対応する走行場面に短く重ねる",
+    "game_visible": false,
+    "seconds": 10,
+    "shot": "reward",
+    "title": "何を報酬にするか"
+  },
+  {
+    "chapter": "dqn",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 9,
+    "shot": "dqn-zero",
+    "title": "DQN-C　学習前"
+  },
+  {
+    "chapter": "dqn",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 8,
+    "shot": "dqn-ten",
+    "title": "DQN-C　1万遷移"
+  },
+  {
+    "chapter": "dqn",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 11,
+    "shot": "dqn-twentyfive",
+    "title": "DQN-C　2万5千遷移"
+  },
+  {
+    "chapter": "dqn",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 13,
+    "shot": "dqn-first-bird",
+    "title": "DQN-C　選択点の30万遷移"
+  },
+  {
+    "chapter": "dqn",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 15,
+    "shot": "dqn-alternate",
+    "title": "DQN-C　連続して回避する"
+  },
+  {
+    "chapter": "dqn",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 13,
+    "shot": "dqn-fifty",
+    "title": "DQN-C　50万遷移"
+  },
+  {
+    "chapter": "dqn",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 11,
+    "shot": "dqn-drop",
+    "title": "DQN-C　100万遷移の終点"
+  },
+  {
+    "chapter": "dqn",
+    "edit": "同期を照合済みの個体は合成する。各走行に個別表示も用意する",
+    "game_visible": true,
+    "seconds": 10,
+    "shot": "dqn-side",
+    "title": "同じC系統の選択点と終点"
+  },
+  {
+    "chapter": "improving",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 14,
+    "shot": "double",
+    "title": "Double DQN　選択と評価を分ける"
+  },
+  {
+    "chapter": "improving",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 14,
+    "shot": "hold-actual",
+    "title": "HDDQN　探索行動を数tick保持"
+  },
+  {
+    "chapter": "improving",
+    "edit": "HDDQNの探索ログと、Warm-upの通過数・分母を並べる",
+    "game_visible": false,
+    "seconds": 10,
+    "shot": "hold-stats",
+    "title": "短い押下と、押し続ける探索"
+  },
+  {
+    "chapter": "improving",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 12,
+    "shot": "gamma",
+    "title": "G995　先の報酬を少し重く見る"
+  },
+  {
+    "chapter": "improving",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 14,
+    "shot": "per-mid",
+    "title": "PER-E　50万遷移の走行"
+  },
+  {
+    "chapter": "improving",
+    "edit": "PER-Eの保存走行と、バッファ・抽選・補正の4指標を並べる",
+    "game_visible": false,
+    "seconds": 12,
+    "shot": "per-focus",
+    "title": "PERの抽選と重要度補正"
+  },
+  {
+    "chapter": "improving",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 12,
+    "shot": "per-selected",
+    "title": "PER-E　70万遷移の選択モデル"
+  },
+  {
+    "chapter": "improving",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 11,
+    "shot": "per-late",
+    "title": "PER-E　90万遷移での失速"
+  },
+  {
+    "chapter": "improving",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 11,
+    "shot": "per-end",
+    "title": "PER-E　100万遷移の終了モデル"
+  },
+  {
+    "chapter": "improving",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 10,
+    "shot": "per-f",
+    "title": "PER-F　同じ方法でも異なる終点"
+  },
+  {
+    "chapter": "evolution",
+    "edit": "同期を照合済みの個体は合成する。各走行に個別表示も用意する",
+    "game_visible": true,
+    "seconds": 11,
+    "shot": "ga-start",
+    "title": "固定GA　初期世代の集団"
+  },
+  {
+    "chapter": "evolution",
+    "edit": "同期を照合済みの個体は合成する。各走行に個別表示も用意する",
+    "game_visible": true,
+    "seconds": 14,
+    "shot": "ga-generation",
+    "title": "固定GA　第94世代の親子とエリート"
+  },
+  {
+    "chapter": "evolution",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 12,
+    "shot": "ga-policy",
+    "title": "GA-C　選ばれた個体の判断"
+  },
+  {
+    "chapter": "evolution",
+    "edit": "同期を照合済みの個体は合成する。各走行に個別表示も用意する",
+    "game_visible": true,
+    "seconds": 12,
+    "shot": "neat-mutation",
+    "title": "NEAT　親1209と子1242"
+  },
+  {
+    "chapter": "evolution",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 10,
+    "shot": "neat-species",
+    "title": "NEAT　種と構造の異なる個体"
+  },
+  {
+    "chapter": "evolution",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 11,
+    "shot": "neat-chosen",
+    "title": "NEAT-C　200万枠の選択モデル"
+  },
+  {
+    "chapter": "pixels",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 9,
+    "shot": "cnn-zero",
+    "title": "CNN-D　画像入力の初期状態"
+  },
+  {
+    "chapter": "pixels",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 14,
+    "shot": "cnn-mid",
+    "title": "CNN-D　50万遷移の保存点"
+  },
+  {
+    "chapter": "pixels",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 16,
+    "shot": "cnn-success",
+    "title": "CNN-D　最終モデルの連続回避"
+  },
+  {
+    "chapter": "pixels",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 12,
+    "shot": "cnn-twilight",
+    "title": "CNN-D　自然な夜間切替"
+  },
+  {
+    "chapter": "pixels",
+    "edit": "同期を照合済みの個体は合成する。各走行に個別表示も用意する",
+    "game_visible": true,
+    "seconds": 13,
+    "shot": "cnn-e-both",
+    "title": "CNN-E　学習前と100万遷移後"
+  },
+  {
+    "chapter": "pixels",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 11,
+    "shot": "cnn-f-selected",
+    "title": "CNN-F　80万遷移の選択点"
+  },
+  {
+    "chapter": "pixels",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 13,
+    "shot": "cnn-f-later",
+    "title": "CNN-F　90万遷移の走行"
+  },
+  {
+    "chapter": "pixels",
+    "edit": "同期を照合済みの個体は合成する。各走行に個別表示も用意する",
+    "game_visible": true,
+    "seconds": 12,
+    "shot": "cnn-f-delta",
+    "title": "CNN-F　90万と100万を比較"
+  },
+  {
+    "chapter": "comparison",
+    "edit": "評価走行を続けながら、開発選択・凍結・128コースを3行で示す",
+    "game_visible": false,
+    "seconds": 12,
+    "shot": "eval-design",
+    "title": "開発コースと、最後の128コース"
+  },
+  {
+    "chapter": "comparison",
+    "edit": "100万枠の8方式を比較する表を走行の隣へ置き、読み取り時間を確保する",
+    "game_visible": false,
+    "seconds": 14,
+    "shot": "eval-methods",
+    "title": "同じ100万遷移で8方式を比べる"
+  },
+  {
+    "chapter": "comparison",
+    "edit": "PER-Eの中央値とPER-Dの単一走行を、それぞれ該当する映像に添える",
+    "game_visible": false,
+    "seconds": 12,
+    "shot": "eval-per",
+    "title": "PERの4つの成績を並べる"
+  },
+  {
+    "chapter": "comparison",
+    "edit": "生存・回避・計算コストを走行に並べ、単位と評価枠を維持する",
+    "game_visible": false,
+    "seconds": 11,
+    "shot": "eval-cost",
+    "title": "どれだけ長く走り、計算に何が必要か"
+  },
+  {
+    "chapter": "comparison",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 13,
+    "shot": "eval-rule",
+    "title": "固定ルールの強さ"
+  },
+  {
+    "chapter": "comparison",
+    "edit": "30系統と36M遷移の集計を1本の走行上に短く表示する",
+    "game_visible": false,
+    "seconds": 8,
+    "shot": "eval-scale",
+    "title": "研究で実際に行ったこと"
+  },
+  {
+    "chapter": "endurance",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 13,
+    "shot": "endurance-build",
+    "title": "PER-D・F001　速度が上がる区間"
+  },
+  {
+    "chapter": "endurance",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 15,
+    "shot": "endurance-birds",
+    "title": "F001　最大速度域で飛行障害物を回避"
+  },
+  {
+    "chapter": "endurance",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 12,
+    "shot": "endurance-streak",
+    "title": "F001　得点を積み重ねる"
+  },
+  {
+    "chapter": "endurance",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 14,
+    "shot": "endurance-finish",
+    "title": "F001　最後の14秒"
+  },
+  {
+    "chapter": "endurance",
+    "edit": "F001終端に得点、ゲーム内時刻、評価上限の説明を重ねる",
+    "game_visible": false,
+    "seconds": 16,
+    "shot": "endurance-outcome",
+    "title": "5,238点　評価上限に到達"
+  },
+  {
+    "chapter": "ending",
+    "edit": "公式Chromeを大きく表示し、注目モデルの説明は隣接欄に置く",
+    "game_visible": true,
+    "seconds": 8,
+    "shot": "ending-replay",
+    "title": "保存点から、判断の変化を読む"
+  },
+  {
+    "chapter": "ending",
+    "edit": "最後の走行の脇に短いクレジットを重ねる",
+    "game_visible": false,
+    "seconds": 12,
+    "shot": "credits",
+    "title": "Chrome Dino AI Research"
+  }
+]

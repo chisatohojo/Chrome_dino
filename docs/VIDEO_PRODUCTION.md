@@ -56,3 +56,18 @@ python scripts/phase8_finish.py
 ```
 
 WPFはPhase 7のPowerShellプローブを再利用する。Chromeは各章の境界・中央・終端付近をシークし、最初から末尾まで実時間で再生する。ローカル再生入口は `outputs/phase8/index.html`。公開文案とクレジットは `publishing/` に保存する。 [Phase 8実測報告](PHASE_8_REPORT.md)
+
+## Phase 8.1 ゴースト試作
+
+`configs/cinema/ghost-prototypes.json` にA〜Dのカット、同時表示するモデル、注目個体、再生倍率を記録する。`outputs/phase8-1/` を新規のDドライブ領域に接続し、共通コースの背景、走行・描画命令、MP4、検証記録を置く。公式のゲーム画像と書き出した恐竜素材はローカルで利用する。
+
+```powershell
+python scripts/phase8_1_audit.py before
+python scripts/phase8_1_capture.py
+python scripts/phase8_1_render.py
+python scripts/phase8_1_review.py
+```
+
+`phase8_1_capture.py` は保存済み重みを読み、各モデルを独立した固定60 HzのChromeで走らせる。生存中は全世界項目、衝突tickは障害物配置と昼夜を照合する。背景と姿勢は同じ整数tickで結合し、映像時間・音声サンプル・参照姿勢を対応表に保存する。
+
+各MP4を `scripts/phase7_media_player.ps1` の `-Video` へ渡してWPFの受領証を `verification/<動画名>-windows-engine.json` に作る。`python scripts/phase8_1_finish.py` でChromeのシーク・連続再生、比較ページ、報告書を検証する。試作の確認入口は `outputs/phase8-1/index.html`。 [Phase 8.1実測報告](PHASE_8_1_REPORT.md)

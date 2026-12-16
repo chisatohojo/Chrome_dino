@@ -1,5 +1,9 @@
 # Chrome_dino · Mesa Runner
 
+## Phase 8.1 ゴースト集団走行の試作
+
+同じ公開コースで走った公式Chromeの独立記録を、同じtickで半透明合成します。24体の集団サバイバル、DQN-Cの保存点比較、GA・NEATの世代交代、新しい冒頭90秒の4本を `outputs/phase8-1/index.html` から比較できます。 [試作の実測報告](docs/PHASE_8_1_REPORT.md) · [制作手順](docs/VIDEO_PRODUCTION.md)
+
 ## Phase 8 完成映像
 
 実際のChrome走行とNNの活性を並べた10分の本編と、PER-Dの300秒等速走行を制作しました。視聴用の `outputs/phase8/index.html` には本編・番外編・章ジャンプ・字幕を収録しています。 [完成報告](docs/PHASE_8_REPORT.md) · [全Phaseの成果](docs/PROJECT_COMPLETION.md) · [再現手順](docs/VIDEO_PRODUCTION.md)

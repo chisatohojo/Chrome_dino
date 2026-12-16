@@ -1,0 +1,66 @@
+{
+  "preservation": {
+    "checkpoint_bytes": 68851605580,
+    "checkpoint_index_sha256": "3df31dbb441205c08c0657fb96e0abf06f6a70cbf95aa3b635976763c79afbf5",
+    "checkpoints_hashed": 2726,
+    "historical_bytes": 71144904389,
+    "historical_files": 98953,
+    "historical_paths_sizes_mtimes_sha256": "fe93ff31198b1283e8174583aeca96a243dec0a91da9ba04d03702f3ba4f85c9",
+    "phase6_public_sha256": {
+      "audit.json": "232605edabc730ebd87b6691ac80cf60165863b95b497212ca5b6b7f3225cef6",
+      "benchmark.json": "b9518701df27ec34367dc5ee57f32b52953c9a606d363fc7b567cfe14c22c3a3",
+      "freeze-receipt.json": "db40f37dd2893f8c2158fa044ed449e4003fa744ce9d2803da4bb443d01f6b6e",
+      "frozen.json": "f70080af8619f693bad72a49dcc565983b02ab5f6f06f4d8541323d7f91ee36d",
+      "learning.json": "216bdf30b92b1451c2c6e3898a0ece87a5be3465634f4aa4faffbc2eb9fd1c2f",
+      "metrics.json": "e7f51a3d4df6f5464dbd20f19403e54bd3e46ceeca8cc75945d17b3bb7cea199",
+      "paired.json": "cb334a7a20ef1b5f43c4c0ca893e9f78e0a5d854b0420dc867ac89618bbeb4d1",
+      "scores.csv": "152cd9c8482e6d12c67fc4901e638d91acd4ee8f56743367390580af70ccd7c5",
+      "video-assets.json": "74cec4ac78954616c88fea71f7e5e671cad616baa33476ba72b3604e810f243e"
+    },
+    "phase7_artifacts_hashed": 50,
+    "phase7_inventory_sha256": "55e8e7e2e460a2bf6b49e2ba625c80885fbc3febad67e571f6f3a6d23ccf1b06",
+    "phase8_delivery": {
+      "files": 22,
+      "sha256": "0db1b5a194679b04235404422ec916a84c96c4c5b3f92959cbceb01963a6d774"
+    }
+  },
+  "tests": {
+    "dependencies": "No broken requirements found.",
+    "format": "175 files already formatted",
+    "machine": {
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "logical_cpus": 24,
+      "os": "Windows",
+      "physical_cpus": 16,
+      "ram_gib": 15.65
+    },
+    "pytest": "228 passed, 1 warning in 68.43s (0:01:08)",
+    "ruff": "All checks passed!"
+  },
+  "viewer": [
+    [
+      "A-ghost-survival",
+      44,
+      1920,
+      1080
+    ],
+    [
+      "B-dqn-checkpoints",
+      42,
+      1920,
+      1080
+    ],
+    [
+      "C-generation-runs",
+      44,
+      1920,
+      1080
+    ],
+    [
+      "D-opening-90s",
+      90,
+      1920,
+      1080
+    ]
+  ]
+}

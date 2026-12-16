@@ -1,0 +1,1221 @@
+{
+  "A-ghost-survival": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -29.7,
+      "range_lu": 2.9,
+      "true_peak_dbtp": -14.4
+    },
+    "audio_rate": 48000,
+    "audio_samples": 2112000,
+    "audio_source": {
+      "events": {
+        "chapter": 1,
+        "collision": 13
+      },
+      "samples_per_channel": 2112000,
+      "source_peak_dbfs": -14.396315910270141,
+      "source_rms_dbfs": -31.419959345758105
+    },
+    "av_end_difference_samples": 0,
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 2637000,
+    "dts_start": -2000,
+    "duration_s": 44.0,
+    "faststart": true,
+    "ffmpeg": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "fps": 60,
+    "frames": 2640,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 0,
+    "intentional_hold_or_repeat_frames": 0,
+    "map_sha256": "b1c075dc1b7fd3ef268215beea5a3450c1690077ca96422a70f53b4ecde323ff",
+    "pixel_format": "yuv420p",
+    "playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "continuous": {
+        "dropped": 0,
+        "end_position": 44,
+        "ended": true,
+        "events": {
+          "ended": 1,
+          "playing": 1
+        },
+        "frameGap": 0.03333400000000353,
+        "frames": 2636,
+        "last": 43.983333,
+        "reports": 2297,
+        "start": 756.8999999761581,
+        "wallSeconds": 44.04170000004768
+      },
+      "opened": {
+        "clips": [
+          [
+            0.016667,
+            2
+          ],
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.15,
+            10
+          ]
+        ],
+        "duration": 44,
+        "height": 1080,
+        "width": 1920
+      },
+      "seeks": [
+        {
+          "requested": 7.48,
+          "samples": [
+            [
+              7.483333,
+              12
+            ],
+            [
+              7.5,
+              13
+            ],
+            [
+              7.516667,
+              14
+            ]
+          ]
+        },
+        {
+          "requested": 22.44,
+          "samples": [
+            [
+              22.45,
+              16
+            ],
+            [
+              22.466667,
+              17
+            ],
+            [
+              22.483333,
+              18
+            ]
+          ]
+        },
+        {
+          "requested": 36.519999999999996,
+          "samples": [
+            [
+              36.55,
+              21
+            ],
+            [
+              36.566667,
+              22
+            ],
+            [
+              36.583333,
+              23
+            ]
+          ]
+        },
+        {
+          "requested": 43.5,
+          "samples": [
+            [
+              43.516667,
+              25
+            ],
+            [
+              43.533333,
+              26
+            ],
+            [
+              43.566667,
+              28
+            ]
+          ]
+        }
+      ],
+      "sha256": "410e44f1d5a39976036760b3238d2a93174df35c3225ae4256d44ba1370b721d",
+      "windows_standard": {
+        "available": true,
+        "duration": 44,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 9.0909163,
+            "target": 8.8
+          },
+          {
+            "played": 22.2061039,
+            "target": 22
+          },
+          {
+            "played": 35.4696454,
+            "target": 35.2
+          }
+        ],
+        "validated": true
+      }
+    },
+    "profile": "High",
+    "pts_final": 2639000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "5d96ee09b66a1d8efb3b24a4530930afc896a9c6958a2d2eaf829dc45a066b64",
+    "render_seconds": 42.32282230001874,
+    "representative": {
+      "file": "previews/A-ghost-survival-decoded.png",
+      "frame": 296,
+      "rgb_psnr_db": 40.58,
+      "sha256": "d42d59a5f53417c0687dedee0c937f7c94dca663568cbdc9f55f6fac4dae2ba7"
+    },
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 1163.0625,
+        "median": 1120.421875,
+        "min": 1053.41015625
+      },
+      "system_available_mib": {
+        "max": 3352.953125,
+        "median": 3258.0390625,
+        "min": 3191.0859375
+      },
+      "system_cpu_pct": {
+        "max": 15.2,
+        "median": 10.6,
+        "min": 7.7
+      }
+    },
+    "sha256": "410e44f1d5a39976036760b3238d2a93174df35c3225ae4256d44ba1370b721d",
+    "shots": [
+      {
+        "focus": [
+          [
+            0,
+            "DQN-C-0000000"
+          ],
+          [
+            270,
+            "DQN-C-0025000"
+          ],
+          [
+            390,
+            "DQN-C-0050000"
+          ],
+          [
+            1032,
+            "DQN-C-0100000"
+          ],
+          [
+            2241,
+            "DQN-C-0300000"
+          ]
+        ],
+        "frames": 2640,
+        "group": "A",
+        "id": "opening-pack",
+        "over_game": "24体のAI、同時スタート",
+        "rate": "1",
+        "seconds": 44,
+        "speed": "1×",
+        "start": 0,
+        "strap": "Chrome Dino / ゴースト集団サバイバル",
+        "subtitle": "独立した公式Chromeの24走行を合成。半透明の恐竜が重なり、衝突した個体から脱落する。",
+        "title": "24体、同じコースで走る"
+      }
+    ],
+    "size_bytes": 19832377,
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 13.866580099973362,
+    "video_codec": "h264",
+    "width": 1920
+  },
+  "B-dqn-checkpoints": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -29.8,
+      "range_lu": 3.0,
+      "true_peak_dbtp": -14.4
+    },
+    "audio_rate": 48000,
+    "audio_samples": 2016000,
+    "audio_source": {
+      "events": {
+        "chapter": 1,
+        "collision": 10
+      },
+      "samples_per_channel": 2016000,
+      "source_peak_dbfs": -14.396315910270141,
+      "source_rms_dbfs": -31.597838778881666
+    },
+    "av_end_difference_samples": 0,
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 2517000,
+    "dts_start": -2000,
+    "duration_s": 42.0,
+    "faststart": true,
+    "ffmpeg": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "fps": 60,
+    "frames": 2520,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 0,
+    "intentional_hold_or_repeat_frames": 0,
+    "map_sha256": "a64b2c5dc967b3e727ba17abb2e02632a1f4392f38cc1cd807edd3b7984dcb2e",
+    "pixel_format": "yuv420p",
+    "playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "continuous": {
+        "dropped": 0,
+        "end_position": 42,
+        "ended": true,
+        "events": {
+          "ended": 1,
+          "playing": 1
+        },
+        "frameGap": 0.03333400000000353,
+        "frames": 2516,
+        "last": 41.983333,
+        "reports": 2170,
+        "start": 831,
+        "wallSeconds": 42.04280000001192
+      },
+      "opened": {
+        "clips": [
+          [
+            0.016667,
+            2
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.15,
+            10
+          ]
+        ],
+        "duration": 42,
+        "height": 1080,
+        "width": 1920
+      },
+      "seeks": [
+        {
+          "requested": 7.140000000000001,
+          "samples": [
+            [
+              7.15,
+              12
+            ],
+            [
+              7.166667,
+              13
+            ],
+            [
+              7.183333,
+              14
+            ]
+          ]
+        },
+        {
+          "requested": 21.42,
+          "samples": [
+            [
+              21.45,
+              17
+            ],
+            [
+              21.466667,
+              18
+            ],
+            [
+              21.483333,
+              19
+            ]
+          ]
+        },
+        {
+          "requested": 34.86,
+          "samples": [
+            [
+              34.866667,
+              21
+            ],
+            [
+              34.9,
+              23
+            ],
+            [
+              34.933333,
+              25
+            ]
+          ]
+        },
+        {
+          "requested": 41.5,
+          "samples": [
+            [
+              41.533333,
+              28
+            ],
+            [
+              41.55,
+              29
+            ],
+            [
+              41.566667,
+              30
+            ]
+          ]
+        }
+      ],
+      "sha256": "efbe87d9913138b6df51842fe63a86372a1af2d6dc1461ca86b6c850270e8d3d",
+      "windows_standard": {
+        "available": true,
+        "duration": 42,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 8.728562,
+            "target": 8.4
+          },
+          {
+            "played": 21.2857079,
+            "target": 21
+          },
+          {
+            "played": 33.8376871,
+            "target": 33.6
+          }
+        ],
+        "validated": true
+      }
+    },
+    "profile": "High",
+    "pts_final": 2519000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "5d96ee09b66a1d8efb3b24a4530930afc896a9c6958a2d2eaf829dc45a066b64",
+    "render_seconds": 35.68493310001213,
+    "representative": {
+      "file": "previews/B-dqn-checkpoints-decoded.png",
+      "frame": 625,
+      "rgb_psnr_db": 40.88,
+      "sha256": "4002c56c38880ece9243978561603bf90d5a6173f6f940cfa4384b193a5c6a73"
+    },
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 1011.90625,
+        "median": 990.71484375,
+        "min": 924.5390625
+      },
+      "system_available_mib": {
+        "max": 3892.10546875,
+        "median": 3839.45703125,
+        "min": 3803.08984375
+      },
+      "system_cpu_pct": {
+        "max": 11.6,
+        "median": 9.3,
+        "min": 7.6
+      }
+    },
+    "sha256": "efbe87d9913138b6df51842fe63a86372a1af2d6dc1461ca86b6c850270e8d3d",
+    "shots": [
+      {
+        "focus": [
+          [
+            0,
+            "DQN-C-1000000"
+          ],
+          [
+            337,
+            "DQN-C-0025000"
+          ],
+          [
+            390,
+            "DQN-C-0050000"
+          ],
+          [
+            1032,
+            "DQN-C-0100000"
+          ],
+          [
+            2241,
+            "DQN-C-0300000"
+          ]
+        ],
+        "frames": 2520,
+        "group": "B",
+        "id": "dqn-cohort",
+        "over_game": "DQN-Cの14保存点",
+        "rate": "1",
+        "seconds": 42,
+        "speed": "1×",
+        "start": 0,
+        "strap": "DQN-C / 同一学習系統の保存点",
+        "subtitle": "同じDQN-Cの14保存点を比較。色は学習遷移数。30万遷移の走行と100万遷移後の走行を見比べる。",
+        "title": "未学習から100万遷移まで"
+      }
+    ],
+    "size_bytes": 16774980,
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 12.477790999982972,
+    "video_codec": "h264",
+    "width": 1920
+  },
+  "C-generation-runs": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -29.0,
+      "range_lu": 3.2,
+      "true_peak_dbtp": -13.1
+    },
+    "audio_rate": 48000,
+    "audio_samples": 2112000,
+    "audio_source": {
+      "events": {
+        "chapter": 4,
+        "collision": 19
+      },
+      "samples_per_channel": 2112000,
+      "source_peak_dbfs": -13.099627592539903,
+      "source_rms_dbfs": -30.848951970513877
+    },
+    "av_end_difference_samples": 0,
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 2637000,
+    "dts_start": -2000,
+    "duration_s": 44.0,
+    "faststart": true,
+    "ffmpeg": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "fps": 60,
+    "frames": 2640,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 0,
+    "intentional_hold_or_repeat_frames": 660,
+    "map_sha256": "8c5937d1a65eb94c35021f18e3e4c00f41e5ea0d9279840dc02955f34e9cfc1b",
+    "pixel_format": "yuv420p",
+    "playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "continuous": {
+        "dropped": 0,
+        "end_position": 44,
+        "ended": true,
+        "events": {
+          "ended": 1,
+          "playing": 1
+        },
+        "frameGap": 0.03333400000000353,
+        "frames": 2636,
+        "last": 43.983333,
+        "reports": 2346,
+        "start": 815.8999999761581,
+        "wallSeconds": 44.04180000001192
+      },
+      "opened": {
+        "clips": [
+          [
+            0.033333,
+            3
+          ],
+          [
+            0.05,
+            4
+          ],
+          [
+            0.066667,
+            5
+          ],
+          [
+            0.083333,
+            6
+          ],
+          [
+            0.1,
+            7
+          ],
+          [
+            0.116667,
+            8
+          ],
+          [
+            0.133333,
+            9
+          ],
+          [
+            0.166667,
+            11
+          ]
+        ],
+        "duration": 44,
+        "height": 1080,
+        "width": 1920
+      },
+      "seeks": [
+        {
+          "requested": 7.48,
+          "samples": [
+            [
+              7.5,
+              14
+            ],
+            [
+              7.516667,
+              15
+            ],
+            [
+              7.533333,
+              16
+            ]
+          ]
+        },
+        {
+          "requested": 22.44,
+          "samples": [
+            [
+              22.45,
+              18
+            ],
+            [
+              22.466667,
+              19
+            ],
+            [
+              22.483333,
+              20
+            ]
+          ]
+        },
+        {
+          "requested": 36.519999999999996,
+          "samples": [
+            [
+              36.533333,
+              22
+            ],
+            [
+              36.55,
+              23
+            ],
+            [
+              36.566667,
+              24
+            ]
+          ]
+        },
+        {
+          "requested": 43.5,
+          "samples": [
+            [
+              43.533333,
+              27
+            ],
+            [
+              43.55,
+              28
+            ],
+            [
+              43.566667,
+              29
+            ]
+          ]
+        }
+      ],
+      "sha256": "6f91ae3252f77447e79f1a6d06cc0ef644a62e9a34d81c5f49a9b45f1c56b6e5",
+      "windows_standard": {
+        "available": true,
+        "duration": 44,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 9.1018954,
+            "target": 8.8
+          },
+          {
+            "played": 22.2157289,
+            "target": 22
+          },
+          {
+            "played": 35.4497913,
+            "target": 35.2
+          }
+        ],
+        "validated": true
+      }
+    },
+    "profile": "High",
+    "pts_final": 2639000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "5d96ee09b66a1d8efb3b24a4530930afc896a9c6958a2d2eaf829dc45a066b64",
+    "render_seconds": 33.89073859999189,
+    "representative": {
+      "file": "previews/C-generation-runs-decoded.png",
+      "frame": 2285,
+      "rgb_psnr_db": 38.85,
+      "sha256": "c9fecb07fe43ff35c21ae59b844b9de7eecb6669be002629166fe6c55c621852"
+    },
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 1133.29296875,
+        "median": 1000.3671875,
+        "min": 912.41796875
+      },
+      "system_available_mib": {
+        "max": 3879.3203125,
+        "median": 3804.30078125,
+        "min": 3703.92578125
+      },
+      "system_cpu_pct": {
+        "max": 13.8,
+        "median": 9.7,
+        "min": 6.4
+      }
+    },
+    "sha256": "6f91ae3252f77447e79f1a6d06cc0ef644a62e9a34d81c5f49a9b45f1c56b6e5",
+    "shots": [
+      {
+        "focus": [
+          [
+            0,
+            "ga93-2950"
+          ]
+        ],
+        "frames": 660,
+        "generation_note": "学習時順位1位は個体2950。次世代に残ったエリートを追う。",
+        "group": "ga93",
+        "id": "ga-93",
+        "over_game": "GA-C　第93世代",
+        "population": true,
+        "rate": "3/4",
+        "seconds": 11,
+        "speed": "0.75×",
+        "start": 0,
+        "strap": "固定構造GA / 世代内の脱落",
+        "subtitle": "第93世代の32個体を同じ公開コースで再生。脱落はこの走行中の衝突。適応度は当時の学習記録。",
+        "title": "GA-C　第93世代の32個体"
+      },
+      {
+        "cut": true,
+        "focus": [
+          [
+            0,
+            "ga94-3017"
+          ],
+          [
+            409,
+            "ga94-2950"
+          ]
+        ],
+        "frames": 660,
+        "generation_note": "エリート持越し 2950・2996　/　親2979 → 子3017",
+        "group": "ga94",
+        "id": "ga-94",
+        "over_game": "第94世代　コースを再スタート",
+        "population": true,
+        "rate": "3/4",
+        "seconds": 11,
+        "speed": "0.75×",
+        "start": 0,
+        "strap": "固定構造GA / 世代交代でコースをリセット",
+        "subtitle": "世代交代。個体2950はエリートとして残り、個体3017は親2979から突然変異で生まれた。",
+        "title": "GA-C　第94世代へ"
+      },
+      {
+        "cut": true,
+        "focus": [
+          [
+            0,
+            "neat43-1209"
+          ]
+        ],
+        "frames": 660,
+        "generation_note": "種IDを各セルに表示。注目の個体1209は種6、隠れノード7。",
+        "group": "neat43",
+        "id": "neat-43",
+        "over_game": "NEAT-B　第43世代",
+        "population": true,
+        "rate": "3/4",
+        "seconds": 11,
+        "speed": "0.75×",
+        "start": 0,
+        "strap": "NEAT / 種と親のネットワーク",
+        "subtitle": "NEATでは種とネットワークの構造が変わる。第43世代の個体1209が次の世代の親になる。",
+        "title": "NEAT-B　第43世代の32個体"
+      },
+      {
+        "cut": true,
+        "focus": [
+          [
+            0,
+            "neat44-1242"
+          ]
+        ],
+        "frames": 660,
+        "generation_note": "同じ種6の親子。構造の変化と、同一コースでの成績は別に読む。",
+        "group": "neat44",
+        "id": "neat-44",
+        "over_game": "第44世代　コースを再スタート",
+        "population": true,
+        "rate": "3/4",
+        "seconds": 11,
+        "speed": "0.75×",
+        "start": 0,
+        "strap": "NEAT / 構造変異と子の走行",
+        "subtitle": "親1209から子1242へ。橙は追加されたノード240と接続。このコースでは新構造の個体も早く衝突する。",
+        "title": "NEAT-B　第44世代　1209から1242へ"
+      }
+    ],
+    "size_bytes": 15143031,
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 12.789630600018427,
+    "video_codec": "h264",
+    "width": 1920
+  },
+  "D-opening-90s": {
+    "audio_channels": 2,
+    "audio_codec": "AAC-LC",
+    "audio_levels": {
+      "integrated_lufs": -29.6,
+      "range_lu": 3.0,
+      "true_peak_dbtp": -14.4
+    },
+    "audio_rate": 48000,
+    "audio_samples": 4320000,
+    "audio_source": {
+      "events": {
+        "chapter": 4,
+        "collision": 21,
+        "jump": 27
+      },
+      "samples_per_channel": 4320000,
+      "source_peak_dbfs": -14.396315910270141,
+      "source_rms_dbfs": -31.355313559960912
+    },
+    "av_end_difference_samples": 0,
+    "color": {
+      "color_primaries": "bt709",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709"
+    },
+    "dts_final": 5397000,
+    "dts_start": -2000,
+    "duration_s": 90.0,
+    "faststart": true,
+    "ffmpeg": {
+      "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "fps": 60,
+    "frames": 5400,
+    "full_decode": true,
+    "has_reordered_packets": true,
+    "height": 1080,
+    "identical_decoded_neighbors": 0,
+    "intentional_hold_or_repeat_frames": 180,
+    "map_sha256": "9bae1b8bfdf435ca3cf1d9bc441b1e345ed2794a7881b40827defd090607758a",
+    "pixel_format": "yuv420p",
+    "playback": {
+      "chrome": {
+        "product": "Chrome/158.0.8127.108",
+        "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+      },
+      "continuous": {
+        "dropped": 0,
+        "end_position": 90,
+        "ended": true,
+        "events": {
+          "ended": 1,
+          "playing": 1
+        },
+        "frameGap": 0.03333400000001063,
+        "frames": 5396,
+        "last": 89.983333,
+        "reports": 4835,
+        "start": 833.5999999642372,
+        "wallSeconds": 90.04260000002384
+      },
+      "opened": {
+        "clips": [
+          [
+            0.016667,
+            2
+          ],
+          [
+            0.05,
+            3
+          ],
+          [
+            0.066667,
+            4
+          ],
+          [
+            0.083333,
+            5
+          ],
+          [
+            0.1,
+            6
+          ],
+          [
+            0.116667,
+            7
+          ],
+          [
+            0.133333,
+            8
+          ],
+          [
+            0.15,
+            9
+          ]
+        ],
+        "duration": 90,
+        "height": 1080,
+        "width": 1920
+      },
+      "seeks": [
+        {
+          "requested": 15.3,
+          "samples": [
+            [
+              15.316667,
+              11
+            ],
+            [
+              15.333333,
+              12
+            ],
+            [
+              15.366667,
+              13
+            ]
+          ]
+        },
+        {
+          "requested": 45.9,
+          "samples": [
+            [
+              45.916667,
+              15
+            ],
+            [
+              45.933333,
+              16
+            ],
+            [
+              45.95,
+              17
+            ]
+          ]
+        },
+        {
+          "requested": 74.7,
+          "samples": [
+            [
+              74.716667,
+              19
+            ],
+            [
+              74.733333,
+              20
+            ],
+            [
+              74.75,
+              21
+            ]
+          ]
+        },
+        {
+          "requested": 89.5,
+          "samples": [
+            [
+              89.533333,
+              24
+            ],
+            [
+              89.55,
+              25
+            ],
+            [
+              89.566667,
+              26
+            ]
+          ]
+        }
+      ],
+      "sha256": "3a933fffc6e8dc485ab8146c26169ca4bf193410e8f2dc8651f98113147a3318",
+      "windows_standard": {
+        "available": true,
+        "duration": 90,
+        "engine": "Windows WPF MediaPlayer",
+        "legacy": {
+          "available": true,
+          "engine": "Windows Media Player ActiveX",
+          "reason": "RuntimeException",
+          "stage": "playback",
+          "validated": false
+        },
+        "seeks": [
+          {
+            "played": 18.226145499999998,
+            "target": 18
+          },
+          {
+            "played": 45.2804162,
+            "target": 45
+          },
+          {
+            "played": 72.20654139999999,
+            "target": 72
+          }
+        ],
+        "validated": true
+      }
+    },
+    "profile": "High",
+    "pts_final": 5399000,
+    "pts_spacing": 1000,
+    "pts_start": 0,
+    "render_input": "5d96ee09b66a1d8efb3b24a4530930afc896a9c6958a2d2eaf829dc45a066b64",
+    "render_seconds": 77.20512349996716,
+    "representative": {
+      "file": "previews/D-opening-90s-decoded.png",
+      "frame": 5160,
+      "rgb_psnr_db": 39.67,
+      "sha256": "cd946e488379a219d891aa4ed86bd2b28ef079c47cdbaa0b25dd385877ddd0d2"
+    },
+    "resources": {
+      "process_tree_rss_mib": {
+        "max": 1271.66015625,
+        "median": 1179.0234375,
+        "min": 1059.39453125
+      },
+      "system_available_mib": {
+        "max": 3762.640625,
+        "median": 3648.55078125,
+        "min": 3516.62890625
+      },
+      "system_cpu_pct": {
+        "max": 15.5,
+        "median": 8.6,
+        "min": 7.0
+      }
+    },
+    "sha256": "3a933fffc6e8dc485ab8146c26169ca4bf193410e8f2dc8651f98113147a3318",
+    "shots": [
+      {
+        "focus": [
+          [
+            0,
+            "DQN-C-0000000"
+          ],
+          [
+            270,
+            "DQN-C-0025000"
+          ],
+          [
+            390,
+            "DQN-C-0050000"
+          ],
+          [
+            1032,
+            "DQN-C-0100000"
+          ],
+          [
+            2241,
+            "DQN-C-0300000"
+          ]
+        ],
+        "frames": 2640,
+        "group": "A",
+        "id": "d-opens",
+        "over_game": "AI Learns to Play Chrome Dino",
+        "rate": "1",
+        "seconds": 44,
+        "speed": "1×",
+        "start": 0,
+        "strap": "新しい冒頭 / ゴースト集団走行",
+        "subtitle": "実際の24走行を同じコース・同じtickに重ねた。生存数と、注目個体のNN活性を追う。",
+        "title": "どのAIが最初の障害物を越える？"
+      },
+      {
+        "cut": true,
+        "focus": [
+          [
+            0,
+            "DQN-C-0000000"
+          ],
+          [
+            270,
+            "DQN-C-0025000"
+          ],
+          [
+            390,
+            "DQN-C-0050000"
+          ]
+        ],
+        "frames": 960,
+        "group": "B",
+        "id": "d-learns",
+        "over_game": "同じC系統を比較",
+        "rate": "1",
+        "seconds": 16,
+        "speed": "1×",
+        "start": 180,
+        "strap": "章切替 / 同じC系統へ",
+        "subtitle": "同じコースの3秒地点へ戻る。DQN-Cの保存点ごとに、最初の障害物を避けるタイミングが違う。",
+        "title": "いつ跳ぶか、保存点で変わる"
+      },
+      {
+        "cut": true,
+        "frames": 720,
+        "group": "exploration",
+        "id": "d-hold",
+        "over_game": "学習中の保存済み探索",
+        "rate": "3/4",
+        "seconds": 12,
+        "speed": "0.75×",
+        "start": 62,
+        "strap": "章切替 / 探索ログ",
+        "subtitle": "別の公式Chrome走行。実際の探索ログから、保持中の行動とネットワークの出力を並べた。",
+        "title": "探索では、行動を数tick保持する"
+      },
+      {
+        "cut": true,
+        "focus": [
+          [
+            0,
+            "DQN-C-0300000"
+          ],
+          [
+            3373,
+            "PER-E-0700000"
+          ]
+        ],
+        "frames": 1080,
+        "group": "A",
+        "id": "d-fast",
+        "over_game": "同じコースの後半へ",
+        "rate": "1",
+        "seconds": 18,
+        "speed": "1×",
+        "start": 2920,
+        "strap": "章切替 / 生き残ったモデルへ",
+        "subtitle": "冒頭と同じ公開コースの後半へ。DQN-CとPERの生き残りを見比べ、夜間までの走行を追う。",
+        "title": "高速帯へ　残った方策を追う"
+      }
+    ],
+    "size_bytes": 37573124,
+    "unexpected_identical_frames": 0,
+    "verification_seconds": 26.390485399984755,
+    "video_codec": "h264",
+    "width": 1920
+  }
+}
