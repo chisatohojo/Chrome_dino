@@ -19,7 +19,17 @@ from .cinema_visuals import (
     text,
     tone,
 )
-from .ghost import FADE_TICKS, Sprites, at_tick
+from .ghost import (
+    FADE_TICKS,
+    IMPACT_FADE_TICKS,
+    IMPACT_MARK_TICKS,
+    IMPACT_POPUP_TICKS,
+    Sprites,
+    VisiblePose,
+    at_tick,
+    collisions,
+    impact_opacity,
+)
 
 SIZE = (1920, 1080)
 CANVAS = (1784, 446)
@@ -27,6 +37,7 @@ CY = 174
 TITLE_FRAMES = 180
 PALETTE = ("#f287a3", "#bdabff", "#7facff", "#54e1cc", "#ffc07d")
 LABELS = ("0–25k", "50–100k", "200–400k", "500–900k", "1M")
+IMPACT_RED = "#f04a61"
 
 
 def stage_index(step):
@@ -80,6 +91,8 @@ class GhostStudio:
         self.cohort = tuple(members[name][0] for name in self.ids)
         self.ends = tuple(r["ticks"] for r in self.cohort)
         self.collided = tuple(r["reason"] == "collision" for r in self.cohort)
+        self.impacts = bool(shot.get("impact")) and single is None
+        self.collisions = collisions(members) if self.impacts else {}
         self.board = lru_cache(maxsize=48)(self.board)
 
     def alive(self, tick):
@@ -93,10 +106,29 @@ class GhostStudio:
         requested = [name for start, name in picks if tick >= start]
         if requested and requested[-1] in self.ids:
             idx = self.ids.index(requested[-1])
-            if alive[idx] or self.collided[idx] and tick <= self.ends[idx] + FADE_TICKS:
+            if alive[idx] or (
+                not self.impacts and self.collided[idx] and tick <= self.ends[idx] + FADE_TICKS
+            ):
                 return idx
         candidates = [i for i, yes in enumerate(alive) if yes]
         return max(candidates, key=lambda idx: self.cohort[idx]["step"], default=None)
+
+    def pose(self, index, tick, focus):
+        frames = self.actors[self.ids[index]][1]
+        if self.impacts and self.collided[index] and tick >= self.ends[index]:
+            age = tick - self.ends[index]
+            return VisiblePose(frames[-1], impact_opacity(age)) if age < IMPACT_FADE_TICKS else None
+        return at_tick(frames, tick, 0.96 if index == focus else 0.28)
+
+    def recent_impact(self, tick):
+        return next(
+            (
+                self.collisions[t]
+                for t in range(tick, tick - IMPACT_POPUP_TICKS, -1)
+                if t in self.collisions
+            ),
+            None,
+        )
 
     def board(self, alive, focus):
         image = Image.new("RGB", SIZE, BG)
@@ -127,20 +159,31 @@ class GhostStudio:
             x, y = 76 + col * (width + 5), 720 + row * 46
             c = color_for(record)
             frame = (x, y, x + width, y + 38)
+            dropped = self.impacts and not visible
             draw.rounded_rectangle(
                 frame,
                 radius=7,
-                fill="#263b4c" if focus == i else "#1b2736" if visible else "#101620",
+                fill="#202124"
+                if dropped
+                else "#263b4c"
+                if focus == i
+                else "#1b2736"
+                if visible
+                else "#101620",
                 outline=c if focus == i else LINE,
             )
-            draw.ellipse((x + 7, y + 15, x + 15, y + 23), fill=c if visible else "#465465")
+            if dropped:
+                draw.line((x + 8, y + 15, x + 15, y + 22), fill="#818186", width=2)
+                draw.line((x + 15, y + 15, x + 8, y + 22), fill="#818186", width=2)
+            else:
+                draw.ellipse((x + 7, y + 15, x + 15, y + 23), fill=c if visible else "#465465")
             text(
                 draw,
                 x + 20,
                 y + 10,
                 short_name(record, compact=True),
                 15,
-                WHITE if visible else MUTED,
+                "#85858b" if dropped else WHITE if visible else MUTED,
                 "mono",
             )
             if record["population"] and "species" in record["person"]:
@@ -174,19 +217,28 @@ class GhostStudio:
         with Image.open(self.camera_path / f"{tick:05}.png") as still:
             native = still.convert("RGBA")
         ghosts = Image.new("RGBA", native.size)
-        for i, (record, frames) in enumerate(self.actors.values()):
+        fallen = Image.new("RGBA", native.size) if self.impacts else None
+        strongest = 0.0
+        for i, record in enumerate(self.cohort):
             if i == focus:
                 continue
-            pose = at_tick(frames, tick, 0.28)
+            pose = self.pose(i, tick, focus)
             if pose:
-                self.sprites.paint(
-                    ghosts, pose.frame["poses"], color=color_for(record), opacity=pose.opacity
-                )
+                impact = fallen is not None and pose.frame["state"]["crashed"]
+                layer = fallen if impact else ghosts
+                color = IMPACT_RED if impact else color_for(record)
+                self.sprites.paint(layer, pose.frame["poses"], color=color, opacity=pose.opacity)
+                if impact:
+                    strongest = max(strongest, pose.opacity)
+        if fallen is not None:
+            cap = round(255 * strongest)
+            fallen.putalpha(fallen.getchannel("A").point(lambda value: min(value, cap)))
+            native.alpha_composite(fallen)
         ghosts.putalpha(ghosts.getchannel("A").point(lambda value: min(value, 161)))
         native.alpha_composite(ghosts)
         if focus is not None:
             record, frames = self.actors[self.ids[focus]]
-            pose = at_tick(frames, tick, 0.96)
+            pose = self.pose(focus, tick, focus)
             if pose:
                 self.sprites.paint(
                     native,
@@ -203,6 +255,38 @@ class GhostStudio:
             self.events(paint, tick)
         return image
 
+    def impact_overlays(self, image, draw, event, tick, alive, count):
+        age = tick - event.tick
+        label = f"−{event.count}  {'同時脱落' if event.count > 1 else '脱落'}"
+        # The displayed value is always current. Only its size and decoration move.
+        emphasis = max(0, 14 - age) / 14
+        text(
+            draw,
+            765,
+            110 - round(4 * emphasis),
+            f"生存 {alive:02}/{count:02}",
+            28 + round(6 * emphasis),
+            WHITE if age < 6 else TEAL,
+            "bold",
+        )
+        y = 146 + round(7 * max(0, 1 - age / 10))
+        draw.rounded_rectangle(
+            (765, y - 3, 952, y + 22), radius=7, fill="#54232f" if age < 24 else "#35232c"
+        )
+        text(draw, 778, y, label, 17, "#ffb1ba", "bold")
+        if age >= IMPACT_MARK_TICKS:
+            return
+        alpha = round(255 * min(1, (IMPACT_MARK_TICKS - age) / 10))
+        patch = Image.new("RGBA", (50, 50))
+        marker = ImageDraw.Draw(patch)
+        for line in ((9, 9, 41, 41), (9, 41, 41, 9)):
+            marker.line(line, fill=(39, 17, 27, alpha), width=9)
+        for line in ((9, 9, 41, 41), (9, 41, 41, 9)):
+            marker.line(line, fill=(255, 78, 99, alpha), width=5)
+        for x, y in event.markers:
+            position = (68 + round(x * CANVAS[0] / 600) - 25, CY + round(y * CANVAS[1] / 150) - 25)
+            image.paste(patch, position, patch)
+
     def events(self, draw, tick):
         eclipsed = [
             (r["ticks"], r)
@@ -216,6 +300,7 @@ class GhostStudio:
 
     def game_chrome(self, image, draw, frame, tick, state, alive, count, focus):
         text(draw, 77, 104, self.shot["title"], 36, WHITE, "bold")
+        event = self.recent_impact(tick) if self.impacts else None
         metrics = (
             (765, f"生存 {alive:02}/{count:02}" if count > 1 else "保存走行", TEAL),
             (1012, f"脱落 {count - alive:02}" if count > 1 else "探索トレース", MUTED),
@@ -224,6 +309,8 @@ class GhostStudio:
             (1713, self.shot["speed"], MUTED),
         )
         for x, value, c in metrics:
+            if x == 765 and event:
+                continue
             text(draw, x, 110, value, 28, c, "bold")
         text(draw, 1830, 145, f"速度 {state['speed']:.2f} px/tick", 16, MUTED, "mono", "rt")
         title = self.shot.get("over_game")
@@ -239,6 +326,8 @@ class GhostStudio:
         if self.shot.get("cut") and frame < 18:
             glow = max(1, 6 - frame // 3)
             draw.rectangle((67, CY - 1, 1852, CY + 446), outline=TEAL, width=glow)
+        if event:
+            self.impact_overlays(image, draw, event, tick, alive, count)
         if focus is not None:
             featured = self.cohort[focus]
             text(

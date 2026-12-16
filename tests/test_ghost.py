@@ -3,7 +3,16 @@ from copy import deepcopy
 import pytest
 from PIL import Image
 
-from chrome_dino.ghost import FADE_TICKS, Sprites, at_tick, require_matched
+from chrome_dino.ghost import (
+    FADE_TICKS,
+    IMPACT_FADE_TICKS,
+    Sprites,
+    at_tick,
+    collisions,
+    impact_opacity,
+    require_matched,
+)
+from chrome_dino.ghost_studio import GhostStudio
 
 
 def timeline():
@@ -81,3 +90,43 @@ def test_native_canvas_compositing_preserves_the_pose_coordinates_and_alpha(tmp_
     assert canvas.getpixel((3, 4)) == outside
     assert canvas.getpixel((4, 4)) == (50, 183, 162, 255)
     assert canvas.getpixel((4, 5)) == outside
+
+
+def collision_actor(x=2, y=3, tick=3):
+    rows = timeline()[: tick + 1]
+    rows[-1]["state"]["crashed"] = True
+    rows[-1]["poses"] = [["sprite", x, y, 4, 5, 1]]
+    return {"ticks": tick, "reason": "collision", "step": 0}, rows
+
+
+def test_simultaneous_nearby_collisions_share_a_marker_but_distant_poses_keep_their_location():
+    group = {
+        "first": collision_actor(10, 13),
+        "second": collision_actor(12, 13),
+        "airborne": collision_actor(10, 70),
+        "previous": collision_actor(10, 13, tick=2),
+    }
+    found = collisions(group)
+    assert found[3].count == 3
+    assert found[3].markers == ((13, 15.5), (12, 72.5))
+    assert found[2].count == 1
+
+
+def test_impact_fades_terminal_pose_without_delaying_survivor_count_or_focus(tmp_path):
+    falling = collision_actor()
+    survivor = {"ticks": 3, "reason": "production_limit", "step": 1}, timeline()
+    studio = GhostStudio(
+        {"impact": True, "focus": [[0, "falling"]]},
+        tmp_path,
+        timeline(),
+        {"falling": falling, "survivor": survivor},
+        tmp_path,
+    )
+    assert studio.alive(2) == (True, True)
+    assert studio.alive(3) == (False, True)
+    assert studio.focus(3, studio.alive(3)) == 1
+    collision = studio.pose(0, 3, 1)
+    assert collision.frame is falling[1][-1] and collision.opacity == pytest.approx(0.92)
+    assert studio.pose(0, 3 + IMPACT_FADE_TICKS - 1, 1) is not None
+    assert studio.pose(0, 3 + IMPACT_FADE_TICKS, 1) is None
+    assert impact_opacity(8) < impact_opacity(12)

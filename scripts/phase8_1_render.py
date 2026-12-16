@@ -25,18 +25,18 @@ from chrome_dino.cinema_sound import render_sound
 from chrome_dino.dqn_training import digest_file
 from chrome_dino.evaluation import save_json
 from chrome_dino.genetic_training import read
-from chrome_dino.ghost import at_tick
 from chrome_dino.ghost_studio import SIZE, TITLE_FRAMES, GhostStudio
 
 CONFIG = Path("configs/cinema/ghost-prototypes.json")
 NAMES = ("A-ghost-survival", "B-dqn-checkpoints", "C-generation-runs", "D-opening-90s")
+IMPACT_NAMES = (NAMES[0], NAMES[3])
 
 
 def paths(root, name):
     return root / "renders" / f"{name}.mp4", root / "verification" / f"{name}.json"
 
 
-def edit(name):
+def edit(name, impact=False):
     shots = read(CONFIG)[name]
     if (
         sum(shot["seconds"] for shot in shots)
@@ -49,6 +49,8 @@ def edit(name):
             raise ValueError("prototype playback must be equal or slower than the native capture")
         shot["speed"] = f"{float(rate):g}×"
         shot["frames"] = shot["seconds"] * FPS
+        if impact and shot["group"] != "exploration":
+            shot["impact"] = True
     return shots
 
 
@@ -129,6 +131,10 @@ def events(shots, sources):
                     and not view.single.state(tick - 1)["jumping"]
                 ):
                     events.append((offset + i, "jump", shot["id"], tick))
+            elif view.impacts:
+                if tick in view.collisions and i - last_sound >= 8:
+                    events.append((offset + i, "dropout", shot["id"], tick))
+                    last_sound = i
             elif i - last_sound >= 7 and any(
                 end == tick and crash for end, crash in zip(view.ends, view.collided, strict=True)
             ):
@@ -155,8 +161,8 @@ def plan_line(view, shot, frame, tick, offset):
     alive = view.alive(tick)
     focused = view.focus(tick, alive)
     drawn = []
-    for i, (record, frames) in enumerate(view.actors.values()):
-        p = at_tick(frames, tick, 0.96 if i == focused else 0.28)
+    for i, record in enumerate(view.cohort):
+        p = view.pose(i, tick, focused)
         if p:
             drawn.append([record["id"], p.frame["state"]["tick"], p.opacity, p.frame["poses"]])
     row.update(
@@ -166,6 +172,13 @@ def plan_line(view, shot, frame, tick, offset):
         focus=view.ids[focused] if focused is not None else None,
         poses=drawn,
     )
+    event = view.recent_impact(tick) if view.impacts else None
+    if event:
+        row["impact"] = {
+            "tick": event.tick,
+            "count": event.count,
+            "markers": [list(p) for p in event.markers],
+        }
     return row
 
 
@@ -192,8 +205,12 @@ def draw_all(name, shots, sources, mapping, still, repeated):
             print(name, shot["id"], offset, flush=True)
 
 
-def render(root, name):
-    target, receipt = paths(root, name)
+def render(root, name, *, impact=False):
+    output = root / "impact-review" if impact else root
+    target, receipt = paths(output, name)
+    if impact:
+        for folder in ("renders", "verification", "audio", "timeline", "previews"):
+            (output / folder).mkdir(parents=True, exist_ok=True)
     sources_inputs = [
         CONFIG,
         root / "manifests/ghosts.json",
@@ -203,14 +220,14 @@ def render(root, name):
         Path("src/chrome_dino/cinema_sound.py"),
     ]
     checksum = hashlib.sha256(
-        "\n".join(digest_file(p) for p in sources_inputs).encode()
+        "\n".join([str(impact), *(digest_file(p) for p in sources_inputs)]).encode()
     ).hexdigest()
     if receipt.is_file():
         proof = read(receipt)
         if proof["render_input"] != checksum or proof["sha256"] != digest_file(target):
             raise ValueError(f"the verified prototype differs: {name}")
         return
-    shots = edit(name)
+    shots = edit(name, impact=impact)
     sources = Sources(root, shots)
     count = sum(shot["frames"] for shot in shots)
     work = Path(mkdtemp(prefix=f".{name}-", dir=target.parent))
@@ -253,11 +270,11 @@ def render(root, name):
         shots=shots,
     )
     clip.rename(target)
-    wav.rename(root / "audio" / f"{name}.wav")
-    still.rename(root / "previews" / f"{name}.png")
-    mapping.rename(root / "timeline" / f"{name}.jsonl")
+    wav.rename(output / "audio" / f"{name}.wav")
+    still.rename(output / "previews" / f"{name}.png")
+    mapping.rename(output / "timeline" / f"{name}.jsonl")
     save_json(
-        root / "audio" / f"{name}-cues.json",
+        output / "audio" / f"{name}-cues.json",
         [
             {
                 "frame": frame,
@@ -277,8 +294,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--movie", choices=NAMES)
+    parser.add_argument(
+        "--impact", action="store_true", help="render the A/D impact review separately"
+    )
     args = parser.parse_args()
+    names = IMPACT_NAMES if args.impact else NAMES
+    if args.movie and args.movie not in names:
+        parser.error("the impact review is limited to prototypes A and D")
     configure()
     with session(args.root):
-        for name in (args.movie,) if args.movie else NAMES:
-            render(args.root, name)
+        for name in (args.movie,) if args.movie else names:
+            render(args.root, name, impact=args.impact)

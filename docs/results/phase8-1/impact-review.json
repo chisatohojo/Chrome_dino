@@ -1,0 +1,583 @@
+{
+  "movies": {
+    "A-ghost-survival": {
+      "audio_levels": {
+        "integrated_lufs": -30.0,
+        "range_lu": 2.1,
+        "true_peak_dbtp": -14.2
+      },
+      "av_end_difference_samples": 0,
+      "dropouts": [
+        {
+          "count": 6,
+          "frame": 270,
+          "markers": 1,
+          "sound": true,
+          "survivors": 18,
+          "tick": 270
+        },
+        {
+          "count": 1,
+          "frame": 337,
+          "markers": 1,
+          "sound": true,
+          "survivors": 17,
+          "tick": 337
+        },
+        {
+          "count": 1,
+          "frame": 390,
+          "markers": 1,
+          "sound": true,
+          "survivors": 16,
+          "tick": 390
+        },
+        {
+          "count": 1,
+          "frame": 507,
+          "markers": 1,
+          "sound": true,
+          "survivors": 15,
+          "tick": 507
+        },
+        {
+          "count": 1,
+          "frame": 988,
+          "markers": 1,
+          "sound": true,
+          "survivors": 14,
+          "tick": 988
+        },
+        {
+          "count": 1,
+          "frame": 1032,
+          "markers": 1,
+          "sound": true,
+          "survivors": 13,
+          "tick": 1032
+        },
+        {
+          "count": 1,
+          "frame": 1104,
+          "markers": 1,
+          "sound": true,
+          "survivors": 12,
+          "tick": 1104
+        },
+        {
+          "count": 2,
+          "frame": 1162,
+          "markers": 1,
+          "sound": true,
+          "survivors": 10,
+          "tick": 1162
+        },
+        {
+          "count": 1,
+          "frame": 1918,
+          "markers": 1,
+          "sound": true,
+          "survivors": 9,
+          "tick": 1918
+        },
+        {
+          "count": 1,
+          "frame": 2163,
+          "markers": 1,
+          "sound": true,
+          "survivors": 8,
+          "tick": 2163
+        },
+        {
+          "count": 1,
+          "frame": 2241,
+          "markers": 1,
+          "sound": true,
+          "survivors": 7,
+          "tick": 2241
+        },
+        {
+          "count": 1,
+          "frame": 2394,
+          "markers": 1,
+          "sound": true,
+          "survivors": 6,
+          "tick": 2394
+        },
+        {
+          "count": 2,
+          "frame": 2579,
+          "markers": 1,
+          "sound": true,
+          "survivors": 4,
+          "tick": 2579
+        }
+      ],
+      "duration_s": 44.0,
+      "frames": 2640,
+      "playback": {
+        "chrome": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "continuous": {
+          "dropped": 0,
+          "end_position": 44,
+          "ended": true,
+          "events": {
+            "ended": 1,
+            "playing": 1
+          },
+          "frameGap": 0.03333400000000353,
+          "frames": 2636,
+          "last": 43.983333,
+          "reports": 2406,
+          "start": 823.6999999880791,
+          "wallSeconds": 44.04170000004768
+        },
+        "opened": {
+          "clips": [
+            [
+              0.033333,
+              3
+            ],
+            [
+              0.05,
+              4
+            ],
+            [
+              0.066667,
+              5
+            ],
+            [
+              0.083333,
+              6
+            ],
+            [
+              0.1,
+              7
+            ],
+            [
+              0.116667,
+              8
+            ],
+            [
+              0.15,
+              10
+            ],
+            [
+              0.166667,
+              11
+            ]
+          ],
+          "duration": 44,
+          "height": 1080,
+          "width": 1920
+        },
+        "seeks": [
+          {
+            "requested": 7.48,
+            "samples": [
+              [
+                7.483333,
+                13
+              ],
+              [
+                7.516667,
+                14
+              ],
+              [
+                7.533333,
+                15
+              ]
+            ]
+          },
+          {
+            "requested": 22.44,
+            "samples": [
+              [
+                22.466667,
+                18
+              ],
+              [
+                22.483333,
+                19
+              ],
+              [
+                22.5,
+                20
+              ]
+            ]
+          },
+          {
+            "requested": 36.519999999999996,
+            "samples": [
+              [
+                36.533333,
+                22
+              ],
+              [
+                36.55,
+                23
+              ],
+              [
+                36.566667,
+                24
+              ]
+            ]
+          },
+          {
+            "requested": 43.5,
+            "samples": [
+              [
+                43.533333,
+                27
+              ],
+              [
+                43.55,
+                28
+              ],
+              [
+                43.583333,
+                30
+              ]
+            ]
+          }
+        ],
+        "sha256": "bd46605e7c885982dd6d8cf25c48b911c45ea1a34d526a6c5c65ce3cb1d642ad"
+      },
+      "sha256": "bd46605e7c885982dd6d8cf25c48b911c45ea1a34d526a6c5c65ce3cb1d642ad",
+      "unexpected_identical_frames": 0
+    },
+    "D-opening-90s": {
+      "audio_levels": {
+        "integrated_lufs": -29.9,
+        "range_lu": 2.2,
+        "true_peak_dbtp": -14.2
+      },
+      "av_end_difference_samples": 0,
+      "dropouts": [
+        {
+          "count": 6,
+          "frame": 270,
+          "markers": 1,
+          "sound": true,
+          "survivors": 18,
+          "tick": 270
+        },
+        {
+          "count": 1,
+          "frame": 337,
+          "markers": 1,
+          "sound": true,
+          "survivors": 17,
+          "tick": 337
+        },
+        {
+          "count": 1,
+          "frame": 390,
+          "markers": 1,
+          "sound": true,
+          "survivors": 16,
+          "tick": 390
+        },
+        {
+          "count": 1,
+          "frame": 507,
+          "markers": 1,
+          "sound": true,
+          "survivors": 15,
+          "tick": 507
+        },
+        {
+          "count": 1,
+          "frame": 988,
+          "markers": 1,
+          "sound": true,
+          "survivors": 14,
+          "tick": 988
+        },
+        {
+          "count": 1,
+          "frame": 1032,
+          "markers": 1,
+          "sound": true,
+          "survivors": 13,
+          "tick": 1032
+        },
+        {
+          "count": 1,
+          "frame": 1104,
+          "markers": 1,
+          "sound": true,
+          "survivors": 12,
+          "tick": 1104
+        },
+        {
+          "count": 2,
+          "frame": 1162,
+          "markers": 1,
+          "sound": true,
+          "survivors": 10,
+          "tick": 1162
+        },
+        {
+          "count": 1,
+          "frame": 1918,
+          "markers": 1,
+          "sound": true,
+          "survivors": 9,
+          "tick": 1918
+        },
+        {
+          "count": 1,
+          "frame": 2163,
+          "markers": 1,
+          "sound": true,
+          "survivors": 8,
+          "tick": 2163
+        },
+        {
+          "count": 1,
+          "frame": 2241,
+          "markers": 1,
+          "sound": true,
+          "survivors": 7,
+          "tick": 2241
+        },
+        {
+          "count": 1,
+          "frame": 2394,
+          "markers": 1,
+          "sound": true,
+          "survivors": 6,
+          "tick": 2394
+        },
+        {
+          "count": 2,
+          "frame": 2579,
+          "markers": 1,
+          "sound": true,
+          "survivors": 4,
+          "tick": 2579
+        },
+        {
+          "count": 2,
+          "frame": 2730,
+          "markers": 1,
+          "sound": true,
+          "survivors": 12,
+          "tick": 270
+        },
+        {
+          "count": 1,
+          "frame": 2797,
+          "markers": 1,
+          "sound": true,
+          "survivors": 11,
+          "tick": 337
+        },
+        {
+          "count": 1,
+          "frame": 2850,
+          "markers": 1,
+          "sound": true,
+          "survivors": 10,
+          "tick": 390
+        },
+        {
+          "count": 1,
+          "frame": 2967,
+          "markers": 1,
+          "sound": true,
+          "survivors": 9,
+          "tick": 507
+        },
+        {
+          "count": 1,
+          "frame": 3448,
+          "markers": 1,
+          "sound": true,
+          "survivors": 8,
+          "tick": 988
+        },
+        {
+          "count": 1,
+          "frame": 3492,
+          "markers": 1,
+          "sound": true,
+          "survivors": 7,
+          "tick": 1032
+        },
+        {
+          "count": 1,
+          "frame": 3564,
+          "markers": 1,
+          "sound": true,
+          "survivors": 6,
+          "tick": 1104
+        },
+        {
+          "count": 1,
+          "frame": 4773,
+          "markers": 1,
+          "sound": true,
+          "survivors": 3,
+          "tick": 3373
+        }
+      ],
+      "duration_s": 90.0,
+      "frames": 5400,
+      "playback": {
+        "chrome": {
+          "product": "Chrome/158.0.8127.108",
+          "revision": "@5ff9b21a37fbc784561076fb23670ae4694bb605"
+        },
+        "continuous": {
+          "dropped": 0,
+          "end_position": 90,
+          "ended": true,
+          "events": {
+            "ended": 1,
+            "playing": 1
+          },
+          "frameGap": 0.03333400000001063,
+          "frames": 5396,
+          "last": 89.983333,
+          "reports": 4785,
+          "start": 889.8000000119209,
+          "wallSeconds": 90.04239999997615
+        },
+        "opened": {
+          "clips": [
+            [
+              0.033333,
+              3
+            ],
+            [
+              0.05,
+              4
+            ],
+            [
+              0.066667,
+              5
+            ],
+            [
+              0.083333,
+              6
+            ],
+            [
+              0.1,
+              7
+            ],
+            [
+              0.116667,
+              8
+            ],
+            [
+              0.15,
+              10
+            ],
+            [
+              0.166667,
+              11
+            ]
+          ],
+          "duration": 90,
+          "height": 1080,
+          "width": 1920
+        },
+        "seeks": [
+          {
+            "requested": 15.3,
+            "samples": [
+              [
+                15.333333,
+                15
+              ],
+              [
+                15.35,
+                16
+              ],
+              [
+                15.366667,
+                17
+              ]
+            ]
+          },
+          {
+            "requested": 45.9,
+            "samples": [
+              [
+                45.916667,
+                19
+              ],
+              [
+                45.933333,
+                20
+              ],
+              [
+                45.95,
+                21
+              ]
+            ]
+          },
+          {
+            "requested": 74.7,
+            "samples": [
+              [
+                74.716667,
+                23
+              ],
+              [
+                74.733333,
+                24
+              ],
+              [
+                74.75,
+                25
+              ]
+            ]
+          },
+          {
+            "requested": 89.5,
+            "samples": [
+              [
+                89.533333,
+                28
+              ],
+              [
+                89.566667,
+                30
+              ],
+              [
+                89.583333,
+                31
+              ]
+            ]
+          }
+        ],
+        "sha256": "1dc25a454e0c02f20ba6802560beb24a535eea1d0c4641735d957517d3c36a89"
+      },
+      "sha256": "1dc25a454e0c02f20ba6802560beb24a535eea1d0c4641735d957517d3c36a89",
+      "unexpected_identical_frames": 0
+    }
+  },
+  "preserved": {
+    "phase8": 22,
+    "phase8-1": 19
+  },
+  "tests": {
+    "dependencies": "No broken requirements found.",
+    "format": "177 files already formatted",
+    "machine": {
+      "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+      "logical_cpus": 24,
+      "os": "Windows",
+      "physical_cpus": 16,
+      "ram_gib": 15.65
+    },
+    "pytest": "230 passed, 1 warning in 66.89s (0:01:06)",
+    "ruff": "All checks passed!"
+  }
+}

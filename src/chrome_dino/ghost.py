@@ -7,6 +7,9 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 FADE_TICKS = 18
+IMPACT_FADE_TICKS = 54
+IMPACT_MARK_TICKS = 24
+IMPACT_POPUP_TICKS = 36
 WORLD = ("tick", "speed", "distance", "score", "night", "obstacles")
 
 
@@ -57,13 +60,52 @@ class VisiblePose:
     opacity: float
 
 
-def at_tick(frames, tick, opacity):
+def at_tick(frames, tick, opacity, fade_ticks=FADE_TICKS):
     last = frames[-1]["state"]["tick"]
     if tick < last or (tick == last and not frames[-1]["state"]["crashed"]):
         return VisiblePose(frames[tick], opacity)
-    if frames[-1]["state"]["crashed"] and last <= tick < last + FADE_TICKS:
-        return VisiblePose(frames[-1], opacity * (1 - (tick - last) / FADE_TICKS))
+    if frames[-1]["state"]["crashed"] and last <= tick < last + fade_ticks:
+        return VisiblePose(frames[-1], opacity * (1 - (tick - last) / fade_ticks))
     return None
+
+
+@dataclass(frozen=True)
+class Collision:
+    tick: int
+    count: int
+    markers: tuple[tuple[float, float], ...]
+
+
+def collisions(actors):
+    locations = {}
+    for record, frames in actors.values():
+        if record["reason"] != "collision":
+            continue
+        _, x, y, width, height, _ = frames[-1]["poses"][-1]
+        locations.setdefault(record["ticks"], []).append((x + width / 2, y + height / 2))
+    result = {}
+    for tick, points in sorted(locations.items()):
+        clusters = []
+        for x, y in points:
+            match = next(
+                (c for c in clusters if (x - c[0][0]) ** 2 + (y - c[0][1]) ** 2 <= 26**2), None
+            )
+            if match is None:
+                clusters.append([(x, y)])
+            else:
+                match.append((x, y))
+        markers = tuple(
+            (sum(x for x, _ in cluster) / len(cluster), sum(y for _, y in cluster) / len(cluster))
+            for cluster in clusters
+        )
+        result[tick] = Collision(tick, len(points), markers)
+    return result
+
+
+def impact_opacity(age):
+    # A single dim pulse between two brighter moments, followed by the remainder of the fade.
+    pulse = 0.55 if 6 <= age < 12 else 1.0
+    return 0.92 * pulse * (1 - age / IMPACT_FADE_TICKS)
 
 
 class Sprites:
